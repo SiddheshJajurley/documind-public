@@ -1,0 +1,13 @@
+# ADR-0021 dataset record. Data in var/datasets/fatura/ (never committed).
+name: FATURA (invoice images from 50 templates)
+source: https://zenodo.org/records/10371464
+license: CC-BY-4.0
+license_text: https://creativecommons.org/licenses/by/4.0/
+attribution: "Limam, Dhiaf, Kessentini, FATURA: A Multi-Layout Invoice Image Dataset for Document Analysis and Understanding (2023), CC BY 4.0"
+terms_checked: 2026-10-29
+files:
+  FATURA2.zip: {md5: 4c9404462f22c5241eb1a290a02eb2a2, sha256: 984e3812b8b7c632e668a2dd92afab5ae44631face24efe53e543910e5fca474, bytes: 690717658}
+allowed_uses: [eval-local, eval-publish, train-publish]
+splits: "by template, seed 20261029: train 30 templates (Phase 5), dev 10 (5 images each), test 10 (10 images each); see scripts/make_bench_real.py fatura_templates"
+notes: "Values are random, not arithmetically consistent; tests field reading, not the arithmetic rules. Rows of the item table are not labelled."
+conversion: scripts/make_bench_real.py (fatura_gold)

@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Documents · DocuMind</title>
+<script src="/static/theme.js"></script>
+<link rel="icon" href="/static/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/static/app.css">
+<link rel="stylesheet" href="/static/logo-trace-loader.css">
+</head>
+<body class="app">
+<a class="skip" href="#main">Skip to content</a>
+<nav class="sidebar" id="sidebar" aria-label="Main"></nav>
+<div class="scrim" id="scrim"></div>
+<div class="app-main">
+<header class="topbar">
+  <button class="button icon-btn menu-btn" data-impeccable-ignore="icon-tile-stack" id="menu-button" type="button" aria-label="Menu" aria-expanded="false" aria-controls="sidebar"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg></button>
+  <h1 class="page-title" id="page-title">Documents</h1>
+  <form class="global-search" action="/documents" method="get" role="search"><input type="search" name="q" placeholder="Search documents, suppliers, numbers…" aria-label="Search documents" maxlength="100"></form>
+  <span class="note"></span>
+</header>
+<main id="main" class="page">
+  <p class="muted page-intro" id="page-intro">Every document's latest reading. Upload invoices, receipts, credit or delivery notes: each value is read, checked and boxed on the page for review.</p>
+  <details class="upload-panel" id="upload-panel">
+    <summary class="button">Upload documents</summary>
+    <div class="frame">
+      <div id="drop" tabindex="0" role="button" aria-describedby="drop-hint">
+        <div class="drop-card">
+          <span class="drop-chip" aria-hidden="true"><span class="tag">PDF</span><span id="drop-chip-name">document</span></span>
+          <svg class="drop-icon" width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 16V4M7 9l5-5 5 5"/><path d="M4 15v3a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-3"/></svg>
+          <p><strong>Drop files here</strong></p>
+          <p id="drop-hint" class="muted">PDF, JPEG or PNG, up to 20 MB each · several at once is fine</p>
+          <p><label class="button primary">Choose files <input id="file" type="file" accept=".pdf,.jpg,.jpeg,.png" multiple hidden></label></p>
+          <p id="upload-msg" class="muted" role="status"></p>
+        </div>
+      </div>
+    </div>
+    <section id="batch" class="frame batch hidden" aria-label="Uploads">
+      <div class="card">
+        <div class="row-between gap">
+          <h2 class="flush" id="batch-title" aria-live="polite"></h2>
+          <button type="button" id="batch-clear" disabled>Clear</button>
+        </div>
+        <ul class="batch-list" id="batch-list"></ul>
+      </div>
+    </section>
+  </details>
+  <div class="list-tools">
+    <div class="filters" role="group" aria-label="Show" id="filters"></div>
+    <span class="live" id="live" data-state="connecting" title="The list updates by itself when a document changes"><span class="dot" aria-hidden="true"></span><span>Connecting…</span></span>
+    <form id="search-form" class="list-search" role="search"><input id="search" type="search" placeholder="File, supplier or number…" aria-label="Search this list" maxlength="100"></form>
+  </div>
+  <div class="table-wrap">
+    <table class="list docs" aria-label="Documents">
+      <thead><tr><th>File</th><th>Type</th><th>Supplier</th><th>Date</th><th class="num">Total</th><th>State</th><th title="Why the machine sent it to a person. A reason goes away once a reviewer has answered it.">Why</th><th>Added</th></tr></thead>
+      <tbody id="rows"><tr><td colspan="8" class="muted empty">Loading…</td></tr></tbody>
+    </table>
+  </div>
+  <nav class="pager" aria-label="Pages">
+    <span id="range" class="muted small" aria-live="polite"></span>
+    <span class="pager-buttons"><button type="button" id="prev">← Previous</button><button type="button" id="next">Next →</button></span>
+  </nav>
+</main>
+</div>
+<script src="/static/session.js"></script>
+<script src="/static/shell.js"></script>
+<script src="/static/ui.js"></script>
+<script src="/static/logo-trace-loader.js"></script>
+<script src="/static/documents.js"></script>
+</body>
+</html>

@@ -1,0 +1,23 @@
+# Known findings accepted on purpose (Stage 6.5, scripts/security_check.py, ADR-0043).
+# Every entry needs a reason and an expiry date; an expired entry fails the check again.
+#
+# [[vulnerability]]
+# id = "GHSA-xxxx-xxxx-xxxx"      # or CVE-...
+# package = "name"
+# reason = "why it does not apply to DocuMind, or why it cannot be fixed yet"
+# expires = "2027-01-31"
+#
+# [[licence]]
+# package = "name"
+# licence = "as reported"
+# reason = "what the licence actually is, checked at the source"
+
+[[licence]]
+package = "protobuf"
+licence = "BSD-3-Clause"
+reason = "No licence in its metadata's SPDX field; its METADATA says '3-Clause BSD License' and its LICENSE file is Google's BSD-3-Clause text (checked 2026-10-29, 7.36.2)."
+
+[[licence]]
+package = "pypdfium2"
+licence = "BSD-3-Clause OR Apache-2.0, with bundled PDFium dependencies"
+reason = "METADATA: 'BSD-3-Clause, Apache-2.0, dependency licenses'. The bundled build licences (checked 2026-10-29, 5.14.0) are permissive: PDFium (BSD-3), abseil (Apache-2.0), FreeType under the FreeType Project License (not GPL), ICU, lcms, libjpeg-turbo (IJG/BSD), OpenJPEG, libpng, zlib, fast_float, simdutf, AGG 2.3, LLVM libc. Allowed by ADR-0019."

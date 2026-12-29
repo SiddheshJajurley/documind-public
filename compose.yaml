@@ -1,0 +1,95 @@
+# DocuMind, stage 1.6: PostgreSQL, migrations, API and worker (docs/STAGE_1_6_DESIGN.md).
+#
+#   docker compose -p documind up -d --build            # start (build the app image once)
+#   docker compose -p documind up -d --scale worker=2   # two workers
+#   docker compose -p documind down                     # stop (volumes are kept)
+#
+# Safety: this laptop also runs another project's PostgreSQL containers (ports 5433 and 5442).
+# Everything here is named documind-* / documind_*, binds to 127.0.0.1 only, and uses ports
+# 55432 (database) and 8077 (API). Always pass -p documind.
+# This is the DEVELOPMENT stack. Production (accounts, HTTPS): compose.prod.yaml, -p documind-prod.
+name: documind
+
+x-app: &app
+  build:
+    context: .
+    dockerfile: docker/app.Dockerfile
+  image: documind/app:dev
+  environment:
+    # Local development credentials, not a secret: the database listens on 127.0.0.1 only.
+    DOCUMIND_DATABASE_URL: postgresql+psycopg://documind:documind@db:5432/documind
+    DOCUMIND_BLOB_DIR: /data/blobs
+    DOCUMIND_DATE_ORDER: ${DOCUMIND_DATE_ORDER:-}
+    # OCR: Tesseract + RapidOCR by default (E25); "tesseract" for Tesseract alone.
+    DOCUMIND_OCR: ${DOCUMIND_OCR:-tesseract+rapid}
+    DOCUMIND_OCR_VOTER_WEIGHT: ${DOCUMIND_OCR_VOTER_WEIGHT:-2}
+    # The small local LLM (Stage 3.4, ADR-0032): off unless DOCUMIND_LLM_MODE=fill and the
+    # "llm" profile runs (docker compose -p documind --profile llm up -d).
+    DOCUMIND_LLM_MODE: ${DOCUMIND_LLM_MODE:-off}
+    DOCUMIND_LLM_URL: http://llm:8080
+  volumes:
+    - blobs:/data/blobs
+  depends_on:
+    db:
+      condition: service_healthy
+
+services:
+  db:
+    image: postgres:18
+    environment:
+      POSTGRES_USER: documind
+      POSTGRES_PASSWORD: documind
+      POSTGRES_DB: documind
+    ports:
+      - "127.0.0.1:55432:5432"
+    volumes:
+      - pgdata:/var/lib/postgresql
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U documind -d documind"]
+      interval: 2s
+      timeout: 3s
+      retries: 30
+
+  migrate:
+    <<: *app
+    command: ["python", "-m", "documind", "admin", "migrate"]
+    restart: "no"
+
+  api:
+    <<: *app
+    command: ["python", "-m", "documind", "api", "--host", "0.0.0.0", "--port", "8077"]
+    ports:
+      - "127.0.0.1:8077:8077"
+    depends_on:
+      migrate:
+        condition: service_completed_successfully
+
+  worker:
+    <<: *app
+    command: ["python", "-m", "documind", "worker"]
+    # A last backstop (docs/SANDBOX_DESIGN.md): files are parsed in a limited child process,
+    # and an extraction is never run more than 3 times, but nothing in the worker may take more
+    # than this. A worker killed for memory restarts.
+    mem_limit: 4g
+    restart: unless-stopped
+    # An init process as PID 1 (Stage 4.3): the worker is its child, so a crash of the worker
+    # ends the container like any crash and the restart policy brings it back. (`docker kill` is
+    # a deliberate stop: Docker does not restart after it.)
+    init: true
+    depends_on:
+      migrate:
+        condition: service_completed_successfully
+
+  llm:
+    # Qwen3.5-2B (Apache-2.0) on llama.cpp, CPU only. Models: python scripts/fetch_models.py
+    profiles: ["llm"]
+    image: ghcr.io/ggml-org/llama.cpp:server@sha256:5741ab30aae42af23ca57d9b98a6d4544cb09c21f372f92c5ee55312fa8b8b0c
+    command: ["-m", "/models/Qwen3.5-2B-Q4_K_M.gguf", "-c", "4096", "-t", "8", "--parallel", "1"]
+    volumes:
+      - ./var/models:/models:ro
+    mem_limit: 3g
+    restart: unless-stopped
+
+volumes:
+  pgdata:
+  blobs:

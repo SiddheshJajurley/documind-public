@@ -1,0 +1,39 @@
+{
+ "about": "ADR-0064: where the OCR'd identifier check is proven (95% upper bound of the error among passing numbers at most 0.5%); written by scripts/build_number_check.py",
+ "ocr": "tesseract+rapid-w2",
+ "sources": {
+  "fatura_train": 96,
+  "fatura_train_more": 386,
+  "fatura_train_extra": 242,
+  "scans": 59,
+  "scans_more": 199,
+  "bench_dev": 39,
+  "photos": 64
+ },
+ "domains": {
+  "invoice_ocr": {
+   "numbers": 783,
+   "wrong": 11,
+   "passing": 623,
+   "wrong_passing": 0,
+   "upper_bound_95": 0.0048,
+   "proven": true
+  },
+  "receipt_ocr": {
+   "numbers": 84,
+   "wrong": 1,
+   "passing": 69,
+   "wrong_passing": 0,
+   "upper_bound_95": 0.04249,
+   "proven": false
+  },
+  "other_ocr": {
+   "numbers": 218,
+   "wrong": 3,
+   "passing": 177,
+   "wrong_passing": 0,
+   "upper_bound_95": 0.01678,
+   "proven": false
+  }
+ }
+}

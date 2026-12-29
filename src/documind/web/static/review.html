@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Review · DocuMind</title>
+<script src="/static/theme.js"></script>
+<link rel="icon" href="/static/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/static/app.css">
+<link rel="stylesheet" href="/static/logo-trace-loader.css">
+</head>
+<body class="app rail workspace">
+<a class="skip" href="#main">Skip to content</a>
+<nav class="sidebar" id="sidebar" aria-label="Main"></nav>
+<div class="scrim" id="scrim"></div>
+<div class="app-main">
+<header class="topbar">
+  <button class="button icon-btn menu-btn" data-impeccable-ignore="icon-tile-stack" id="menu-button" type="button" aria-label="Menu" aria-expanded="false" aria-controls="sidebar"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg></button>
+  <span id="doc-name" class="doc-name"></span>
+  <nav class="queue-nav hidden" id="queue-nav" aria-label="Review queue">
+    <a class="button icon" id="queue-prev" aria-label="Previous document to review (key [)">‹</a>
+    <span class="queue-pos" id="queue-pos"></span>
+    <a class="button icon" id="queue-next" aria-label="Next document to review (key ])">›</a>
+  </nav>
+  <span class="note"><kbd>↑</kbd> <kbd>↓</kbd> field · <kbd>Enter</kbd> edit · <kbd>[</kbd> <kbd>]</kbd> document · <kbd>Esc</kbd> clear</span>
+</header>
+<main id="main" class="workspace-main">
+  <div class="card status-card" id="status-card">
+    <logo-trace-loader id="status-loader" loading size="56" aria-label="Loading"></logo-trace-loader>
+    <p id="status-text" role="status">Loading…</p>
+  </div>
+</main>
+</div>
+<template id="review-template">
+  <div class="review" id="review" data-tab="fields">
+    <p class="phone-note small">On a phone you can read the document, see what needs attention, and approve or reject. Correcting or confirming values needs a larger screen.</p>
+    <div class="tabs" role="tablist" aria-label="Sections">
+      <button type="button" role="tab" data-tab="page" aria-selected="false">Page</button>
+      <button type="button" role="tab" data-tab="fields" aria-selected="true">Fields <span class="count" id="tab-attention"></span></button>
+      <button type="button" role="tab" data-tab="checks" aria-selected="false">Checks <span class="count" id="tab-failed"></span></button>
+      <button type="button" role="tab" data-tab="history" aria-selected="false">History</button>
+    </div>
+    <section class="pane-page" data-pane="page" aria-label="Page">
+      <div class="toolbar">
+        <span class="muted">Show</span>
+        <button type="button" data-layer="evidence" aria-pressed="true">Evidence</button>
+        <button type="button" data-layer="words" aria-pressed="true" title="Thin outline on every word that was read: printed text with no outline was not read">All words</button>
+        <button type="button" data-layer="pen" aria-pressed="true" class="hidden" id="pen-toggle" title="Pen strokes and drawing notes that the PDF's text does not know about">Pen marks</button>
+        <button type="button" data-layer="doubt" aria-pressed="false">OCR doubt</button>
+        <span class="sep"></span>
+        <button type="button" data-zoom="-1" aria-label="Zoom out">−</button>
+        <span class="zoom-level" id="zoom-level" aria-live="polite">100%</span>
+        <button type="button" data-zoom="0">Fit</button>
+        <button type="button" data-zoom="1" aria-label="Zoom in">+</button>
+        <span id="path" class="muted push-right path"></span>
+        <a class="button" id="download" download title="Download the original file">Download</a>
+      </div>
+      <div class="viewer" id="viewer">
+        <div class="stage" id="stage">
+          <svg id="overlay" role="group" aria-label="Evidence boxes"></svg>
+        </div>
+      </div>
+    </section>
+    <aside class="side" aria-label="Review">
+      <div class="summary" id="summary" data-pane="fields checks history"></div>
+      <div class="side-scroll" id="side-scroll">
+        <div class="card" data-pane="fields"><h2 class="group-title"><span>Needs attention</span><span class="count" id="attention-count"></span></h2><div class="rows fields" id="attention"></div></div>
+        <div class="card" data-pane="fields"><h2 class="group-title"><span>Other fields</span><span class="count" id="fields-count"></span></h2><div class="rows fields" id="fields"></div></div>
+        <div class="card" data-pane="fields"><h2 id="items-title" class="group-title">Line items</h2><div class="rows items" id="items"></div></div>
+        <div class="card" data-pane="checks"><h2>Checks <span class="muted small">re-run on the current values</span></h2><div class="checks" id="checks"></div></div>
+        <div class="decision" id="decision" data-pane="checks"></div>
+        <div class="card" data-pane="history"><h2>History</h2><ol id="history" class="history"></ol></div>
+      </div>
+      <div class="actionbar" id="review-card" aria-live="polite"></div>
+    </aside>
+  </div>
+</template>
+<script src="/static/session.js"></script>
+<script src="/static/shell.js"></script>
+<script src="/static/logo-trace-loader.js"></script>
+<script src="/static/scroll-fade.js"></script>
+<script src="/static/verification.js"></script>
+<script src="/static/review.js"></script>
+</body>
+</html>

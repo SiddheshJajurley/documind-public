@@ -1,0 +1,208 @@
+{
+ "source": "CORD v2 train (800 receipts, CC BY 4.0), key words per line category",
+ "rule": "count >= 5, purity >= 0.9, >= 3 chars, 1-3 words, no number after the first word, built-ins win",
+ "data_sha256_prefix": "7ca6962928366edc",
+ "labels": {
+  "amount due": {
+   "meaning": "total",
+   "count": 6,
+   "purity": 1.0
+  },
+  "bayar": {
+   "meaning": "receipt_signal",
+   "count": 10,
+   "purity": 1.0
+  },
+  "bca card": {
+   "meaning": "amount_paid",
+   "count": 5,
+   "purity": 1.0
+  },
+  "card": {
+   "meaning": "amount_paid",
+   "count": 15,
+   "purity": 1.0
+  },
+  "cash": {
+   "meaning": "receipt_signal",
+   "count": 352,
+   "purity": 0.997
+  },
+  "cash idr": {
+   "meaning": "receipt_signal",
+   "count": 17,
+   "purity": 1.0
+  },
+  "cash tendered": {
+   "meaning": "receipt_signal",
+   "count": 28,
+   "purity": 1.0
+  },
+  "cashidr": {
+   "meaning": "receipt_signal",
+   "count": 11,
+   "purity": 1.0
+  },
+  "change": {
+   "meaning": "receipt_signal",
+   "count": 269,
+   "purity": 1.0
+  },
+  "change due": {
+   "meaning": "receipt_signal",
+   "count": 40,
+   "purity": 1.0
+  },
+  "changed": {
+   "meaning": "receipt_signal",
+   "count": 43,
+   "purity": 1.0
+  },
+  "debet card": {
+   "meaning": "amount_paid",
+   "count": 8,
+   "purity": 1.0
+  },
+  "debit": {
+   "meaning": "amount_paid",
+   "count": 8,
+   "purity": 1.0
+  },
+  "debit bca": {
+   "meaning": "amount_paid",
+   "count": 9,
+   "purity": 1.0
+  },
+  "debit card": {
+   "meaning": "amount_paid",
+   "count": 8,
+   "purity": 1.0
+  },
+  "dine in total": {
+   "meaning": "total",
+   "count": 8,
+   "purity": 1.0
+  },
+  "diskon": {
+   "meaning": "discount",
+   "count": 5,
+   "purity": 1.0
+  },
+  "due": {
+   "meaning": "total",
+   "count": 20,
+   "purity": 0.95
+  },
+  "go-pay static qr": {
+   "meaning": "amount_paid",
+   "count": 5,
+   "purity": 1.0
+  },
+  "gopay": {
+   "meaning": "amount_paid",
+   "count": 10,
+   "purity": 1.0
+  },
+  "grandtotal": {
+   "meaning": "total",
+   "count": 8,
+   "purity": 1.0
+  },
+  "items": {
+   "meaning": null,
+   "count": 53,
+   "purity": 0.962
+  },
+  "jumlah item": {
+   "meaning": null,
+   "count": 9,
+   "purity": 1.0
+  },
+  "kembali": {
+   "meaning": "receipt_signal",
+   "count": 69,
+   "purity": 1.0
+  },
+  "kembalian": {
+   "meaning": "receipt_signal",
+   "count": 40,
+   "purity": 1.0
+  },
+  "pajak": {
+   "meaning": "tax",
+   "count": 6,
+   "purity": 1.0
+  },
+  "pay cash": {
+   "meaning": "receipt_signal",
+   "count": 16,
+   "purity": 1.0
+  },
+  "pb1": {
+   "meaning": "tax",
+   "count": 56,
+   "purity": 1.0
+  },
+  "pcs": {
+   "meaning": null,
+   "count": 6,
+   "purity": 1.0
+  },
+  "ppn": {
+   "meaning": "tax",
+   "count": 7,
+   "purity": 1.0
+  },
+  "qty": {
+   "meaning": null,
+   "count": 10,
+   "purity": 1.0
+  },
+  "restaurant tax": {
+   "meaning": "tax",
+   "count": 14,
+   "purity": 1.0
+  },
+  "services": {
+   "meaning": "service_charge",
+   "count": 5,
+   "purity": 1.0
+  },
+  "subttl": {
+   "meaning": "subtotal",
+   "count": 22,
+   "purity": 1.0
+  },
+  "t-cash": {
+   "meaning": "amount_paid",
+   "count": 5,
+   "purity": 1.0
+  },
+  "tendered": {
+   "meaning": "receipt_signal",
+   "count": 7,
+   "purity": 1.0
+  },
+  "total belanja": {
+   "meaning": "total",
+   "count": 7,
+   "purity": 1.0
+  },
+  "total qty pcs": {
+   "meaning": null,
+   "count": 6,
+   "purity": 1.0
+  },
+  "total sales": {
+   "meaning": "total",
+   "count": 9,
+   "purity": 1.0
+  },
+  "tunai": {
+   "meaning": "receipt_signal",
+   "count": 61,
+   "purity": 0.984
+  }
+ },
+ "ambiguous_or_rare": 196
+}

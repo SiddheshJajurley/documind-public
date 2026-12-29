@@ -1,0 +1,8 @@
+{
+ "source": "CORD train receipts and FATURA train invoices (scripts/build_routing.py)",
+ "narrow_text_chars": 54.0,
+ "receipts": 800,
+ "invoices": 150,
+ "receipts_wider": 0.0025,
+ "invoices_narrower": 0.0867
+}

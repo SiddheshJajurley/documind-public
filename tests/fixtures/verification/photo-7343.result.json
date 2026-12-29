@@ -1,0 +1,2711 @@
+{
+ "currency": null,
+ "decision": {
+  "action": "human_review",
+  "reasons": [
+   "document_number:ocr_document_number_unchecked",
+   "date:failed:R-DATE-001",
+   "line_items_unverified"
+  ]
+ },
+ "document_type": {
+  "invoice_points": 0,
+  "kind": "receipt",
+  "other_title": null,
+  "receipt_points": 5,
+  "signals": [
+   "receipt no",
+   "paid by",
+   "thank you"
+  ]
+ },
+ "fields": {
+  "amount_paid": {
+   "candidates": [],
+   "confidence": 0.9968,
+   "confirmed_by": [
+    "R-PAY-001"
+   ],
+   "derived_from": [],
+   "evidence": [
+    {
+     "bbox": {
+      "x0": 0.7086,
+      "x1": 0.8325,
+      "y0": 0.8617,
+      "y1": 0.8767
+     },
+     "ocr_agreement": 1.0,
+     "read_by": "unanimous",
+     "role": "value",
+     "text": "274.64"
+    },
+    {
+     "bbox": {
+      "x0": 0.062,
+      "x1": 0.1467,
+      "y0": 0.8635,
+      "y1": 0.8791
+     },
+     "ocr_agreement": 1.0,
+     "read_by": "unanimous",
+     "role": "label",
+     "text": "Paid"
+    },
+    {
+     "bbox": {
+      "x0": 0.1659,
+      "x1": 0.2086,
+      "y0": 0.8635,
+      "y1": 0.8807
+     },
+     "ocr_agreement": 1.0,
+     "read_by": "unanimous",
+     "role": "label",
+     "text": "by"
+    },
+    {
+     "bbox": {
+      "x0": 0.2318,
+      "x1": 0.3165,
+      "y0": 0.8635,
+      "y1": 0.8787
+     },
+     "ocr_agreement": 1.0,
+     "read_by": "unanimous",
+     "role": "label",
+     "text": "card"
+    }
+   ],
+   "notes": [],
+   "rate": null,
+   "raw_text": "274.64",
+   "resolution": "single_value",
+   "review": {
+    "reasons": [],
+    "required": false
+   },
+   "status": "extracted",
+   "value": "274.64"
+  },
+  "currency": {
+   "candidates": [],
+   "confidence": null,
+   "confirmed_by": [],
+   "derived_from": [],
+   "evidence": [],
+   "notes": [],
+   "rate": null,
+   "raw_text": null,
+   "resolution": null,
+   "review": {
+    "reasons": [],
+    "required": false
+   },
+   "status": "missing",
+   "value": null
+  },
+  "date": {
+   "candidates": [],
+   "confidence": 0.92,
+   "confirmed_by": [],
+   "derived_from": [],
+   "evidence": [
+    {
+     "bbox": {
+      "x0": 0.1882,
+      "x1": 0.3961,
+      "y0": 0.1201,
+      "y1": 0.1361
+     },
+     "ocr_agreement": 1.0,
+     "read_by": "unanimous",
+     "role": "value",
+     "text": "11/12/2026"
+    },
+    {
+     "bbox": {
+      "x0": 0.0592,
+      "x1": 0.1595,
+      "y0": 0.1219,
+      "y1": 0.1361
+     },
+     "ocr_agreement": 1.0,
+     "read_by": "unanimous",
+     "role": "label",
+     "text": "Date:"
+    }
+   ],
+   "notes": [
+    "date_order:DMY",
+    "date_order_from_configuration"
+   ],
+   "rate": null,
+   "raw_text": "11/12/2026",
+   "resolution": "single_value",
+   "review": {
+    "reasons": [
+     "failed:R-DATE-001"
+    ],
+    "required": true
+   },
+   "status": "extracted",
+   "value": "2026-12-11"
+  },
+  "document_number": {
+   "candidates": [],
+   "confidence": 0.9877,
+   "confirmed_by": [],
+   "derived_from": [],
+   "evidence": [
+    {
+     "bbox": {
+      "x0": 0.2518,
+      "x1": 0.4181,
+      "y0": 0.1476,
+      "y1": 0.163
+     },
+     "ocr_agreement": 1.0,
+     "read_by": "unanimous",
+     "role": "value",
+     "text": "0071-157"
+    },
+    {
+     "bbox": {
+      "x0": 0.0576,
+      "x1": 0.223,
+      "y0": 0.1478,
+      "y1": 0.1652
+     },
+     "ocr_agreement": 1.0,
+     "read_by": "unanimous",
+     "role": "label",
+     "text": "Receipt:"
+    }
+   ],
+   "notes": [],
+   "rate": null,
+   "raw_text": "0071-157",
+   "resolution": "single_value",
+   "review": {
+    "reasons": [
+     "ocr_document_number_unchecked"
+    ],
+    "required": true
+   },
+   "status": "extracted",
+   "value": "0071-157"
+  },
+  "due_date": {
+   "candidates": [],
+   "confidence": null,
+   "confirmed_by": [],
+   "derived_from": [],
+   "evidence": [],
+   "notes": [],
+   "rate": null,
+   "raw_text": null,
+   "resolution": null,
+   "review": {
+    "reasons": [],
+    "required": false
+   },
+   "status": "missing",
+   "value": null
+  },
+  "subtotal": {
+   "candidates": [],
+   "confidence": 0.9954,
+   "confirmed_by": [
+    "R-ARITH-002"
+   ],
+   "derived_from": [],
+   "evidence": [
+    {
+     "bbox": {
+      "x0": 0.7082,
+      "x1": 0.8325,
+      "y0": 0.7671,
+      "y1": 0.7829
+     },
+     "ocr_agreement": 1.0,
+     "read_by": "unanimous",
+     "role": "value",
+     "text": "274.64"
+    },
+    {
+     "bbox": {
+      "x0": 0.0608,
+      "x1": 0.229,
+      "y0": 0.7697,
+      "y1": 0.7845
+     },
+     "ocr_agreement": 1.0,
+     "read_by": "unanimous",
+     "role": "label",
+     "text": "SUBTOTAL"
+    }
+   ],
+   "notes": [],
+   "rate": null,
+   "raw_text": "274.64",
+   "resolution": "single_value",
+   "review": {
+    "reasons": [],
+    "required": false
+   },
+   "status": "extracted",
+   "value": "274.64"
+  },
+  "supplier_name": {
+   "candidates": [],
+   "confidence": 0.9523,
+   "confirmed_by": [],
+   "derived_from": [],
+   "evidence": [
+    {
+     "bbox": {
+      "x0": 0.0584,
+      "x1": 0.2482,
+      "y0": 0.0488,
+      "y1": 0.0684
+     },
+     "ocr_agreement": 1.0,
+     "read_by": "unanimous",
+     "role": "value",
+     "text": "Corner"
+    },
+    {
+     "bbox": {
+      "x0": 0.2842,
+      "x1": 0.4712,
+      "y0": 0.0486,
+      "y1": 0.0678
+     },
+     "ocr_agreement": 1.0,
+     "read_by": "unanimous",
+     "role": "value",
+     "text": "Grocer"
+    }
+   ],
+   "notes": [
+    "chosen_by_layout"
+   ],
+   "rate": null,
+   "raw_text": "Corner Grocer",
+   "resolution": "header_block",
+   "review": {
+    "reasons": [],
+    "required": false
+   },
+   "status": "extracted",
+   "value": "Corner Grocer"
+  },
+  "tax": {
+   "candidates": [],
+   "confidence": 0.9992,
+   "confirmed_by": [
+    "R-ARITH-002",
+    "R-TAX-001"
+   ],
+   "derived_from": [],
+   "evidence": [
+    {
+     "bbox": {
+      "x0": 0.709,
+      "x1": 0.8129,
+      "y0": 0.7949,
+      "y1": 0.81
+     },
+     "ocr_agreement": 1.0,
+     "read_by": "unanimous",
+     "role": "value",
+     "text": "13.08"
+    },
+    {
+     "bbox": {
+      "x0": 0.0612,
+      "x1": 0.1631,
+      "y0": 0.7956,
+      "y1": 0.8117
+     },
+     "ocr_agreement": 0.875,
+     "read_by": "majority",
+     "role": "label",
+     "text": "incl."
+    },
+    {
+     "bbox": {
+      "x0": 0.1882,
+      "x1": 0.2506,
+      "y0": 0.7967,
+      "y1": 0.8107
+     },
+     "ocr_agreement": 1.0,
+     "read_by": "unanimous",
+     "role": "label",
+     "text": "VAT"
+    },
+    {
+     "bbox": {
+      "x0": 0.2738,
+      "x1": 0.3137,
+      "y0": 0.7963,
+      "y1": 0.8107
+     },
+     "ocr_agreement": 1.0,
+     "read_by": "unanimous",
+     "role": "rate",
+     "text": "5%"
+    }
+   ],
+   "notes": [],
+   "rate": "5",
+   "raw_text": "13.08",
+   "resolution": "single_value",
+   "review": {
+    "reasons": [],
+    "required": false
+   },
+   "status": "extracted",
+   "value": "13.08"
+  },
+  "total": {
+   "candidates": [],
+   "confidence": 0.9993,
+   "confirmed_by": [
+    "R-ARITH-002",
+    "R-PAY-001"
+   ],
+   "derived_from": [],
+   "evidence": [
+    {
+     "bbox": {
+      "x0": 0.6651,
+      "x1": 0.8257,
+      "y0": 0.8188,
+      "y1": 0.8368
+     },
+     "ocr_agreement": 1.0,
+     "read_by": "unanimous",
+     "role": "value",
+     "text": "274.64"
+    },
+    {
+     "bbox": {
+      "x0": 0.0612,
+      "x1": 0.1958,
+      "y0": 0.8212,
+      "y1": 0.8378
+     },
+     "ocr_agreement": 1.0,
+     "read_by": "unanimous",
+     "role": "label",
+     "text": "TOTAL"
+    }
+   ],
+   "notes": [],
+   "rate": null,
+   "raw_text": "274.64",
+   "resolution": "single_value",
+   "review": {
+    "reasons": [],
+    "required": false
+   },
+   "status": "extracted",
+   "value": "274.64"
+  }
+ },
+ "item_reread": {
+  "outcome": "no_fit",
+  "rows": [
+   {
+    "line": 4,
+    "original": "370",
+    "readings": [
+     "579",
+     "5:70",
+     "579",
+     "5:70",
+     "5.70",
+     "5.70"
+    ],
+    "used": null,
+    "vote": "5.70"
+   },
+   {
+    "line": 5,
+    "original": "9.31",
+    "readings": [
+     "9.31",
+     "9.31",
+     "9.31",
+     "9.31",
+     "9.31",
+     "9.31"
+    ],
+    "used": null,
+    "vote": "9.31"
+   },
+   {
+    "line": 6,
+    "original": "TS",
+    "readings": [
+     "T2095",
+     "Te93",
+     "7209",
+     "93",
+     "7.53",
+     "7.53"
+    ],
+    "used": null,
+    "vote": "7.53"
+   },
+   {
+    "line": 7,
+    "original": "17.64",
+    "readings": [
+     "17.64",
+     "17.64",
+     "17.64",
+     "17.64",
+     "17.64",
+     "17.64"
+    ],
+    "used": null,
+    "vote": "17.64"
+   },
+   {
+    "line": 9,
+    "original": "4.11",
+    "readings": [
+     "4.11",
+     "4.11",
+     "4.11",
+     "4.11",
+     "4.11",
+     "4.11"
+    ],
+    "used": null,
+    "vote": "4.11"
+   },
+   {
+    "line": 10,
+    "original": "2.06",
+    "readings": [
+     "2.06",
+     "2.06",
+     "2.06",
+     "2.06",
+     "2.06",
+     "2.06"
+    ],
+    "used": null,
+    "vote": "2.06"
+   },
+   {
+    "line": 11,
+    "original": "D9309",
+    "readings": [
+     "99309",
+     "59.59",
+     "99309",
+     "59.59",
+     "55.59",
+     "55.59"
+    ],
+    "used": null,
+    "vote": null
+   },
+   {
+    "line": 13,
+    "original": "2.34",
+    "readings": [
+     "2534",
+     "2.34",
+     "2534",
+     "2.34",
+     "2.34",
+     "2.34"
+    ],
+    "used": null,
+    "vote": "2.34"
+   },
+   {
+    "line": 14,
+    "original": "17.49",
+    "readings": [
+     "17.49",
+     "17.49",
+     "17.49",
+     "17.49",
+     "17.49",
+     "17.49"
+    ],
+    "used": null,
+    "vote": "17.49"
+   },
+   {
+    "line": 15,
+    "original": "L272",
+    "readings": [
+     "U2IZ",
+     "12572",
+     "22",
+     "12572",
+     "12.72",
+     "12.72"
+    ],
+    "used": null,
+    "vote": "12.72"
+   },
+   {
+    "line": 16,
+    "original": "35519",
+    "readings": [
+     "35.19",
+     "35.79",
+     "35.19",
+     "35.79",
+     "35.79",
+     "35.79"
+    ],
+    "used": null,
+    "vote": "35.79"
+   },
+   {
+    "line": 18,
+    "original": "7.78",
+    "readings": [
+     "7.18",
+     "718",
+     "7.18",
+     "718",
+     "7.78",
+     "7.78"
+    ],
+    "used": null,
+    "vote": null
+   },
+   {
+    "line": 19,
+    "original": "29:572",
+    "readings": [
+     "29:12",
+     "29:12",
+     "29:12",
+     "29:12",
+     "29.72",
+     "29.72"
+    ],
+    "used": null,
+    "vote": "29.12"
+   },
+   {
+    "line": 21,
+    "original": "42.60",
+    "readings": [
+     "42.60",
+     "42.60",
+     "42.60",
+     "42.60",
+     "42.60",
+     "42.60"
+    ],
+    "used": null,
+    "vote": "42.60"
+   },
+   {
+    "line": 23,
+    "original": "24.26",
+    "readings": [
+     "24.26",
+     "24.26",
+     "24.26",
+     "24.26",
+     "24.26",
+     "24.26"
+    ],
+    "used": null,
+    "vote": "24.26"
+   }
+  ],
+  "target": "274.64"
+ },
+ "line_items": [
+  {
+   "amount": "370",
+   "description": "Garden gloves",
+   "evidence": [
+    {
+     "bbox": {
+      "x0": 0.0592,
+      "x1": 0.1851,
+      "y0": 0.2021,
+      "y1": 0.2175
+     },
+     "ocr_agreement": 1.0,
+     "read_by": "unanimous",
+     "role": "description",
+     "text": "Garden"
+    },
+    {
+     "bbox": {
+      "x0": 0.2094,
+      "x1": 0.3321,
+      "y0": 0.2021,
+      "y1": 0.2195
+     },
+     "ocr_agreement": 1.0,
+     "read_by": "unanimous",
+     "role": "description",
+     "text": "gloves"
+    },
+    {
+     "bbox": {
+      "x0": 0.7098,
+      "x1": 0.789,
+      "y0": 0.2023,
+      "y1": 0.2145
+     },
+     "ocr_agreement": 0.75,
+     "read_by": "majority",
+     "role": "amount",
+     "text": "370"
+    }
+   ],
+   "line": 4,
+   "notes": [
+    "amount_no_decimal_point"
+   ],
+   "quantity": null,
+   "quantity_inferred": false,
+   "unit_price": null
+  },
+  {
+   "amount": "9.31",
+   "description": "Dish soap",
+   "evidence": [
+    {
+     "bbox": {
+      "x0": 0.0596,
+      "x1": 0.1419,
+      "y0": 0.2286,
+      "y1": 0.245
+     },
+     "ocr_agreement": 1.0,
+     "read_by": "unanimous",
+     "role": "description",
+     "text": "Dish"
+    },
+    {
+     "bbox": {
+      "x0": 0.1675,
+      "x1": 0.2494,
+      "y0": 0.2311,
+      "y1": 0.2465
+     },
+     "ocr_agreement": 1.0,
+     "read_by": "unanimous",
+     "role": "description",
+     "text": "soap"
+    },
+    {
+     "bbox": {
+      "x0": 0.7102,
+      "x1": 0.7902,
+      "y0": 0.2278,
+      "y1": 0.2432
+     },
+     "ocr_agreement": 1.0,
+     "read_by": "unanimous",
+     "role": "amount",
+     "text": "9.31"
+    }
+   ],
+   "line": 5,
+   "notes": [],
+   "quantity": null,
+   "quantity_inferred": false,
+   "unit_price": null
+  },
+  {
+   "amount": null,
+   "description": "Rice lkg TS",
+   "evidence": [
+    {
+     "bbox": {
+      "x0": 0.0588,
+      "x1": 0.1407,
+      "y0": 0.2562,
+      "y1": 0.272
+     },
+     "ocr_agreement": 1.0,
+     "read_by": "unanimous",
+     "role": "description",
+     "text": "Rice"
+    },
+    {
+     "bbox": {
+      "x0": 0.1679,
+      "x1": 0.2266,
+      "y0": 0.2576,
+      "y1": 0.2728
+     },
+     "ocr_agreement": 0.833,
+     "read_by": "majority",
+     "role": "description",
+     "text": "lkg"
+    },
+    {
+     "bbox": {
+      "x0": 0.7098,
+      "x1": 0.789,
+      "y0": 0.2564,
+      "y1": 0.2685
+     },
+     "ocr_agreement": 0.5,
+     "read_by": "majority",
+     "role": "description",
+     "text": "TS"
+    }
+   ],
+   "line": 6,
+   "notes": [
+    "amount_unreadable"
+   ],
+   "quantity": null,
+   "quantity_inferred": false,
+   "unit_price": null
+  },
+  {
+   "amount": "17.64",
+   "description": "Tomatoes",
+   "evidence": [
+    {
+     "bbox": {
+      "x0": 0.0588,
+      "x1": 0.2286,
+      "y0": 0.2835,
+      "y1": 0.2981
+     },
+     "ocr_agreement": 1.0,
+     "read_by": "unanimous",
+     "role": "description",
+     "text": "Tomatoes"
+    },
+    {
+     "bbox": {
+      "x0": 0.7086,
+      "x1": 0.8102,
+      "y0": 0.2821,
+      "y1": 0.2969
+     },
+     "ocr_agreement": 1.0,
+     "read_by": "unanimous",
+     "role": "amount",
+     "text": "17.64"
+    },
+    {
+     "bbox": {
+      "x0": 0.1119,
+      "x1": 0.1291,
+      "y0": 0.3098,
+      "y1": 0.3248
+     },
+     "ocr_agreement": 1.0,
+     "read_by": "unanimous",
+     "role": "quantity_line",
+     "text": "2"
+    },
+    {
+     "bbox": {
+      "x0": 0.1511,
+      "x1": 0.1739,
+      "y0": 0.3062,
+      "y1": 0.3281
+     },
+     "ocr_agreement": 0.625,
+     "read_by": "best_confidence",
+     "role": "quantity_line",
+     "text": "x"
+    },
+    {
+     "bbox": {
+      "x0": 0.1982,
+      "x1": 0.2794,
+      "y0": 0.3094,
+      "y1": 0.3252
+     },
+     "ocr_agreement": 1.0,
+     "read_by": "unanimous",
+     "role": "quantity_line",
+     "text": "8.82"
+    }
+   ],
+   "line": 7,
+   "notes": [],
+   "quantity": "2",
+   "quantity_inferred": false,
+   "unit_price": "8.82"
+  },
+  {
+   "amount": "4.11",
+   "description": "Oat biscuits",
+   "evidence": [
+    {
+     "bbox": {
+      "x0": 0.0584,
+      "x1": 0.1219,
+      "y0": 0.338,
+      "y1": 0.3524
+     },
+     "ocr_agreement": 1.0,
+     "read_by": "unanimous",
+     "role": "description",
+     "text": "Oat"
+    },
+    {
+     "bbox": {
+      "x0": 0.1435,
+      "x1": 0.3122,
+      "y0": 0.3372,
+      "y1": 0.352
+     },
+     "ocr_agreement": 1.0,
+     "read_by": "unanimous",
+     "role": "description",
+     "text": "biscuits"
+    },
+    {
+     "bbox": {
+      "x0": 0.709,
+      "x1": 0.7898,
+      "y0": 0.3362,
+      "y1": 0.3512
+     },
+     "ocr_agreement": 1.0,
+     "read_by": "unanimous",
+     "role": "amount",
+     "text": "4.11"
+    }
+   ],
+   "line": 9,
+   "notes": [],
+   "quantity": null,
+   "quantity_inferred": false,
+   "unit_price": null
+  },
+  {
+   "amount": "2.06",
+   "description": "Milk 1L",
+   "evidence": [
+    {
+     "bbox": {
+      "x0": 0.0572,
+      "x1": 0.1435,
+      "y0": 0.3643,
+      "y1": 0.3789
+     },
+     "ocr_agreement": 1.0,
+     "read_by": "unanimous",
+     "role": "description",
+     "text": "Milk"
+    },
+    {
+     "bbox": {
+      "x0": 0.1675,
+      "x1": 0.2062,
+      "y0": 0.3643,
+      "y1": 0.3789
+     },
+     "ocr_agreement": 1.0,
+     "read_by": "unanimous",
+     "role": "description",
+     "text": "1L"
+    },
+    {
+     "bbox": {
+      "x0": 0.7086,
+      "x1": 0.7902,
+      "y0": 0.3629,
+      "y1": 0.3783
+     },
+     "ocr_agreement": 1.0,
+     "read_by": "unanimous",
+     "role": "amount",
+     "text": "2.06"
+    }
+   ],
+   "line": 10,
+   "notes": [],
+   "quantity": null,
+   "quantity_inferred": false,
+   "unit_price": null
+  },
+  {
+   "amount": null,
+   "description": "Light bulb LED D9309",
+   "evidence": [
+    {
+     "bbox": {
+      "x0": 0.0596,
+      "x1": 0.1639,
+      "y0": 0.391,
+      "y1": 0.4087
+     },
+     "ocr_agreement": 1.0,
+     "read_by": "unanimous",
+     "role": "description",
+     "text": "Light"
+    },
+    {
+     "bbox": {
+      "x0": 0.1859,
+      "x1": 0.2702,
+      "y0": 0.391,
+      "y1": 0.4066
+     },
+     "ocr_agreement": 1.0,
+     "read_by": "unanimous",
+     "role": "description",
+     "text": "bulb"
+    },
+    {
+     "bbox": {
+      "x0": 0.2946,
+      "x1": 0.3545,
+      "y0": 0.3915,
+      "y1": 0.4062
+     },
+     "ocr_agreement": 1.0,
+     "read_by": "unanimous",
+     "role": "description",
+     "text": "LED"
+    },
+    {
+     "bbox": {
+      "x0": 0.7098,
+      "x1": 0.8106,
+      "y0": 0.3913,
+      "y1": 0.4034
+     },
+     "ocr_agreement": 0.6,
+     "read_by": "majority",
+     "role": "description",
+     "text": "D9309"
+    },
+    {
+     "bbox": {
+      "x0": 0.1127,
+      "x1": 0.1301,
+      "y0": 0.4177,
+      "y1": 0.4341
+     },
+     "ocr_agreement": 0.875,
+     "read_by": "majority",
+     "role": "quantity_line",
+     "text": "3"
+    },
+    {
+     "bbox": {
+      "x0": 0.1583,
+      "x1": 0.1787,
+      "y0": 0.4156,
+      "y1": 0.4362
+     },
+     "ocr_agreement": 0.929,
+     "read_by": "best_confidence",
+     "role": "quantity_line",
+     "text": "x"
+    },
+    {
+     "bbox": {
+      "x0": 0.199,
+      "x1": 0.301,
+      "y0": 0.4156,
+      "y1": 0.4362
+     },
+     "ocr_agreement": 0.929,
+     "read_by": "best_confidence",
+     "role": "quantity_line",
+     "text": "18.53"
+    }
+   ],
+   "line": 11,
+   "notes": [
+    "amount_unreadable"
+   ],
+   "quantity": "3",
+   "quantity_inferred": false,
+   "unit_price": "18.53"
+  },
+  {
+   "amount": "2.34",
+   "description": "Chicken breast",
+   "evidence": [
+    {
+     "bbox": {
+      "x0": 0.0596,
+      "x1": 0.205,
+      "y0": 0.4453,
+      "y1": 0.4601
+     },
+     "ocr_agreement": 1.0,
+     "read_by": "unanimous",
+     "role": "description",
+     "text": "Chicken"
+    },
+    {
+     "bbox": {
+      "x0": 0.2294,
+      "x1": 0.3553,
+      "y0": 0.4453,
+      "y1": 0.4601
+     },
+     "ocr_agreement": 1.0,
+     "read_by": "unanimous",
+     "role": "description",
+     "text": "breast"
+    },
+    {
+     "bbox": {
+      "x0": 0.7078,
+      "x1": 0.791,
+      "y0": 0.4439,
+      "y1": 0.4591
+     },
+     "ocr_agreement": 1.0,
+     "read_by": "unanimous",
+     "role": "amount",
+     "text": "2.34"
+    }
+   ],
+   "line": 13,
+   "notes": [],
+   "quantity": null,
+   "quantity_inferred": false,
+   "unit_price": null
+  },
+  {
+   "amount": "17.49",
+   "description": "Batteries AA x4",
+   "evidence": [
+    {
+     "bbox": {
+      "x0": 0.0588,
+      "x1": 0.2486,
+      "y0": 0.4719,
+      "y1": 0.4874
+     },
+     "ocr_agreement": 1.0,
+     "read_by": "unanimous",
+     "role": "description",
+     "text": "Batteries"
+    },
+    {
+     "bbox": {
+      "x0": 0.2722,
+      "x1": 0.3137,
+      "y0": 0.4725,
+      "y1": 0.4868
+     },
+     "ocr_agreement": 1.0,
+     "read_by": "unanimous",
+     "role": "description",
+     "text": "AA"
+    },
+    {
+     "bbox": {
+      "x0": 0.3357,
+      "x1": 0.3745,
+      "y0": 0.4716,
+      "y1": 0.4864
+     },
+     "ocr_agreement": 1.0,
+     "read_by": "unanimous",
+     "role": "description",
+     "text": "x4"
+    },
+    {
+     "bbox": {
+      "x0": 0.709,
+      "x1": 0.8125,
+      "y0": 0.4708,
+      "y1": 0.4858
+     },
+     "ocr_agreement": 1.0,
+     "read_by": "unanimous",
+     "role": "amount",
+     "text": "17.49"
+    }
+   ],
+   "line": 14,
+   "notes": [],
+   "quantity": null,
+   "quantity_inferred": false,
+   "unit_price": null
+  },
+  {
+   "amount": null,
+   "description": "Eggs x12 L272",
+   "evidence": [
+    {
+     "bbox": {
+      "x0": 0.0596,
+      "x1": 0.1423,
+      "y0": 0.5,
+      "y1": 0.5168
+     },
+     "ocr_agreement": 1.0,
+     "read_by": "unanimous",
+     "role": "description",
+     "text": "Eggs"
+    },
+    {
+     "bbox": {
+      "x0": 0.1679,
+      "x1": 0.2262,
+      "y0": 0.4992,
+      "y1": 0.5144
+     },
+     "ocr_agreement": 1.0,
+     "read_by": "unanimous",
+     "role": "description",
+     "text": "x12"
+    },
+    {
+     "bbox": {
+      "x0": 0.711,
+      "x1": 0.8106,
+      "y0": 0.4994,
+      "y1": 0.5115
+     },
+     "ocr_agreement": 0.8,
+     "read_by": "majority",
+     "role": "description",
+     "text": "L272"
+    }
+   ],
+   "line": 15,
+   "notes": [
+    "amount_unreadable"
+   ],
+   "quantity": null,
+   "quantity_inferred": false,
+   "unit_price": null
+  },
+  {
+   "amount": "35519",
+   "description": "Plasters x20",
+   "evidence": [
+    {
+     "bbox": {
+      "x0": 0.0596,
+      "x1": 0.2286,
+      "y0": 0.5261,
+      "y1": 0.5411
+     },
+     "ocr_agreement": 1.0,
+     "read_by": "unanimous",
+     "role": "description",
+     "text": "Plasters"
+    },
+    {
+     "bbox": {
+      "x0": 0.2518,
+      "x1": 0.3137,
+      "y0": 0.5257,
+      "y1": 0.5409
+     },
+     "ocr_agreement": 1.0,
+     "read_by": "unanimous",
+     "role": "description",
+     "text": "x20"
+    },
+    {
+     "bbox": {
+      "x0": 0.7098,
+      "x1": 0.8118,
+      "y0": 0.5261,
+      "y1": 0.5383
+     },
+     "ocr_agreement": 0.8,
+     "read_by": "majority",
+     "role": "amount",
+     "text": "35519"
+    },
+    {
+     "bbox": {
+      "x0": 0.1139,
+      "x1": 0.1379,
+      "y0": 0.5498,
+      "y1": 0.5705
+     },
+     "ocr_agreement": 0.831,
+     "read_by": "best_confidence",
+     "role": "quantity_line",
+     "text": "3"
+    },
+    {
+     "bbox": {
+      "x0": 0.1547,
+      "x1": 0.1787,
+      "y0": 0.5498,
+      "y1": 0.5705
+     },
+     "ocr_agreement": 0.831,
+     "read_by": "best_confidence",
+     "role": "quantity_line",
+     "text": "x"
+    },
+    {
+     "bbox": {
+      "x0": 0.1954,
+      "x1": 0.307,
+      "y0": 0.5498,
+      "y1": 0.5705
+     },
+     "ocr_agreement": 0.831,
+     "read_by": "best_confidence",
+     "role": "quantity_line",
+     "text": "11.93"
+    }
+   ],
+   "line": 16,
+   "notes": [
+    "amount_no_decimal_point"
+   ],
+   "quantity": "3",
+   "quantity_inferred": false,
+   "unit_price": "11.93"
+  },
+  {
+   "amount": "7.78",
+   "description": "Orange juice 1L",
+   "evidence": [
+    {
+     "bbox": {
+      "x0": 0.06,
+      "x1": 0.1847,
+      "y0": 0.5806,
+      "y1": 0.5974
+     },
+     "ocr_agreement": 1.0,
+     "read_by": "unanimous",
+     "role": "description",
+     "text": "Orange"
+    },
+    {
+     "bbox": {
+      "x0": 0.2094,
+      "x1": 0.3141,
+      "y0": 0.5792,
+      "y1": 0.5974
+     },
+     "ocr_agreement": 1.0,
+     "read_by": "unanimous",
+     "role": "description",
+     "text": "juice"
+    },
+    {
+     "bbox": {
+      "x0": 0.3369,
+      "x1": 0.3769,
+      "y0": 0.5796,
+      "y1": 0.5948
+     },
+     "ocr_agreement": 1.0,
+     "read_by": "unanimous",
+     "role": "description",
+     "text": "1L"
+    },
+    {
+     "bbox": {
+      "x0": 0.709,
+      "x1": 0.7898,
+      "y0": 0.5786,
+      "y1": 0.5938
+     },
+     "ocr_agreement": 1.0,
+     "read_by": "unanimous",
+     "role": "amount",
+     "text": "7.78"
+    }
+   ],
+   "line": 18,
+   "notes": [],
+   "quantity": null,
+   "quantity_inferred": false,
+   "unit_price": null
+  },
+  {
+   "amount": null,
+   "description": "Paper towels 29:572",
+   "evidence": [
+    {
+     "bbox": {
+      "x0": 0.0616,
+      "x1": 0.1639,
+      "y0": 0.6079,
+      "y1": 0.6247
+     },
+     "ocr_agreement": 1.0,
+     "read_by": "unanimous",
+     "role": "description",
+     "text": "Paper"
+    },
+    {
+     "bbox": {
+      "x0": 0.1882,
+      "x1": 0.3118,
+      "y0": 0.6075,
+      "y1": 0.6223
+     },
+     "ocr_agreement": 1.0,
+     "read_by": "unanimous",
+     "role": "description",
+     "text": "towels"
+    },
+    {
+     "bbox": {
+      "x0": 0.7098,
+      "x1": 0.8106,
+      "y0": 0.6069,
+      "y1": 0.6191
+     },
+     "ocr_agreement": 0.833,
+     "read_by": "majority",
+     "role": "description",
+     "text": "29:572"
+    },
+    {
+     "bbox": {
+      "x0": 0.1121,
+      "x1": 0.1307,
+      "y0": 0.6334,
+      "y1": 0.6495
+     },
+     "ocr_agreement": 0.917,
+     "read_by": "majority",
+     "role": "quantity_line",
+     "text": "2"
+    },
+    {
+     "bbox": {
+      "x0": 0.1571,
+      "x1": 0.1775,
+      "y0": 0.6352,
+      "y1": 0.6495
+     },
+     "ocr_agreement": 0.917,
+     "read_by": "majority",
+     "role": "quantity_line",
+     "text": "x"
+    },
+    {
+     "bbox": {
+      "x0": 0.2002,
+      "x1": 0.3034,
+      "y0": 0.6337,
+      "y1": 0.6486
+     },
+     "ocr_agreement": 1.0,
+     "read_by": "unanimous",
+     "role": "quantity_line",
+     "text": "14.86"
+    }
+   ],
+   "line": 19,
+   "notes": [
+    "amount_unreadable"
+   ],
+   "quantity": "2",
+   "quantity_inferred": false,
+   "unit_price": "14.86"
+  },
+  {
+   "amount": "42.60",
+   "description": "Cheddar 200g",
+   "evidence": [
+    {
+     "bbox": {
+      "x0": 0.0612,
+      "x1": 0.2082,
+      "y0": 0.6612,
+      "y1": 0.6766
+     },
+     "ocr_agreement": 1.0,
+     "read_by": "unanimous",
+     "role": "description",
+     "text": "Cheddar"
+    },
+    {
+     "bbox": {
+      "x0": 0.231,
+      "x1": 0.3157,
+      "y0": 0.6608,
+      "y1": 0.6786
+     },
+     "ocr_agreement": 1.0,
+     "read_by": "unanimous",
+     "role": "description",
+     "text": "200g"
+    },
+    {
+     "bbox": {
+      "x0": 0.7098,
+      "x1": 0.8114,
+      "y0": 0.6596,
+      "y1": 0.6748
+     },
+     "ocr_agreement": 1.0,
+     "read_by": "unanimous",
+     "role": "amount",
+     "text": "42.60"
+    },
+    {
+     "bbox": {
+      "x0": 0.1091,
+      "x1": 0.1319,
+      "y0": 0.6853,
+      "y1": 0.706
+     },
+     "ocr_agreement": 0.708,
+     "read_by": "best_confidence",
+     "role": "quantity_line",
+     "text": "2"
+    },
+    {
+     "bbox": {
+      "x0": 0.1571,
+      "x1": 0.1799,
+      "y0": 0.6853,
+      "y1": 0.706
+     },
+     "ocr_agreement": 0.708,
+     "read_by": "best_confidence",
+     "role": "quantity_line",
+     "text": "x"
+    },
+    {
+     "bbox": {
+      "x0": 0.199,
+      "x1": 0.3046,
+      "y0": 0.6871,
+      "y1": 0.7035
+     },
+     "ocr_agreement": 0.958,
+     "read_by": "majority",
+     "role": "quantity_line",
+     "text": "21.30"
+    }
+   ],
+   "line": 21,
+   "notes": [],
+   "quantity": "2",
+   "quantity_inferred": false,
+   "unit_price": "21.30"
+  },
+  {
+   "amount": "24.26",
+   "description": "Olive oil 500ml",
+   "evidence": [
+    {
+     "bbox": {
+      "x0": 0.06,
+      "x1": 0.1639,
+      "y0": 0.7147,
+      "y1": 0.7294
+     },
+     "ocr_agreement": 1.0,
+     "read_by": "unanimous",
+     "role": "description",
+     "text": "Olive"
+    },
+    {
+     "bbox": {
+      "x0": 0.1898,
+      "x1": 0.249,
+      "y0": 0.7143,
+      "y1": 0.7294
+     },
+     "ocr_agreement": 1.0,
+     "read_by": "unanimous",
+     "role": "description",
+     "text": "oil"
+    },
+    {
+     "bbox": {
+      "x0": 0.2762,
+      "x1": 0.3761,
+      "y0": 0.7143,
+      "y1": 0.729
+     },
+     "ocr_agreement": 1.0,
+     "read_by": "unanimous",
+     "role": "description",
+     "text": "500ml"
+    },
+    {
+     "bbox": {
+      "x0": 0.7082,
+      "x1": 0.8133,
+      "y0": 0.7136,
+      "y1": 0.7286
+     },
+     "ocr_agreement": 1.0,
+     "read_by": "unanimous",
+     "role": "amount",
+     "text": "24.26"
+    }
+   ],
+   "line": 23,
+   "notes": [],
+   "quantity": null,
+   "quantity_inferred": false,
+   "unit_price": null
+  }
+ ],
+ "line_items_status": "unverified",
+ "llm": null,
+ "readability": {
+  "action": "human_review",
+  "reasons": [
+   "uncertain_numbers"
+  ],
+  "text_height_px": 18.0,
+  "uncertain_examples": [
+   "x 18.53/x018.53/x:18.53",
+   "3 x 11.93/82 x211593'/3.x 11593",
+   "3 x 11.93/82 x211593'/3.x 11593",
+   "55.59/D9309",
+   "2 x/2:/20x,"
+  ]
+ },
+ "schema_id": "receipt/1.0.0",
+ "settings": {
+  "date_order": "DMY",
+  "tolerance": "0"
+ },
+ "source": {
+  "file": null,
+  "ocr": "tesseract+rapidocr (voter weight 2)",
+  "pages": 1,
+  "pages_ignored": 0,
+  "path": "photo",
+  "sha256": "25363798361d167ae3a7d567e4daa501e50804283a97c2e9b3de2b5d6cfabf76",
+  "text_layer_check": null
+ },
+ "tax_included": true,
+ "validation": [
+  {
+   "expected": null,
+   "fields": [
+    "line_items",
+    "subtotal"
+   ],
+   "message": "4 of 15 item rows have no readable amount",
+   "observed": null,
+   "outcome": "unable_to_evaluate",
+   "rule": "R-ARITH-001",
+   "severity": "error"
+  },
+  {
+   "expected": "274.64",
+   "fields": [
+    "total",
+    "subtotal",
+    "tax"
+   ],
+   "message": "total should equal subtotal (tax included or no tax)",
+   "observed": "274.64",
+   "outcome": "pass",
+   "rule": "R-ARITH-002",
+   "severity": "error"
+  },
+  {
+   "expected": "17.64",
+   "fields": [
+    "line_items[7]"
+   ],
+   "message": "2 x 8.82 for 'Tomatoes'",
+   "observed": "17.64",
+   "outcome": "pass",
+   "rule": "R-ARITH-003",
+   "severity": "error"
+  },
+  {
+   "expected": "35.79",
+   "fields": [
+    "line_items[16]"
+   ],
+   "message": "3 x 11.93 for 'Plasters x20'",
+   "observed": "35519",
+   "outcome": "fail",
+   "rule": "R-ARITH-003",
+   "severity": "error"
+  },
+  {
+   "expected": "42.60",
+   "fields": [
+    "line_items[21]"
+   ],
+   "message": "2 x 21.30 for 'Cheddar 200g'",
+   "observed": "42.60",
+   "outcome": "pass",
+   "rule": "R-ARITH-003",
+   "severity": "error"
+  },
+  {
+   "expected": "13.08",
+   "fields": [
+    "tax"
+   ],
+   "message": "tax should equal total x 5 / (100 + 5)",
+   "observed": "13.08",
+   "outcome": "pass",
+   "rule": "R-TAX-001",
+   "severity": "warning"
+  },
+  {
+   "expected": "274.64",
+   "fields": [
+    "amount_paid",
+    "total"
+   ],
+   "message": "paid in full",
+   "observed": "274.64",
+   "outcome": "pass",
+   "rule": "R-PAY-001",
+   "severity": "warning"
+  },
+  {
+   "expected": null,
+   "fields": [
+    "date"
+   ],
+   "message": "date must be between 2000-01-01 and tomorrow",
+   "observed": "2026-12-11",
+   "outcome": "fail",
+   "rule": "R-DATE-001",
+   "severity": "error"
+  },
+  {
+   "expected": null,
+   "fields": [
+    "total",
+    "date",
+    "document_number"
+   ],
+   "message": "required fields present",
+   "observed": null,
+   "outcome": "pass",
+   "rule": "R-REQ-001",
+   "severity": "error"
+  }
+ ],
+ "words": [
+  {
+   "bbox": {
+    "x0": 0.0584,
+    "x1": 0.2482,
+    "y0": 0.0488,
+    "y1": 0.0684
+   },
+   "ocr_agreement": 1.0,
+   "read_by": "unanimous",
+   "text": "Corner"
+  },
+  {
+   "bbox": {
+    "x0": 0.2842,
+    "x1": 0.4712,
+    "y0": 0.0486,
+    "y1": 0.0678
+   },
+   "ocr_agreement": 1.0,
+   "read_by": "unanimous",
+   "text": "Grocer"
+  },
+  {
+   "bbox": {
+    "x0": 0.0604,
+    "x1": 0.0983,
+    "y0": 0.0936,
+    "y1": 0.1094
+   },
+   "ocr_agreement": 1.0,
+   "read_by": "unanimous",
+   "text": "12"
+  },
+  {
+   "bbox": {
+    "x0": 0.1227,
+    "x1": 0.2042,
+    "y0": 0.0936,
+    "y1": 0.1114
+   },
+   "ocr_agreement": 1.0,
+   "read_by": "unanimous",
+   "text": "High"
+  },
+  {
+   "bbox": {
+    "x0": 0.229,
+    "x1": 0.3533,
+    "y0": 0.0938,
+    "y1": 0.1092
+   },
+   "ocr_agreement": 1.0,
+   "read_by": "unanimous",
+   "text": "Street"
+  },
+  {
+   "bbox": {
+    "x0": 0.1882,
+    "x1": 0.3961,
+    "y0": 0.1201,
+    "y1": 0.1361
+   },
+   "ocr_agreement": 1.0,
+   "read_by": "unanimous",
+   "text": "11/12/2026"
+  },
+  {
+   "bbox": {
+    "x0": 0.0576,
+    "x1": 0.223,
+    "y0": 0.1478,
+    "y1": 0.1652
+   },
+   "ocr_agreement": 1.0,
+   "read_by": "unanimous",
+   "text": "Receipt:"
+  },
+  {
+   "bbox": {
+    "x0": 0.0592,
+    "x1": 0.1595,
+    "y0": 0.1219,
+    "y1": 0.1361
+   },
+   "ocr_agreement": 1.0,
+   "read_by": "unanimous",
+   "text": "Date:"
+  },
+  {
+   "bbox": {
+    "x0": 0.4217,
+    "x1": 0.5248,
+    "y0": 0.1201,
+    "y1": 0.1351
+   },
+   "ocr_agreement": 1.0,
+   "read_by": "unanimous",
+   "text": "10:38"
+  },
+  {
+   "bbox": {
+    "x0": 0.2518,
+    "x1": 0.4181,
+    "y0": 0.1476,
+    "y1": 0.163
+   },
+   "ocr_agreement": 1.0,
+   "read_by": "unanimous",
+   "text": "0071-157"
+  },
+  {
+   "bbox": {
+    "x0": 0.2094,
+    "x1": 0.3321,
+    "y0": 0.2021,
+    "y1": 0.2195
+   },
+   "ocr_agreement": 1.0,
+   "read_by": "unanimous",
+   "text": "gloves"
+  },
+  {
+   "bbox": {
+    "x0": 0.0592,
+    "x1": 0.1851,
+    "y0": 0.2021,
+    "y1": 0.2175
+   },
+   "ocr_agreement": 1.0,
+   "read_by": "unanimous",
+   "text": "Garden"
+  },
+  {
+   "bbox": {
+    "x0": 0.0596,
+    "x1": 0.1419,
+    "y0": 0.2286,
+    "y1": 0.245
+   },
+   "ocr_agreement": 1.0,
+   "read_by": "unanimous",
+   "text": "Dish"
+  },
+  {
+   "bbox": {
+    "x0": 0.1511,
+    "x1": 0.1739,
+    "y0": 0.3062,
+    "y1": 0.3281
+   },
+   "ocr_agreement": 0.625,
+   "read_by": "best_confidence",
+   "text": "x"
+  },
+  {
+   "bbox": {
+    "x0": 0.7102,
+    "x1": 0.7902,
+    "y0": 0.2278,
+    "y1": 0.2432
+   },
+   "ocr_agreement": 1.0,
+   "read_by": "unanimous",
+   "text": "9.31"
+  },
+  {
+   "bbox": {
+    "x0": 0.1675,
+    "x1": 0.2494,
+    "y0": 0.2311,
+    "y1": 0.2465
+   },
+   "ocr_agreement": 1.0,
+   "read_by": "unanimous",
+   "text": "soap"
+  },
+  {
+   "bbox": {
+    "x0": 0.0588,
+    "x1": 0.1407,
+    "y0": 0.2562,
+    "y1": 0.272
+   },
+   "ocr_agreement": 1.0,
+   "read_by": "unanimous",
+   "text": "Rice"
+  },
+  {
+   "bbox": {
+    "x0": 0.1679,
+    "x1": 0.2266,
+    "y0": 0.2576,
+    "y1": 0.2728
+   },
+   "ocr_agreement": 0.833,
+   "read_by": "majority",
+   "text": "lkg"
+  },
+  {
+   "bbox": {
+    "x0": 0.7098,
+    "x1": 0.789,
+    "y0": 0.2023,
+    "y1": 0.2145
+   },
+   "ocr_agreement": 0.75,
+   "read_by": "majority",
+   "text": "370"
+  },
+  {
+   "bbox": {
+    "x0": 0.0588,
+    "x1": 0.2286,
+    "y0": 0.2835,
+    "y1": 0.2981
+   },
+   "ocr_agreement": 1.0,
+   "read_by": "unanimous",
+   "text": "Tomatoes"
+  },
+  {
+   "bbox": {
+    "x0": 0.1982,
+    "x1": 0.2794,
+    "y0": 0.3094,
+    "y1": 0.3252
+   },
+   "ocr_agreement": 1.0,
+   "read_by": "unanimous",
+   "text": "8.82"
+  },
+  {
+   "bbox": {
+    "x0": 0.7086,
+    "x1": 0.8102,
+    "y0": 0.2821,
+    "y1": 0.2969
+   },
+   "ocr_agreement": 1.0,
+   "read_by": "unanimous",
+   "text": "17.64"
+  },
+  {
+   "bbox": {
+    "x0": 0.1119,
+    "x1": 0.1291,
+    "y0": 0.3098,
+    "y1": 0.3248
+   },
+   "ocr_agreement": 1.0,
+   "read_by": "unanimous",
+   "text": "2"
+  },
+  {
+   "bbox": {
+    "x0": 0.1583,
+    "x1": 0.1787,
+    "y0": 0.4156,
+    "y1": 0.4362
+   },
+   "ocr_agreement": 0.929,
+   "read_by": "best_confidence",
+   "text": "x"
+  },
+  {
+   "bbox": {
+    "x0": 0.199,
+    "x1": 0.301,
+    "y0": 0.4156,
+    "y1": 0.4362
+   },
+   "ocr_agreement": 0.929,
+   "read_by": "best_confidence",
+   "text": "18.53"
+  },
+  {
+   "bbox": {
+    "x0": 0.7098,
+    "x1": 0.789,
+    "y0": 0.2564,
+    "y1": 0.2685
+   },
+   "ocr_agreement": 0.5,
+   "read_by": "majority",
+   "text": "TS"
+  },
+  {
+   "bbox": {
+    "x0": 0.0596,
+    "x1": 0.1639,
+    "y0": 0.391,
+    "y1": 0.4087
+   },
+   "ocr_agreement": 1.0,
+   "read_by": "unanimous",
+   "text": "Light"
+  },
+  {
+   "bbox": {
+    "x0": 0.1435,
+    "x1": 0.3122,
+    "y0": 0.3372,
+    "y1": 0.352
+   },
+   "ocr_agreement": 1.0,
+   "read_by": "unanimous",
+   "text": "biscuits"
+  },
+  {
+   "bbox": {
+    "x0": 0.709,
+    "x1": 0.7898,
+    "y0": 0.3362,
+    "y1": 0.3512
+   },
+   "ocr_agreement": 1.0,
+   "read_by": "unanimous",
+   "text": "4.11"
+  },
+  {
+   "bbox": {
+    "x0": 0.0584,
+    "x1": 0.1219,
+    "y0": 0.338,
+    "y1": 0.3524
+   },
+   "ocr_agreement": 1.0,
+   "read_by": "unanimous",
+   "text": "Oat"
+  },
+  {
+   "bbox": {
+    "x0": 0.7086,
+    "x1": 0.7902,
+    "y0": 0.3629,
+    "y1": 0.3783
+   },
+   "ocr_agreement": 1.0,
+   "read_by": "unanimous",
+   "text": "2.06"
+  },
+  {
+   "bbox": {
+    "x0": 0.0572,
+    "x1": 0.1435,
+    "y0": 0.3643,
+    "y1": 0.3789
+   },
+   "ocr_agreement": 1.0,
+   "read_by": "unanimous",
+   "text": "Milk"
+  },
+  {
+   "bbox": {
+    "x0": 0.1675,
+    "x1": 0.2062,
+    "y0": 0.3643,
+    "y1": 0.3789
+   },
+   "ocr_agreement": 1.0,
+   "read_by": "unanimous",
+   "text": "1L"
+  },
+  {
+   "bbox": {
+    "x0": 0.1127,
+    "x1": 0.1301,
+    "y0": 0.4177,
+    "y1": 0.4341
+   },
+   "ocr_agreement": 0.875,
+   "read_by": "majority",
+   "text": "3"
+  },
+  {
+   "bbox": {
+    "x0": 0.1859,
+    "x1": 0.2702,
+    "y0": 0.391,
+    "y1": 0.4066
+   },
+   "ocr_agreement": 1.0,
+   "read_by": "unanimous",
+   "text": "bulb"
+  },
+  {
+   "bbox": {
+    "x0": 0.1139,
+    "x1": 0.1379,
+    "y0": 0.5498,
+    "y1": 0.5705
+   },
+   "ocr_agreement": 0.831,
+   "read_by": "best_confidence",
+   "text": "3"
+  },
+  {
+   "bbox": {
+    "x0": 0.1547,
+    "x1": 0.1787,
+    "y0": 0.5498,
+    "y1": 0.5705
+   },
+   "ocr_agreement": 0.831,
+   "read_by": "best_confidence",
+   "text": "x"
+  },
+  {
+   "bbox": {
+    "x0": 0.1954,
+    "x1": 0.307,
+    "y0": 0.5498,
+    "y1": 0.5705
+   },
+   "ocr_agreement": 0.831,
+   "read_by": "best_confidence",
+   "text": "11.93"
+  },
+  {
+   "bbox": {
+    "x0": 0.2946,
+    "x1": 0.3545,
+    "y0": 0.3915,
+    "y1": 0.4062
+   },
+   "ocr_agreement": 1.0,
+   "read_by": "unanimous",
+   "text": "LED"
+  },
+  {
+   "bbox": {
+    "x0": 0.0596,
+    "x1": 0.1423,
+    "y0": 0.5,
+    "y1": 0.5168
+   },
+   "ocr_agreement": 1.0,
+   "read_by": "unanimous",
+   "text": "Eggs"
+  },
+  {
+   "bbox": {
+    "x0": 0.7078,
+    "x1": 0.791,
+    "y0": 0.4439,
+    "y1": 0.4591
+   },
+   "ocr_agreement": 1.0,
+   "read_by": "unanimous",
+   "text": "2.34"
+  },
+  {
+   "bbox": {
+    "x0": 0.0588,
+    "x1": 0.2486,
+    "y0": 0.4719,
+    "y1": 0.4874
+   },
+   "ocr_agreement": 1.0,
+   "read_by": "unanimous",
+   "text": "Batteries"
+  },
+  {
+   "bbox": {
+    "x0": 0.0596,
+    "x1": 0.205,
+    "y0": 0.4453,
+    "y1": 0.4601
+   },
+   "ocr_agreement": 1.0,
+   "read_by": "unanimous",
+   "text": "Chicken"
+  },
+  {
+   "bbox": {
+    "x0": 0.2294,
+    "x1": 0.3553,
+    "y0": 0.4453,
+    "y1": 0.4601
+   },
+   "ocr_agreement": 1.0,
+   "read_by": "unanimous",
+   "text": "breast"
+  },
+  {
+   "bbox": {
+    "x0": 0.2094,
+    "x1": 0.3141,
+    "y0": 0.5792,
+    "y1": 0.5974
+   },
+   "ocr_agreement": 1.0,
+   "read_by": "unanimous",
+   "text": "juice"
+  },
+  {
+   "bbox": {
+    "x0": 0.3357,
+    "x1": 0.3745,
+    "y0": 0.4716,
+    "y1": 0.4864
+   },
+   "ocr_agreement": 1.0,
+   "read_by": "unanimous",
+   "text": "x4"
+  },
+  {
+   "bbox": {
+    "x0": 0.709,
+    "x1": 0.8125,
+    "y0": 0.4708,
+    "y1": 0.4858
+   },
+   "ocr_agreement": 1.0,
+   "read_by": "unanimous",
+   "text": "17.49"
+  },
+  {
+   "bbox": {
+    "x0": 0.1679,
+    "x1": 0.2262,
+    "y0": 0.4992,
+    "y1": 0.5144
+   },
+   "ocr_agreement": 1.0,
+   "read_by": "unanimous",
+   "text": "x12"
+  },
+  {
+   "bbox": {
+    "x0": 0.2722,
+    "x1": 0.3137,
+    "y0": 0.4725,
+    "y1": 0.4868
+   },
+   "ocr_agreement": 1.0,
+   "read_by": "unanimous",
+   "text": "AA"
+  },
+  {
+   "bbox": {
+    "x0": 0.7098,
+    "x1": 0.8106,
+    "y0": 0.3913,
+    "y1": 0.4034
+   },
+   "ocr_agreement": 0.6,
+   "read_by": "majority",
+   "text": "D9309"
+  },
+  {
+   "bbox": {
+    "x0": 0.1091,
+    "x1": 0.1319,
+    "y0": 0.6853,
+    "y1": 0.706
+   },
+   "ocr_agreement": 0.708,
+   "read_by": "best_confidence",
+   "text": "2"
+  },
+  {
+   "bbox": {
+    "x0": 0.1571,
+    "x1": 0.1799,
+    "y0": 0.6853,
+    "y1": 0.706
+   },
+   "ocr_agreement": 0.708,
+   "read_by": "best_confidence",
+   "text": "x"
+  },
+  {
+   "bbox": {
+    "x0": 0.06,
+    "x1": 0.1847,
+    "y0": 0.5806,
+    "y1": 0.5974
+   },
+   "ocr_agreement": 1.0,
+   "read_by": "unanimous",
+   "text": "Orange"
+  },
+  {
+   "bbox": {
+    "x0": 0.2518,
+    "x1": 0.3137,
+    "y0": 0.5257,
+    "y1": 0.5409
+   },
+   "ocr_agreement": 1.0,
+   "read_by": "unanimous",
+   "text": "x20"
+  },
+  {
+   "bbox": {
+    "x0": 0.0596,
+    "x1": 0.2286,
+    "y0": 0.5261,
+    "y1": 0.5411
+   },
+   "ocr_agreement": 1.0,
+   "read_by": "unanimous",
+   "text": "Plasters"
+  },
+  {
+   "bbox": {
+    "x0": 0.0616,
+    "x1": 0.1639,
+    "y0": 0.6079,
+    "y1": 0.6247
+   },
+   "ocr_agreement": 1.0,
+   "read_by": "unanimous",
+   "text": "Paper"
+  },
+  {
+   "bbox": {
+    "x0": 0.231,
+    "x1": 0.3157,
+    "y0": 0.6608,
+    "y1": 0.6786
+   },
+   "ocr_agreement": 1.0,
+   "read_by": "unanimous",
+   "text": "200g"
+  },
+  {
+   "bbox": {
+    "x0": 0.3369,
+    "x1": 0.3769,
+    "y0": 0.5796,
+    "y1": 0.5948
+   },
+   "ocr_agreement": 1.0,
+   "read_by": "unanimous",
+   "text": "1L"
+  },
+  {
+   "bbox": {
+    "x0": 0.709,
+    "x1": 0.7898,
+    "y0": 0.5786,
+    "y1": 0.5938
+   },
+   "ocr_agreement": 1.0,
+   "read_by": "unanimous",
+   "text": "7.78"
+  },
+  {
+   "bbox": {
+    "x0": 0.1121,
+    "x1": 0.1307,
+    "y0": 0.6334,
+    "y1": 0.6495
+   },
+   "ocr_agreement": 0.917,
+   "read_by": "majority",
+   "text": "2"
+  },
+  {
+   "bbox": {
+    "x0": 0.1882,
+    "x1": 0.3118,
+    "y0": 0.6075,
+    "y1": 0.6223
+   },
+   "ocr_agreement": 1.0,
+   "read_by": "unanimous",
+   "text": "towels"
+  },
+  {
+   "bbox": {
+    "x0": 0.199,
+    "x1": 0.3046,
+    "y0": 0.6871,
+    "y1": 0.7035
+   },
+   "ocr_agreement": 0.958,
+   "read_by": "majority",
+   "text": "21.30"
+  },
+  {
+   "bbox": {
+    "x0": 0.711,
+    "x1": 0.8106,
+    "y0": 0.4994,
+    "y1": 0.5115
+   },
+   "ocr_agreement": 0.8,
+   "read_by": "majority",
+   "text": "L272"
+  },
+  {
+   "bbox": {
+    "x0": 0.0612,
+    "x1": 0.2082,
+    "y0": 0.6612,
+    "y1": 0.6766
+   },
+   "ocr_agreement": 1.0,
+   "read_by": "unanimous",
+   "text": "Cheddar"
+  },
+  {
+   "bbox": {
+    "x0": 0.2002,
+    "x1": 0.3034,
+    "y0": 0.6337,
+    "y1": 0.6486
+   },
+   "ocr_agreement": 1.0,
+   "read_by": "unanimous",
+   "text": "14.86"
+  },
+  {
+   "bbox": {
+    "x0": 0.7098,
+    "x1": 0.8118,
+    "y0": 0.5261,
+    "y1": 0.5383
+   },
+   "ocr_agreement": 0.8,
+   "read_by": "majority",
+   "text": "35519"
+  },
+  {
+   "bbox": {
+    "x0": 0.7098,
+    "x1": 0.8114,
+    "y0": 0.6596,
+    "y1": 0.6748
+   },
+   "ocr_agreement": 1.0,
+   "read_by": "unanimous",
+   "text": "42.60"
+  },
+  {
+   "bbox": {
+    "x0": 0.1571,
+    "x1": 0.1775,
+    "y0": 0.6352,
+    "y1": 0.6495
+   },
+   "ocr_agreement": 0.917,
+   "read_by": "majority",
+   "text": "x"
+  },
+  {
+   "bbox": {
+    "x0": 0.6651,
+    "x1": 0.8257,
+    "y0": 0.8188,
+    "y1": 0.8368
+   },
+   "ocr_agreement": 1.0,
+   "read_by": "unanimous",
+   "text": "274.64"
+  },
+  {
+   "bbox": {
+    "x0": 0.1898,
+    "x1": 0.249,
+    "y0": 0.7143,
+    "y1": 0.7294
+   },
+   "ocr_agreement": 1.0,
+   "read_by": "unanimous",
+   "text": "oil"
+  },
+  {
+   "bbox": {
+    "x0": 0.7082,
+    "x1": 0.8133,
+    "y0": 0.7136,
+    "y1": 0.7286
+   },
+   "ocr_agreement": 1.0,
+   "read_by": "unanimous",
+   "text": "24.26"
+  },
+  {
+   "bbox": {
+    "x0": 0.06,
+    "x1": 0.1639,
+    "y0": 0.7147,
+    "y1": 0.7294
+   },
+   "ocr_agreement": 1.0,
+   "read_by": "unanimous",
+   "text": "Olive"
+  },
+  {
+   "bbox": {
+    "x0": 0.2762,
+    "x1": 0.3761,
+    "y0": 0.7143,
+    "y1": 0.729
+   },
+   "ocr_agreement": 1.0,
+   "read_by": "unanimous",
+   "text": "500ml"
+  },
+  {
+   "bbox": {
+    "x0": 0.7082,
+    "x1": 0.8325,
+    "y0": 0.7671,
+    "y1": 0.7829
+   },
+   "ocr_agreement": 1.0,
+   "read_by": "unanimous",
+   "text": "274.64"
+  },
+  {
+   "bbox": {
+    "x0": 0.0612,
+    "x1": 0.1631,
+    "y0": 0.7956,
+    "y1": 0.8117
+   },
+   "ocr_agreement": 0.875,
+   "read_by": "majority",
+   "text": "incl."
+  },
+  {
+   "bbox": {
+    "x0": 0.0612,
+    "x1": 0.1958,
+    "y0": 0.8212,
+    "y1": 0.8378
+   },
+   "ocr_agreement": 1.0,
+   "read_by": "unanimous",
+   "text": "TOTAL"
+  },
+  {
+   "bbox": {
+    "x0": 0.7098,
+    "x1": 0.8106,
+    "y0": 0.6069,
+    "y1": 0.6191
+   },
+   "ocr_agreement": 0.833,
+   "read_by": "majority",
+   "text": "29:572"
+  },
+  {
+   "bbox": {
+    "x0": 0.1659,
+    "x1": 0.2086,
+    "y0": 0.8635,
+    "y1": 0.8807
+   },
+   "ocr_agreement": 1.0,
+   "read_by": "unanimous",
+   "text": "by"
+  },
+  {
+   "bbox": {
+    "x0": 0.3589,
+    "x1": 0.5284,
+    "y0": 0.9164,
+    "y1": 0.9342
+   },
+   "ocr_agreement": 1.0,
+   "read_by": "unanimous",
+   "text": "shopping"
+  },
+  {
+   "bbox": {
+    "x0": 0.0608,
+    "x1": 0.229,
+    "y0": 0.7697,
+    "y1": 0.7845
+   },
+   "ocr_agreement": 1.0,
+   "read_by": "unanimous",
+   "text": "SUBTOTAL"
+  },
+  {
+   "bbox": {
+    "x0": 0.709,
+    "x1": 0.8129,
+    "y0": 0.7949,
+    "y1": 0.81
+   },
+   "ocr_agreement": 1.0,
+   "read_by": "unanimous",
+   "text": "13.08"
+  },
+  {
+   "bbox": {
+    "x0": 0.062,
+    "x1": 0.1467,
+    "y0": 0.8635,
+    "y1": 0.8791
+   },
+   "ocr_agreement": 1.0,
+   "read_by": "unanimous",
+   "text": "Paid"
+  },
+  {
+   "bbox": {
+    "x0": 0.2738,
+    "x1": 0.3137,
+    "y0": 0.7963,
+    "y1": 0.8107
+   },
+   "ocr_agreement": 1.0,
+   "read_by": "unanimous",
+   "text": "5%"
+  },
+  {
+   "bbox": {
+    "x0": 0.2318,
+    "x1": 0.3165,
+    "y0": 0.8635,
+    "y1": 0.8787
+   },
+   "ocr_agreement": 1.0,
+   "read_by": "unanimous",
+   "text": "card"
+  },
+  {
+   "bbox": {
+    "x0": 0.1882,
+    "x1": 0.2506,
+    "y0": 0.7967,
+    "y1": 0.8107
+   },
+   "ocr_agreement": 1.0,
+   "read_by": "unanimous",
+   "text": "VAT"
+  },
+  {
+   "bbox": {
+    "x0": 0.7086,
+    "x1": 0.8325,
+    "y0": 0.8617,
+    "y1": 0.8767
+   },
+   "ocr_agreement": 1.0,
+   "read_by": "unanimous",
+   "text": "274.64"
+  },
+  {
+   "bbox": {
+    "x0": 0.1914,
+    "x1": 0.2506,
+    "y0": 0.9192,
+    "y1": 0.9348
+   },
+   "ocr_agreement": 1.0,
+   "read_by": "unanimous",
+   "text": "you"
+  },
+  {
+   "bbox": {
+    "x0": 0.2762,
+    "x1": 0.3365,
+    "y0": 0.917,
+    "y1": 0.9326
+   },
+   "ocr_agreement": 1.0,
+   "read_by": "unanimous",
+   "text": "for"
+  },
+  {
+   "bbox": {
+    "x0": 0.5492,
+    "x1": 0.6331,
+    "y0": 0.9164,
+    "y1": 0.932
+   },
+   "ocr_agreement": 1.0,
+   "read_by": "unanimous",
+   "text": "with"
+  },
+  {
+   "bbox": {
+    "x0": 0.0616,
+    "x1": 0.1667,
+    "y0": 0.9176,
+    "y1": 0.9328
+   },
+   "ocr_agreement": 1.0,
+   "read_by": "unanimous",
+   "text": "Thank"
+  },
+  {
+   "bbox": {
+    "x0": 0.6571,
+    "x1": 0.6946,
+    "y0": 0.9184,
+    "y1": 0.9316
+   },
+   "ocr_agreement": 1.0,
+   "read_by": "unanimous",
+   "text": "us"
+  }
+ ]
+}

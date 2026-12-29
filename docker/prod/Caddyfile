@@ -1,0 +1,45 @@
+# DocuMind in production on this laptop (Stage 6.4, docs/DEPLOYMENT_DESIGN.md, ADR-0042).
+# Caddy is the only way in: HTTPS with its own local certificate authority ("tls internal"),
+# a request size limit, security headers, compression. The API is not published.
+{
+	admin off
+	# The certificate's name: browsers resolve *.localhost to this computer.
+	default_sni documind.localhost
+}
+
+documind.localhost:8443 {
+	tls internal
+
+	request_body {
+		max_size 25MB
+	}
+
+	encode zstd gzip
+
+	header {
+		Strict-Transport-Security "max-age=31536000"
+		Content-Security-Policy "default-src 'self'; img-src 'self' data: blob:; style-src 'self'; script-src 'self'; object-src 'none'; base-uri 'none'; form-action 'self'; frame-ancestors 'none'"
+		X-Frame-Options "DENY"
+		X-Content-Type-Options "nosniff"
+		Referrer-Policy "same-origin"
+		Permissions-Policy "camera=(), microphone=(), geolocation=()"
+		-Server
+	}
+
+	reverse_proxy api:8077
+
+	log {
+		output stdout
+		format filter {
+			wrap json
+			fields {
+				# Everything from "?" on: search terms and deletion reasons never reach the log (T-LOG-1).
+				# ("query delete" with no parameter name did nothing: audit F-18.)
+				request>uri regexp "\?.*" ""
+				request>headers>Cookie delete
+				request>headers>X-Api-Key delete
+				resp_headers>Set-Cookie delete
+			}
+		}
+	}
+}

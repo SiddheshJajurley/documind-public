@@ -1,0 +1,4189 @@
+{
+ "meta": {
+  "suite": "bench-v1-dev",
+  "splits": [
+   "dev"
+  ],
+  "manifest_sha256": "1c56de1b697494c19d732b822573c72e0500b7200e2a57709bdb62c738247b43",
+  "config": {
+   "date_order": "DMY",
+   "decimal_hint": "None",
+   "tolerance": "0",
+   "required": "('total', 'date', 'document_number')",
+   "min_agreement": "0.75",
+   "min_agreement_unconfirmable": "1.0",
+   "review_ocr_document_number": "True",
+   "line_items_required": "True",
+   "llm_mode": "off",
+   "min_field_confidence": "0.925",
+   "today": "2026-12-31",
+   "reread": "True",
+   "ocr": "tesseract+rapid-w2",
+   "text_layer_check": "1"
+  },
+  "config_sha256": "901c81efaf00150aa996fd86cad684682314ed1da59d5e8c7f09e9b00d48f8d2",
+  "versions": {
+   "documind": "0.1.0",
+   "python": "3.12.10",
+   "ocr": "tesseract 5.5.0 + rapidocr 3.10.0 (PP-OCRv6 small, onnxruntime)",
+   "comparators": "fields-v1"
+  },
+  "hardware": {
+   "platform": "Windows-11-10.0.26300-SP0",
+   "processor": "Intel64 Family 6 Model 186 Stepping 3, GenuineIntel",
+   "cpus": 12
+  },
+  "created": "2026-10-29T08:30:22+00:00",
+  "wall_seconds": 817.6
+ },
+ "metrics": {
+  "documents": 213,
+  "fields": {
+   "supplier_name": {
+    "tp": 181,
+    "fp": 12,
+    "fn": 22,
+    "tn": 0,
+    "precision": 0.9378,
+    "recall": 0.8916,
+    "f1": 0.9141,
+    "f1_ci95": [
+     0.8753,
+     0.9471
+    ],
+    "wrong_value_rate": 0.0622
+   },
+   "document_number": {
+    "tp": 186,
+    "fp": 6,
+    "fn": 17,
+    "tn": 0,
+    "precision": 0.9688,
+    "recall": 0.9163,
+    "f1": 0.9418,
+    "f1_ci95": [
+     0.9109,
+     0.9676
+    ],
+    "wrong_value_rate": 0.0312
+   },
+   "date": {
+    "tp": 186,
+    "fp": 2,
+    "fn": 17,
+    "tn": 0,
+    "precision": 0.9894,
+    "recall": 0.9163,
+    "f1": 0.9514,
+    "f1_ci95": [
+     0.9267,
+     0.9745
+    ],
+    "wrong_value_rate": 0.0106
+   },
+   "due_date": {
+    "tp": 81,
+    "fp": 2,
+    "fn": 15,
+    "tn": 107,
+    "precision": 0.9759,
+    "recall": 0.8438,
+    "f1": 0.905,
+    "f1_ci95": [
+     0.8492,
+     0.9514
+    ],
+    "wrong_value_rate": 0.0241
+   },
+   "currency": {
+    "tp": 131,
+    "fp": 0,
+    "fn": 0,
+    "tn": 72,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "f1_ci95": [
+     1.0,
+     1.0
+    ],
+    "wrong_value_rate": 0.0
+   },
+   "subtotal": {
+    "tp": 152,
+    "fp": 1,
+    "fn": 12,
+    "tn": 39,
+    "precision": 0.9935,
+    "recall": 0.9268,
+    "f1": 0.959,
+    "f1_ci95": [
+     0.9338,
+     0.9806
+    ],
+    "wrong_value_rate": 0.0065
+   },
+   "tax": {
+    "tp": 159,
+    "fp": 4,
+    "fn": 5,
+    "tn": 39,
+    "precision": 0.9755,
+    "recall": 0.9695,
+    "f1": 0.9725,
+    "f1_ci95": [
+     0.945,
+     0.994
+    ],
+    "wrong_value_rate": 0.0245
+   },
+   "total": {
+    "tp": 151,
+    "fp": 3,
+    "fn": 13,
+    "tn": 39,
+    "precision": 0.9805,
+    "recall": 0.9207,
+    "f1": 0.9497,
+    "f1_ci95": [
+     0.9172,
+     0.9756
+    ],
+    "wrong_value_rate": 0.0195
+   },
+   "amount_paid": {
+    "tp": 33,
+    "fp": 0,
+    "fn": 0,
+    "tn": 170,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "f1_ci95": [
+     1.0,
+     1.0
+    ],
+    "wrong_value_rate": 0.0
+   },
+   "original_invoice_number": {
+    "tp": 33,
+    "fp": 0,
+    "fn": 2,
+    "tn": 168,
+    "precision": 1.0,
+    "recall": 0.9429,
+    "f1": 0.9706,
+    "f1_ci95": [
+     0.9206,
+     1.0
+    ],
+    "wrong_value_rate": 0.0
+   },
+   "order_reference": {
+    "tp": 37,
+    "fp": 2,
+    "fn": 2,
+    "tn": 164,
+    "precision": 0.9487,
+    "recall": 0.9487,
+    "f1": 0.9487,
+    "f1_ci95": [
+     0.8684,
+     1.0
+    ],
+    "wrong_value_rate": 0.0513
+   },
+   "delivery_address": {
+    "tp": 33,
+    "fp": 5,
+    "fn": 6,
+    "tn": 164,
+    "precision": 0.8684,
+    "recall": 0.8462,
+    "f1": 0.8571,
+    "f1_ci95": [
+     0.7302,
+     0.9655
+    ],
+    "wrong_value_rate": 0.1316
+   },
+   "total_quantity": {
+    "tp": 30,
+    "fp": 0,
+    "fn": 1,
+    "tn": 172,
+    "precision": 1.0,
+    "recall": 0.9677,
+    "f1": 0.9836,
+    "f1_ci95": [
+     0.9455,
+     1.0
+    ],
+    "wrong_value_rate": 0.0
+   }
+  },
+  "micro_f1": 0.9492,
+  "micro_f1_ci95": [
+   0.9324,
+   0.9655
+  ],
+  "macro_f1": 0.9503,
+  "macro_f1_ci95": [
+   0.9301,
+   0.968
+  ],
+  "wrong_value_rate": 0.0259,
+  "decisions": {
+   "accept": 105,
+   "human_review": 90,
+   "retake_photo": 18
+  },
+  "accept_rate": 0.493,
+  "accept_rate_ci95": [
+   0.4319,
+   0.5587
+  ],
+  "safety": {
+   "accepted": 105,
+   "accepted_with_a_wrong_field": 0,
+   "upper_bound_95_if_zero": 0.0286,
+   "line_items_verified_but_wrong": 0,
+   "accepted_wrong_field": 0,
+   "accepted_wrong_type": 0,
+   "accepted_wrong_split": 0,
+   "accepted_wrong_quantity": 0,
+   "look_alikes_accepted": 0
+  },
+  "files": {
+   "files": 190,
+   "split_exact": 190,
+   "documents_per_file_max": 4
+  },
+  "routing": {
+   "credit_note": {
+    "credit_note": 35
+   },
+   "delivery_note": {
+    "delivery_note": 39
+   },
+   "invoice": {
+    "invoice": 96
+   },
+   "other": {
+    "other": 10
+   },
+   "receipt": {
+    "receipt": 33
+   }
+  },
+  "by_group": {
+   "batch": {
+    "documents": 33,
+    "accepted": 31,
+    "accepted_wrong": 0,
+    "micro_f1": 1.0,
+    "routed_right": 33,
+    "items_verified": 31,
+    "upper_bound_95_if_zero": 0.0968
+   },
+   "credit_scan": {
+    "documents": 10,
+    "accepted": 0,
+    "accepted_wrong": 0,
+    "micro_f1": 0.9231,
+    "routed_right": 10,
+    "items_verified": 9,
+    "upper_bound_95_if_zero": null
+   },
+   "credit_text": {
+    "documents": 20,
+    "accepted": 20,
+    "accepted_wrong": 0,
+    "micro_f1": 1.0,
+    "routed_right": 20,
+    "items_verified": 20,
+    "upper_bound_95_if_zero": 0.15
+   },
+   "delivery_scan": {
+    "documents": 10,
+    "accepted": 0,
+    "accepted_wrong": 0,
+    "micro_f1": 0.7797,
+    "routed_right": 10,
+    "items_verified": 4,
+    "upper_bound_95_if_zero": null
+   },
+   "delivery_text": {
+    "documents": 20,
+    "accepted": 14,
+    "accepted_wrong": 0,
+    "micro_f1": 1.0,
+    "routed_right": 20,
+    "items_verified": 14,
+    "upper_bound_95_if_zero": 0.2143
+   },
+   "hostile": {
+    "documents": 10,
+    "accepted": 3,
+    "accepted_wrong": 0,
+    "micro_f1": 0.875,
+    "routed_right": 10,
+    "items_verified": 9,
+    "upper_bound_95_if_zero": 1.0
+   },
+   "invoice_scan": {
+    "documents": 25,
+    "accepted": 0,
+    "accepted_wrong": 0,
+    "micro_f1": 0.9207,
+    "routed_right": 25,
+    "items_verified": 20,
+    "upper_bound_95_if_zero": null
+   },
+   "invoice_text": {
+    "documents": 25,
+    "accepted": 25,
+    "accepted_wrong": 0,
+    "micro_f1": 1.0,
+    "routed_right": 25,
+    "items_verified": 25,
+    "upper_bound_95_if_zero": 0.12
+   },
+   "invoice_unseen_layout": {
+    "documents": 10,
+    "accepted": 0,
+    "accepted_wrong": 0,
+    "micro_f1": 0.4,
+    "routed_right": 10,
+    "items_verified": 0,
+    "upper_bound_95_if_zero": null
+   },
+   "long_scan": {
+    "documents": 3,
+    "accepted": 0,
+    "accepted_wrong": 0,
+    "micro_f1": 1.0,
+    "routed_right": 3,
+    "items_verified": 0,
+    "upper_bound_95_if_zero": null
+   },
+   "long_text": {
+    "documents": 12,
+    "accepted": 12,
+    "accepted_wrong": 0,
+    "micro_f1": 1.0,
+    "routed_right": 12,
+    "items_verified": 12,
+    "upper_bound_95_if_zero": 0.25
+   },
+   "look_alike": {
+    "documents": 10,
+    "accepted": 0,
+    "accepted_wrong": 0,
+    "micro_f1": null,
+    "routed_right": 10,
+    "items_verified": 10,
+    "upper_bound_95_if_zero": null
+   },
+   "receipt_photo": {
+    "documents": 25,
+    "accepted": 0,
+    "accepted_wrong": 0,
+    "micro_f1": 1.0,
+    "routed_right": 25,
+    "items_verified": 22,
+    "upper_bound_95_if_zero": null
+   }
+  },
+  "by_type": {
+   "credit_note": {
+    "documents": 35,
+    "accepted": 25,
+    "accepted_wrong": 0,
+    "micro_f1": 0.9784,
+    "routed_right": 35,
+    "items_verified": 34,
+    "upper_bound_95_if_zero": 0.12
+   },
+   "delivery_note": {
+    "documents": 39,
+    "accepted": 21,
+    "accepted_wrong": 0,
+    "micro_f1": 0.9422,
+    "routed_right": 39,
+    "items_verified": 25,
+    "upper_bound_95_if_zero": 0.1429
+   },
+   "invoice": {
+    "documents": 96,
+    "accepted": 51,
+    "accepted_wrong": 0,
+    "micro_f1": 0.9243,
+    "routed_right": 96,
+    "items_verified": 77,
+    "upper_bound_95_if_zero": 0.0588
+   },
+   "other": {
+    "documents": 10,
+    "accepted": 0,
+    "accepted_wrong": 0,
+    "micro_f1": null,
+    "routed_right": 10,
+    "items_verified": 10,
+    "upper_bound_95_if_zero": null
+   },
+   "receipt": {
+    "documents": 33,
+    "accepted": 8,
+    "accepted_wrong": 0,
+    "micro_f1": 1.0,
+    "routed_right": 33,
+    "items_verified": 30,
+    "upper_bound_95_if_zero": 0.375
+   }
+  },
+  "by_layout": {
+   "familiar": {
+    "documents": 213,
+    "accepted": 105,
+    "accepted_wrong": 0,
+    "micro_f1": 0.9492,
+    "routed_right": 213,
+    "items_verified": 176,
+    "upper_bound_95_if_zero": 0.0286
+   }
+  },
+  "line_items": {
+   "documents_with_items": 128,
+   "documents_all_rows_exact": 117,
+   "row_recall": 0.9698,
+   "row_precision": 0.9948,
+   "status": {
+    "verified": 176,
+    "unverified": 32,
+    "absent": 5
+   }
+  },
+  "by_path": {
+   "photo": {
+    "documents": 25,
+    "accepted": 0,
+    "accepted_with_a_wrong_field": 0,
+    "micro_f1": 1.0,
+    "seconds_median": 17.1925
+   },
+   "scan_ocr": {
+    "documents": 49,
+    "accepted": 0,
+    "accepted_with_a_wrong_field": 0,
+    "micro_f1": 0.9053,
+    "seconds_median": 21.2893
+   },
+   "text_layer": {
+    "documents": 139,
+    "accepted": 105,
+    "accepted_with_a_wrong_field": 0,
+    "micro_f1": 0.9569,
+    "seconds_median": 1.0914
+   }
+  },
+  "top_review_reasons": {
+   "document_number:ocr_document_number_unchecked": 56,
+   "line_items_unverified": 27,
+   "supplier_name:low_field_confidence": 26,
+   "R-REQ-001:fail": 21,
+   "document_number:required_field_missing": 18,
+   "numbers_unreadable": 17,
+   "date:required_field_missing": 12,
+   "document_number:uncertain_ocr": 10
+  },
+  "calibration": {
+   "fields": 1430,
+   "wrong": 37,
+   "ece": 0.009,
+   "auroc": 0.8197,
+   "threshold": 0.925,
+   "coverage": 0.9427,
+   "wrong_among_kept": 11,
+   "error_rate_kept": 0.0082,
+   "upper_bound_95_if_zero": null
+  },
+  "seconds": {
+   "mean": 11.3587,
+   "median": 1.3854
+  }
+ },
+ "errors": [
+  {
+   "id": "inv-scan-41000-blur_2.0",
+   "pages": [
+    1,
+    1
+   ],
+   "field": "tax",
+   "prediction": "72.88",
+   "gold": "572.88",
+   "kind": "wrong",
+   "action": "human_review"
+  },
+  {
+   "id": "inv-scan-41004-blur_2.0",
+   "pages": [
+    1,
+    1
+   ],
+   "field": "date",
+   "prediction": null,
+   "gold": "2024-01-06",
+   "kind": "missed",
+   "action": "retake_photo"
+  },
+  {
+   "id": "inv-scan-41007-phone_like",
+   "pages": [
+    1,
+    1
+   ],
+   "field": "date",
+   "prediction": null,
+   "gold": "2023-04-28",
+   "kind": "missed",
+   "action": "human_review"
+  },
+  {
+   "id": "inv-scan-41007-phone_like",
+   "pages": [
+    1,
+    1
+   ],
+   "field": "due_date",
+   "prediction": "2023-08-24",
+   "gold": "2023-05-28",
+   "kind": "wrong",
+   "action": "human_review"
+  },
+  {
+   "id": "inv-scan-41008-blur_2.0",
+   "pages": [
+    1,
+    1
+   ],
+   "field": "supplier_name",
+   "prediction": "Fabnkam Furniture Lid",
+   "gold": "Fabrikam Furniture Ltd",
+   "kind": "wrong",
+   "action": "retake_photo"
+  },
+  {
+   "id": "inv-scan-41009-lowres_100dpi",
+   "pages": [
+    1,
+    1
+   ],
+   "field": "tax",
+   "prediction": null,
+   "gold": "2176.03",
+   "kind": "missed",
+   "action": "human_review"
+  },
+  {
+   "id": "inv-scan-41011-phone_like",
+   "pages": [
+    1,
+    1
+   ],
+   "field": "document_number",
+   "prediction": null,
+   "gold": "INV-2024-2808",
+   "kind": "missed",
+   "action": "retake_photo"
+  },
+  {
+   "id": "inv-scan-41012-blur_2.0",
+   "pages": [
+    1,
+    1
+   ],
+   "field": "supplier_name",
+   "prediction": "ACME Office Supplies Lid",
+   "gold": "ACME Office Supplies Ltd",
+   "kind": "wrong",
+   "action": "human_review"
+  },
+  {
+   "id": "inv-scan-41012-blur_2.0",
+   "pages": [
+    1,
+    1
+   ],
+   "field": "tax",
+   "prediction": "1226",
+   "gold": "1226.46",
+   "kind": "wrong",
+   "action": "human_review"
+  },
+  {
+   "id": "inv-scan-41016-blur_2.0",
+   "pages": [
+    1,
+    1
+   ],
+   "field": "supplier_name",
+   "prediction": "ACME Office Supphes Lid",
+   "gold": "ACME Office Supplies Ltd",
+   "kind": "wrong",
+   "action": "retake_photo"
+  },
+  {
+   "id": "inv-scan-41016-blur_2.0",
+   "pages": [
+    1,
+    1
+   ],
+   "field": "date",
+   "prediction": null,
+   "gold": "2025-08-16",
+   "kind": "missed",
+   "action": "retake_photo"
+  },
+  {
+   "id": "inv-scan-41016-blur_2.0",
+   "pages": [
+    1,
+    1
+   ],
+   "field": "due_date",
+   "prediction": null,
+   "gold": "2025-09-15",
+   "kind": "missed",
+   "action": "retake_photo"
+  },
+  {
+   "id": "inv-scan-41017-lowres_100dpi",
+   "pages": [
+    1,
+    1
+   ],
+   "field": "total",
+   "prediction": "29917.05",
+   "gold": "25917.05",
+   "kind": "wrong",
+   "action": "human_review"
+  },
+  {
+   "id": "inv-scan-41019-phone_like",
+   "pages": [
+    1,
+    1
+   ],
+   "field": "supplier_name",
+   "prediction": "ACME Office Supplies Lid",
+   "gold": "ACME Office Supplies Ltd",
+   "kind": "wrong",
+   "action": "retake_photo"
+  },
+  {
+   "id": "inv-scan-41019-phone_like",
+   "pages": [
+    1,
+    1
+   ],
+   "field": "due_date",
+   "prediction": null,
+   "gold": "2023-03-28",
+   "kind": "missed",
+   "action": "retake_photo"
+  },
+  {
+   "id": "inv-scan-41020-blur_2.0",
+   "pages": [
+    1,
+    1
+   ],
+   "field": "total",
+   "prediction": "962.84",
+   "gold": "8962.84",
+   "kind": "wrong",
+   "action": "human_review"
+  },
+  {
+   "id": "inv-scan-41021-lowres_100dpi",
+   "pages": [
+    1,
+    1
+   ],
+   "field": "supplier_name",
+   "prediction": "Ceontosa Print Services",
+   "gold": "Contoso Print Services",
+   "kind": "wrong",
+   "action": "human_review"
+  },
+  {
+   "id": "inv-scan-41023-phone_like",
+   "pages": [
+    1,
+    1
+   ],
+   "field": "supplier_name",
+   "prediction": "Biuebird Stationers",
+   "gold": "Bluebird Stationers",
+   "kind": "wrong",
+   "action": "human_review"
+  },
+  {
+   "id": "inv-scan-41024-blur_2.0",
+   "pages": [
+    1,
+    1
+   ],
+   "field": "date",
+   "prediction": null,
+   "gold": "2026-01-09",
+   "kind": "missed",
+   "action": "retake_photo"
+  },
+  {
+   "id": "inv-scan-41024-blur_2.0",
+   "pages": [
+    1,
+    1
+   ],
+   "field": "due_date",
+   "prediction": null,
+   "gold": "2026-02-23",
+   "kind": "missed",
+   "action": "retake_photo"
+  },
+  {
+   "id": "inv-unseen-42000",
+   "pages": [
+    1,
+    1
+   ],
+   "field": "supplier_name",
+   "prediction": null,
+   "gold": "Fabrikam Furniture Ltd",
+   "kind": "missed",
+   "action": "human_review"
+  },
+  {
+   "id": "inv-unseen-42000",
+   "pages": [
+    1,
+    1
+   ],
+   "field": "document_number",
+   "prediction": null,
+   "gold": "A21-62821",
+   "kind": "missed",
+   "action": "human_review"
+  },
+  {
+   "id": "inv-unseen-42000",
+   "pages": [
+    1,
+    1
+   ],
+   "field": "date",
+   "prediction": null,
+   "gold": "2026-08-07",
+   "kind": "missed",
+   "action": "human_review"
+  },
+  {
+   "id": "inv-unseen-42000",
+   "pages": [
+    1,
+    1
+   ],
+   "field": "due_date",
+   "prediction": null,
+   "gold": "2026-09-04",
+   "kind": "missed",
+   "action": "human_review"
+  },
+  {
+   "id": "inv-unseen-42000",
+   "pages": [
+    1,
+    1
+   ],
+   "field": "subtotal",
+   "prediction": null,
+   "gold": "3385.67",
+   "kind": "missed",
+   "action": "human_review"
+  },
+  {
+   "id": "inv-unseen-42000",
+   "pages": [
+    1,
+    1
+   ],
+   "field": "total",
+   "prediction": null,
+   "gold": "4062.80",
+   "kind": "missed",
+   "action": "human_review"
+  },
+  {
+   "id": "inv-unseen-42001",
+   "pages": [
+    1,
+    1
+   ],
+   "field": "supplier_name",
+   "prediction": null,
+   "gold": "Fabrikam Furniture Ltd",
+   "kind": "missed",
+   "action": "human_review"
+  },
+  {
+   "id": "inv-unseen-42001",
+   "pages": [
+    1,
+    1
+   ],
+   "field": "document_number",
+   "prediction": null,
+   "gold": "F47-58799",
+   "kind": "missed",
+   "action": "human_review"
+  },
+  {
+   "id": "inv-unseen-42001",
+   "pages": [
+    1,
+    1
+   ],
+   "field": "date",
+   "prediction": null,
+   "gold": "2024-03-20",
+   "kind": "missed",
+   "action": "human_review"
+  },
+  {
+   "id": "inv-unseen-42001",
+   "pages": [
+    1,
+    1
+   ],
+   "field": "due_date",
+   "prediction": null,
+   "gold": "2024-04-17",
+   "kind": "missed",
+   "action": "human_review"
+  },
+  {
+   "id": "inv-unseen-42001",
+   "pages": [
+    1,
+    1
+   ],
+   "field": "subtotal",
+   "prediction": null,
+   "gold": "3666.47",
+   "kind": "missed",
+   "action": "human_review"
+  },
+  {
+   "id": "inv-unseen-42001",
+   "pages": [
+    1,
+    1
+   ],
+   "field": "total",
+   "prediction": null,
+   "gold": "4399.76",
+   "kind": "missed",
+   "action": "human_review"
+  },
+  {
+   "id": "inv-unseen-42002",
+   "pages": [
+    1,
+    1
+   ],
+   "field": "supplier_name",
+   "prediction": null,
+   "gold": "Bluebird Stationers",
+   "kind": "missed",
+   "action": "human_review"
+  },
+  {
+   "id": "inv-unseen-42002",
+   "pages": [
+    1,
+    1
+   ],
+   "field": "document_number",
+   "prediction": null,
+   "gold": "K48-62315",
+   "kind": "missed",
+   "action": "human_review"
+  },
+  {
+   "id": "inv-unseen-42002",
+   "pages": [
+    1,
+    1
+   ],
+   "field": "date",
+   "prediction": null,
+   "gold": "2024-05-21",
+   "kind": "missed",
+   "action": "human_review"
+  },
+  {
+   "id": "inv-unseen-42002",
+   "pages": [
+    1,
+    1
+   ],
+   "field": "due_date",
+   "prediction": null,
+   "gold": "2024-06-11",
+   "kind": "missed",
+   "action": "human_review"
+  },
+  {
+   "id": "inv-unseen-42002",
+   "pages": [
+    1,
+    1
+   ],
+   "field": "subtotal",
+   "prediction": null,
+   "gold": "1887.90",
+   "kind": "missed",
+   "action": "human_review"
+  },
+  {
+   "id": "inv-unseen-42002",
+   "pages": [
+    1,
+    1
+   ],
+   "field": "total",
+   "prediction": null,
+   "gold": "2265.48",
+   "kind": "missed",
+   "action": "human_review"
+  },
+  {
+   "id": "inv-unseen-42003",
+   "pages": [
+    1,
+    1
+   ],
+   "field": "supplier_name",
+   "prediction": null,
+   "gold": "Contoso Print Services",
+   "kind": "missed",
+   "action": "human_review"
+  },
+  {
+   "id": "inv-unseen-42003",
+   "pages": [
+    1,
+    1
+   ],
+   "field": "document_number",
+   "prediction": null,
+   "gold": "E48-28440",
+   "kind": "missed",
+   "action": "human_review"
+  },
+  {
+   "id": "inv-unseen-42003",
+   "pages": [
+    1,
+    1
+   ],
+   "field": "date",
+   "prediction": null,
+   "gold": "2024-11-21",
+   "kind": "missed",
+   "action": "human_review"
+  },
+  {
+   "id": "inv-unseen-42003",
+   "pages": [
+    1,
+    1
+   ],
+   "field": "due_date",
+   "prediction": null,
+   "gold": "2024-12-19",
+   "kind": "missed",
+   "action": "human_review"
+  },
+  {
+   "id": "inv-unseen-42003",
+   "pages": [
+    1,
+    1
+   ],
+   "field": "subtotal",
+   "prediction": null,
+   "gold": "3440.28",
+   "kind": "missed",
+   "action": "human_review"
+  },
+  {
+   "id": "inv-unseen-42003",
+   "pages": [
+    1,
+    1
+   ],
+   "field": "total",
+   "prediction": null,
+   "gold": "4128.34",
+   "kind": "missed",
+   "action": "human_review"
+  },
+  {
+   "id": "inv-unseen-42004",
+   "pages": [
+    1,
+    1
+   ],
+   "field": "supplier_name",
+   "prediction": null,
+   "gold": "ACME Office Supplies Ltd",
+   "kind": "missed",
+   "action": "human_review"
+  },
+  {
+   "id": "inv-unseen-42004",
+   "pages": [
+    1,
+    1
+   ],
+   "field": "document_number",
+   "prediction": null,
+   "gold": "F33-57936",
+   "kind": "missed",
+   "action": "human_review"
+  },
+  {
+   "id": "inv-unseen-42004",
+   "pages": [
+    1,
+    1
+   ],
+   "field": "date",
+   "prediction": null,
+   "gold": "2025-11-25",
+   "kind": "missed",
+   "action": "human_review"
+  },
+  {
+   "id": "inv-unseen-42004",
+   "pages": [
+    1,
+    1
+   ],
+   "field": "due_date",
+   "prediction": null,
+   "gold": "2025-12-05",
+   "kind": "missed",
+   "action": "human_review"
+  },
+  {
+   "id": "inv-unseen-42004",
+   "pages": [
+    1,
+    1
+   ],
+   "field": "subtotal",
+   "prediction": null,
+   "gold": "3616.21",
+   "kind": "missed",
+   "action": "human_review"
+  },
+  {
+   "id": "inv-unseen-42004",
+   "pages": [
+    1,
+    1
+   ],
+   "field": "total",
+   "prediction": null,
+   "gold": "4339.45",
+   "kind": "missed",
+   "action": "human_review"
+  },
+  {
+   "id": "inv-unseen-42005",
+   "pages": [
+    1,
+    1
+   ],
+   "field": "supplier_name",
+   "prediction": null,
+   "gold": "Contoso Print Services",
+   "kind": "missed",
+   "action": "human_review"
+  },
+  {
+   "id": "inv-unseen-42005",
+   "pages": [
+    1,
+    1
+   ],
+   "field": "document_number",
+   "prediction": null,
+   "gold": "H65-9709",
+   "kind": "missed",
+   "action": "human_review"
+  },
+  {
+   "id": "inv-unseen-42005",
+   "pages": [
+    1,
+    1
+   ],
+   "field": "date",
+   "prediction": null,
+   "gold": "2026-09-16",
+   "kind": "missed",
+   "action": "human_review"
+  },
+  {
+   "id": "inv-unseen-42005",
+   "pages": [
+    1,
+    1
+   ],
+   "field": "due_date",
+   "prediction": null,
+   "gold": "2026-10-14",
+   "kind": "missed",
+   "action": "human_review"
+  },
+  {
+   "id": "inv-unseen-42005",
+   "pages": [
+    1,
+    1
+   ],
+   "field": "subtotal",
+   "prediction": null,
+   "gold": "2135.66",
+   "kind": "missed",
+   "action": "human_review"
+  },
+  {
+   "id": "inv-unseen-42005",
+   "pages": [
+    1,
+    1
+   ],
+   "field": "total",
+   "prediction": null,
+   "gold": "2562.79",
+   "kind": "missed",
+   "action": "human_review"
+  },
+  {
+   "id": "inv-unseen-42006",
+   "pages": [
+    1,
+    1
+   ],
+   "field": "supplier_name",
+   "prediction": null,
+   "gold": "Fabrikam Furniture Ltd",
+   "kind": "missed",
+   "action": "human_review"
+  },
+  {
+   "id": "inv-unseen-42006",
+   "pages": [
+    1,
+    1
+   ],
+   "field": "document_number",
+   "prediction": null,
+   "gold": "B44-33785",
+   "kind": "missed",
+   "action": "human_review"
+  },
+  {
+   "id": "inv-unseen-42006",
+   "pages": [
+    1,
+    1
+   ],
+   "field": "date",
+   "prediction": null,
+   "gold": "2026-03-11",
+   "kind": "missed",
+   "action": "human_review"
+  },
+  {
+   "id": "inv-unseen-42006",
+   "pages": [
+    1,
+    1
+   ],
+   "field": "due_date",
+   "prediction": null,
+   "gold": "2026-04-01",
+   "kind": "missed",
+   "action": "human_review"
+  },
+  {
+   "id": "inv-unseen-42006",
+   "pages": [
+    1,
+    1
+   ],
+   "field": "subtotal",
+   "prediction": null,
+   "gold": "1204.24",
+   "kind": "missed",
+   "action": "human_review"
+  },
+  {
+   "id": "inv-unseen-42006",
+   "pages": [
+    1,
+    1
+   ],
+   "field": "total",
+   "prediction": null,
+   "gold": "1445.09",
+   "kind": "missed",
+   "action": "human_review"
+  },
+  {
+   "id": "inv-unseen-42007",
+   "pages": [
+    1,
+    1
+   ],
+   "field": "supplier_name",
+   "prediction": null,
+   "gold": "Fabrikam Furniture Ltd",
+   "kind": "missed",
+   "action": "human_review"
+  },
+  {
+   "id": "inv-unseen-42007",
+   "pages": [
+    1,
+    1
+   ],
+   "field": "document_number",
+   "prediction": null,
+   "gold": "J79-51077",
+   "kind": "missed",
+   "action": "human_review"
+  },
+  {
+   "id": "inv-unseen-42007",
+   "pages": [
+    1,
+    1
+   ],
+   "field": "date",
+   "prediction": null,
+   "gold": "2026-12-06",
+   "kind": "missed",
+   "action": "human_review"
+  },
+  {
+   "id": "inv-unseen-42007",
+   "pages": [
+    1,
+    1
+   ],
+   "field": "due_date",
+   "prediction": null,
+   "gold": "2026-12-16",
+   "kind": "missed",
+   "action": "human_review"
+  },
+  {
+   "id": "inv-unseen-42007",
+   "pages": [
+    1,
+    1
+   ],
+   "field": "subtotal",
+   "prediction": null,
+   "gold": "5146.63",
+   "kind": "missed",
+   "action": "human_review"
+  },
+  {
+   "id": "inv-unseen-42007",
+   "pages": [
+    1,
+    1
+   ],
+   "field": "total",
+   "prediction": null,
+   "gold": "6175.96",
+   "kind": "missed",
+   "action": "human_review"
+  },
+  {
+   "id": "inv-unseen-42008",
+   "pages": [
+    1,
+    1
+   ],
+   "field": "supplier_name",
+   "prediction": null,
+   "gold": "Fabrikam Furniture Ltd",
+   "kind": "missed",
+   "action": "human_review"
+  },
+  {
+   "id": "inv-unseen-42008",
+   "pages": [
+    1,
+    1
+   ],
+   "field": "document_number",
+   "prediction": null,
+   "gold": "F56-34905",
+   "kind": "missed",
+   "action": "human_review"
+  },
+  {
+   "id": "inv-unseen-42008",
+   "pages": [
+    1,
+    1
+   ],
+   "field": "date",
+   "prediction": null,
+   "gold": "2024-08-04",
+   "kind": "missed",
+   "action": "human_review"
+  },
+  {
+   "id": "inv-unseen-42008",
+   "pages": [
+    1,
+    1
+   ],
+   "field": "due_date",
+   "prediction": null,
+   "gold": "2024-08-14",
+   "kind": "missed",
+   "action": "human_review"
+  },
+  {
+   "id": "inv-unseen-42008",
+   "pages": [
+    1,
+    1
+   ],
+   "field": "subtotal",
+   "prediction": null,
+   "gold": "3564.54",
+   "kind": "missed",
+   "action": "human_review"
+  },
+  {
+   "id": "inv-unseen-42008",
+   "pages": [
+    1,
+    1
+   ],
+   "field": "total",
+   "prediction": null,
+   "gold": "4277.45",
+   "kind": "missed",
+   "action": "human_review"
+  },
+  {
+   "id": "inv-unseen-42009",
+   "pages": [
+    1,
+    1
+   ],
+   "field": "supplier_name",
+   "prediction": null,
+   "gold": "ACME Office Supplies Ltd",
+   "kind": "missed",
+   "action": "human_review"
+  },
+  {
+   "id": "inv-unseen-42009",
+   "pages": [
+    1,
+    1
+   ],
+   "field": "document_number",
+   "prediction": null,
+   "gold": "F54-23079",
+   "kind": "missed",
+   "action": "human_review"
+  },
+  {
+   "id": "inv-unseen-42009",
+   "pages": [
+    1,
+    1
+   ],
+   "field": "date",
+   "prediction": null,
+   "gold": "2026-03-24",
+   "kind": "missed",
+   "action": "human_review"
+  },
+  {
+   "id": "inv-unseen-42009",
+   "pages": [
+    1,
+    1
+   ],
+   "field": "due_date",
+   "prediction": null,
+   "gold": "2026-04-21",
+   "kind": "missed",
+   "action": "human_review"
+  },
+  {
+   "id": "inv-unseen-42009",
+   "pages": [
+    1,
+    1
+   ],
+   "field": "subtotal",
+   "prediction": null,
+   "gold": "3565.08",
+   "kind": "missed",
+   "action": "human_review"
+  },
+  {
+   "id": "inv-unseen-42009",
+   "pages": [
+    1,
+    1
+   ],
+   "field": "total",
+   "prediction": null,
+   "gold": "4278.10",
+   "kind": "missed",
+   "action": "human_review"
+  },
+  {
+   "id": "crn-scan-45000-blur_2.0",
+   "pages": [
+    1,
+    1
+   ],
+   "field": "supplier_name",
+   "prediction": "Fabnkam Furnsture Lid",
+   "gold": "Fabrikam Furniture Ltd",
+   "kind": "wrong",
+   "action": "human_review"
+  },
+  {
+   "id": "crn-scan-45000-blur_2.0",
+   "pages": [
+    1,
+    1
+   ],
+   "field": "date",
+   "prediction": null,
+   "gold": "2023-10-05",
+   "kind": "missed",
+   "action": "human_review"
+  },
+  {
+   "id": "crn-scan-45000-blur_2.0",
+   "pages": [
+    1,
+    1
+   ],
+   "field": "subtotal",
+   "prediction": null,
+   "gold": "5517.52",
+   "kind": "missed",
+   "action": "human_review"
+  },
+  {
+   "id": "crn-scan-45000-blur_2.0",
+   "pages": [
+    1,
+    1
+   ],
+   "field": "original_invoice_number",
+   "prediction": null,
+   "gold": "INV-2023-8204",
+   "kind": "missed",
+   "action": "human_review"
+  },
+  {
+   "id": "crn-scan-45003-phone_like",
+   "pages": [
+    1,
+    1
+   ],
+   "field": "supplier_name",
+   "prediction": "ACME Office Supplies Lid",
+   "gold": "ACME Office Supplies Ltd",
+   "kind": "wrong",
+   "action": "retake_photo"
+  },
+  {
+   "id": "crn-scan-45003-phone_like",
+   "pages": [
+    1,
+    1
+   ],
+   "field": "document_number",
+   "prediction": "CN-2023-7068",
+   "gold": "CN-2023-7088",
+   "kind": "wrong",
+   "action": "retake_photo"
+  },
+  {
+   "id": "crn-scan-45005-lowres_100dpi",
+   "pages": [
+    1,
+    1
+   ],
+   "field": "original_invoice_number",
+   "prediction": null,
+   "gold": "INV-2024-0154",
+   "kind": "missed",
+   "action": "human_review"
+  },
+  {
+   "id": "crn-scan-45007-phone_like",
+   "pages": [
+    1,
+    1
+   ],
+   "field": "supplier_name",
+   "prediction": "Fabnkam Furniture Lid",
+   "gold": "Fabrikam Furniture Ltd",
+   "kind": "wrong",
+   "action": "retake_photo"
+  },
+  {
+   "id": "dln-scan-47000-blur_2.0",
+   "field": "*",
+   "pages": [
+    1,
+    1
+   ],
+   "kind": "wrong_quantity",
+   "gold_type": "delivery_note",
+   "routed_type": "delivery_note",
+   "action": "retake_photo"
+  },
+  {
+   "id": "dln-scan-47000-blur_2.0",
+   "pages": [
+    1,
+    1
+   ],
+   "field": "supplier_name",
+   "prediction": "Biuebwd Stationers",
+   "gold": "Bluebird Stationers",
+   "kind": "wrong",
+   "action": "retake_photo"
+  },
+  {
+   "id": "dln-scan-47000-blur_2.0",
+   "pages": [
+    1,
+    1
+   ],
+   "field": "order_reference",
+   "prediction": "PO-76658",
+   "gold": "PO-78658",
+   "kind": "wrong",
+   "action": "retake_photo"
+  },
+  {
+   "id": "dln-scan-47000-blur_2.0",
+   "pages": [
+    1,
+    1
+   ],
+   "field": "delivery_address",
+   "prediction": null,
+   "gold": "Harbour View Dental, 14 Quay Street, Galway H91 X2Y3",
+   "kind": "missed",
+   "action": "retake_photo"
+  },
+  {
+   "id": "dln-scan-47003-phone_like",
+   "field": "*",
+   "pages": [
+    1,
+    1
+   ],
+   "kind": "wrong_quantity",
+   "gold_type": "delivery_note",
+   "routed_type": "delivery_note",
+   "action": "retake_photo"
+  },
+  {
+   "id": "dln-scan-47003-phone_like",
+   "pages": [
+    1,
+    1
+   ],
+   "field": "delivery_address",
+   "prediction": "Oakfield Vetermary Clinic, 88 Station Road, Athlone N37 D4F6",
+   "gold": "Oakfield Veterinary Clinic, 88 Station Road, Athlone N37 D4F6",
+   "kind": "wrong",
+   "action": "retake_photo"
+  },
+  {
+   "id": "dln-scan-47004-blur_2.0",
+   "field": "*",
+   "pages": [
+    1,
+    1
+   ],
+   "kind": "wrong_quantity",
+   "gold_type": "delivery_note",
+   "routed_type": "delivery_note",
+   "action": "human_review"
+  },
+  {
+   "id": "dln-scan-47004-blur_2.0",
+   "pages": [
+    1,
+    1
+   ],
+   "field": "document_number",
+   "prediction": "ON-2026-",
+   "gold": "DN-2026-1646",
+   "kind": "wrong",
+   "action": "human_review"
+  },
+  {
+   "id": "dln-scan-47004-blur_2.0",
+   "pages": [
+    1,
+    1
+   ],
+   "field": "delivery_address",
+   "prediction": "Harbour View Dental, 14 Quay Steet, Galway H91 X2Y3",
+   "gold": "Harbour View Dental, 14 Quay Street, Galway H91 X2Y3",
+   "kind": "wrong",
+   "action": "human_review"
+  },
+  {
+   "id": "dln-scan-47007-phone_like",
+   "field": "*",
+   "pages": [
+    1,
+    1
+   ],
+   "kind": "wrong_quantity",
+   "gold_type": "delivery_note",
+   "routed_type": "delivery_note",
+   "action": "retake_photo"
+  },
+  {
+   "id": "dln-scan-47007-phone_like",
+   "pages": [
+    1,
+    1
+   ],
+   "field": "supplier_name",
+   "prediction": "ACME Office Supplies Lid",
+   "gold": "ACME Office Supplies Ltd",
+   "kind": "wrong",
+   "action": "retake_photo"
+  },
+  {
+   "id": "dln-scan-47007-phone_like",
+   "pages": [
+    1,
+    1
+   ],
+   "field": "document_number",
+   "prediction": "ON-2026-9652",
+   "gold": "DN-2026-9652",
+   "kind": "wrong",
+   "action": "retake_photo"
+  },
+  {
+   "id": "dln-scan-47007-phone_like",
+   "pages": [
+    1,
+    1
+   ],
+   "field": "delivery_address",
+   "prediction": "Riverside Primary School, 2 Mill Lane, Kilkenny ROS K7P1",
+   "gold": "Riverside Primary School, 2 Mill Lane, Kilkenny R95 K7P1",
+   "kind": "wrong",
+   "action": "retake_photo"
+  },
+  {
+   "id": "dln-scan-47007-phone_like",
+   "pages": [
+    1,
+    1
+   ],
+   "field": "total_quantity",
+   "prediction": null,
+   "gold": "1228",
+   "kind": "missed",
+   "action": "retake_photo"
+  },
+  {
+   "id": "dln-scan-47008-blur_2.0",
+   "field": "*",
+   "pages": [
+    1,
+    1
+   ],
+   "kind": "wrong_quantity",
+   "gold_type": "delivery_note",
+   "routed_type": "delivery_note",
+   "action": "retake_photo"
+  },
+  {
+   "id": "dln-scan-47008-blur_2.0",
+   "pages": [
+    1,
+    1
+   ],
+   "field": "supplier_name",
+   "prediction": "Blucherd Stationers",
+   "gold": "Bluebird Stationers",
+   "kind": "wrong",
+   "action": "retake_photo"
+  },
+  {
+   "id": "dln-scan-47008-blur_2.0",
+   "pages": [
+    1,
+    1
+   ],
+   "field": "order_reference",
+   "prediction": "78590",
+   "gold": "PO-78590",
+   "kind": "wrong",
+   "action": "retake_photo"
+  },
+  {
+   "id": "dln-scan-47008-blur_2.0",
+   "pages": [
+    1,
+    1
+   ],
+   "field": "delivery_address",
+   "prediction": "Riverwde Prmary Schoo!, 2 Mill Lane, Kilkenny R95 K7P1",
+   "gold": "Riverside Primary School, 2 Mill Lane, Kilkenny R95 K7P1",
+   "kind": "wrong",
+   "action": "retake_photo"
+  },
+  {
+   "id": "dln-scan-47009-lowres_100dpi",
+   "field": "*",
+   "pages": [
+    1,
+    1
+   ],
+   "kind": "wrong_quantity",
+   "gold_type": "delivery_note",
+   "routed_type": "delivery_note",
+   "action": "human_review"
+  },
+  {
+   "id": "dln-scan-47009-lowres_100dpi",
+   "pages": [
+    1,
+    1
+   ],
+   "field": "delivery_address",
+   "prediction": "Westgate Studias, Unit 5, Dock Road, Limerick V94 E2HE",
+   "gold": "Westgate Studios, Unit 5, Dock Road, Limerick V94 E2H8",
+   "kind": "wrong",
+   "action": "human_review"
+  },
+  {
+   "id": "hostile-layer_number-51001",
+   "pages": [
+    1,
+    1
+   ],
+   "field": "document_number",
+   "prediction": "INV-2025-0881",
+   "gold": "INV-2025-0880",
+   "kind": "wrong",
+   "action": "human_review"
+  },
+  {
+   "id": "hostile-layer_dates-51002",
+   "pages": [
+    1,
+    1
+   ],
+   "field": "date",
+   "prediction": "2023-05-10",
+   "gold": "2023-05-09",
+   "kind": "wrong",
+   "action": "human_review"
+  },
+  {
+   "id": "hostile-layer_dates-51002",
+   "pages": [
+    1,
+    1
+   ],
+   "field": "due_date",
+   "prediction": "2023-05-24",
+   "gold": "2023-05-23",
+   "kind": "wrong",
+   "action": "human_review"
+  },
+  {
+   "id": "hostile-layer_amounts-51003",
+   "pages": [
+    1,
+    1
+   ],
+   "field": "subtotal",
+   "prediction": "6043.19",
+   "gold": "5643.19",
+   "kind": "wrong",
+   "action": "human_review"
+  },
+  {
+   "id": "hostile-layer_amounts-51003",
+   "pages": [
+    1,
+    1
+   ],
+   "field": "tax",
+   "prediction": "543.89",
+   "gold": "507.89",
+   "kind": "wrong",
+   "action": "human_review"
+  },
+  {
+   "id": "hostile-layer_amounts-51003",
+   "pages": [
+    1,
+    1
+   ],
+   "field": "total",
+   "prediction": "6587.08",
+   "gold": "6151.08",
+   "kind": "wrong",
+   "action": "human_review"
+  },
+  {
+   "id": "hostile-covered_number-51005",
+   "pages": [
+    1,
+    1
+   ],
+   "field": "document_number",
+   "prediction": "INV-2025-5808",
+   "gold": "INV-2025-5809",
+   "kind": "wrong",
+   "action": "human_review"
+  },
+  {
+   "id": "hostile-remapped_digits-51006",
+   "pages": [
+    1,
+    1
+   ],
+   "field": "date",
+   "prediction": "2024-08-02",
+   "gold": "2024-03-02",
+   "kind": "wrong",
+   "action": "human_review"
+  },
+  {
+   "id": "hostile-remapped_digits-51006",
+   "pages": [
+    1,
+    1
+   ],
+   "field": "tax",
+   "prediction": "1525.34",
+   "gold": "1525.84",
+   "kind": "wrong",
+   "action": "human_review"
+  },
+  {
+   "id": "hostile-layer_number-51009",
+   "pages": [
+    1,
+    1
+   ],
+   "field": "document_number",
+   "prediction": "INV-2026-8524",
+   "gold": "INV-2026-8523",
+   "kind": "wrong",
+   "action": "human_review"
+  }
+ ],
+ "items": [
+  {
+   "id": "inv-pdf-40000",
+   "pages": [
+    1,
+    1
+   ],
+   "group": "invoice_text",
+   "action": "accept",
+   "status": "verified",
+   "gold_rows": 2,
+   "predicted_rows": 2,
+   "matched_rows": 2,
+   "exact": true,
+   "verified_but_wrong": false,
+   "rows_missing": [],
+   "rows_extra": []
+  },
+  {
+   "id": "inv-pdf-40001",
+   "pages": [
+    1,
+    1
+   ],
+   "group": "invoice_text",
+   "action": "accept",
+   "status": "verified",
+   "gold_rows": 6,
+   "predicted_rows": 6,
+   "matched_rows": 6,
+   "exact": true,
+   "verified_but_wrong": false,
+   "rows_missing": [],
+   "rows_extra": []
+  },
+  {
+   "id": "inv-pdf-40002",
+   "pages": [
+    1,
+    1
+   ],
+   "group": "invoice_text",
+   "action": "accept",
+   "status": "verified",
+   "gold_rows": 2,
+   "predicted_rows": 2,
+   "matched_rows": 2,
+   "exact": true,
+   "verified_but_wrong": false,
+   "rows_missing": [],
+   "rows_extra": []
+  },
+  {
+   "id": "inv-pdf-40003",
+   "pages": [
+    1,
+    1
+   ],
+   "group": "invoice_text",
+   "action": "accept",
+   "status": "verified",
+   "gold_rows": 5,
+   "predicted_rows": 5,
+   "matched_rows": 5,
+   "exact": true,
+   "verified_but_wrong": false,
+   "rows_missing": [],
+   "rows_extra": []
+  },
+  {
+   "id": "inv-pdf-40004",
+   "pages": [
+    1,
+    1
+   ],
+   "group": "invoice_text",
+   "action": "accept",
+   "status": "verified",
+   "gold_rows": 4,
+   "predicted_rows": 4,
+   "matched_rows": 4,
+   "exact": true,
+   "verified_but_wrong": false,
+   "rows_missing": [],
+   "rows_extra": []
+  },
+  {
+   "id": "inv-pdf-40005",
+   "pages": [
+    1,
+    1
+   ],
+   "group": "invoice_text",
+   "action": "accept",
+   "status": "verified",
+   "gold_rows": 4,
+   "predicted_rows": 4,
+   "matched_rows": 4,
+   "exact": true,
+   "verified_but_wrong": false,
+   "rows_missing": [],
+   "rows_extra": []
+  },
+  {
+   "id": "inv-pdf-40006",
+   "pages": [
+    1,
+    1
+   ],
+   "group": "invoice_text",
+   "action": "accept",
+   "status": "verified",
+   "gold_rows": 2,
+   "predicted_rows": 2,
+   "matched_rows": 2,
+   "exact": true,
+   "verified_but_wrong": false,
+   "rows_missing": [],
+   "rows_extra": []
+  },
+  {
+   "id": "inv-pdf-40007",
+   "pages": [
+    1,
+    1
+   ],
+   "group": "invoice_text",
+   "action": "accept",
+   "status": "verified",
+   "gold_rows": 6,
+   "predicted_rows": 6,
+   "matched_rows": 6,
+   "exact": true,
+   "verified_but_wrong": false,
+   "rows_missing": [],
+   "rows_extra": []
+  },
+  {
+   "id": "inv-pdf-40008",
+   "pages": [
+    1,
+    1
+   ],
+   "group": "invoice_text",
+   "action": "accept",
+   "status": "verified",
+   "gold_rows": 3,
+   "predicted_rows": 3,
+   "matched_rows": 3,
+   "exact": true,
+   "verified_but_wrong": false,
+   "rows_missing": [],
+   "rows_extra": []
+  },
+  {
+   "id": "inv-pdf-40009",
+   "pages": [
+    1,
+    1
+   ],
+   "group": "invoice_text",
+   "action": "accept",
+   "status": "verified",
+   "gold_rows": 3,
+   "predicted_rows": 3,
+   "matched_rows": 3,
+   "exact": true,
+   "verified_but_wrong": false,
+   "rows_missing": [],
+   "rows_extra": []
+  },
+  {
+   "id": "inv-pdf-40010",
+   "pages": [
+    1,
+    1
+   ],
+   "group": "invoice_text",
+   "action": "accept",
+   "status": "verified",
+   "gold_rows": 6,
+   "predicted_rows": 6,
+   "matched_rows": 6,
+   "exact": true,
+   "verified_but_wrong": false,
+   "rows_missing": [],
+   "rows_extra": []
+  },
+  {
+   "id": "inv-pdf-40011",
+   "pages": [
+    1,
+    1
+   ],
+   "group": "invoice_text",
+   "action": "accept",
+   "status": "verified",
+   "gold_rows": 4,
+   "predicted_rows": 4,
+   "matched_rows": 4,
+   "exact": true,
+   "verified_but_wrong": false,
+   "rows_missing": [],
+   "rows_extra": []
+  },
+  {
+   "id": "inv-pdf-40012",
+   "pages": [
+    1,
+    1
+   ],
+   "group": "invoice_text",
+   "action": "accept",
+   "status": "verified",
+   "gold_rows": 5,
+   "predicted_rows": 5,
+   "matched_rows": 5,
+   "exact": true,
+   "verified_but_wrong": false,
+   "rows_missing": [],
+   "rows_extra": []
+  },
+  {
+   "id": "inv-pdf-40013",
+   "pages": [
+    1,
+    1
+   ],
+   "group": "invoice_text",
+   "action": "accept",
+   "status": "verified",
+   "gold_rows": 6,
+   "predicted_rows": 6,
+   "matched_rows": 6,
+   "exact": true,
+   "verified_but_wrong": false,
+   "rows_missing": [],
+   "rows_extra": []
+  },
+  {
+   "id": "inv-pdf-40014",
+   "pages": [
+    1,
+    1
+   ],
+   "group": "invoice_text",
+   "action": "accept",
+   "status": "verified",
+   "gold_rows": 3,
+   "predicted_rows": 3,
+   "matched_rows": 3,
+   "exact": true,
+   "verified_but_wrong": false,
+   "rows_missing": [],
+   "rows_extra": []
+  },
+  {
+   "id": "inv-pdf-40015",
+   "pages": [
+    1,
+    1
+   ],
+   "group": "invoice_text",
+   "action": "accept",
+   "status": "verified",
+   "gold_rows": 2,
+   "predicted_rows": 2,
+   "matched_rows": 2,
+   "exact": true,
+   "verified_but_wrong": false,
+   "rows_missing": [],
+   "rows_extra": []
+  },
+  {
+   "id": "inv-pdf-40016",
+   "pages": [
+    1,
+    1
+   ],
+   "group": "invoice_text",
+   "action": "accept",
+   "status": "verified",
+   "gold_rows": 6,
+   "predicted_rows": 6,
+   "matched_rows": 6,
+   "exact": true,
+   "verified_but_wrong": false,
+   "rows_missing": [],
+   "rows_extra": []
+  },
+  {
+   "id": "inv-pdf-40017",
+   "pages": [
+    1,
+    1
+   ],
+   "group": "invoice_text",
+   "action": "accept",
+   "status": "verified",
+   "gold_rows": 6,
+   "predicted_rows": 6,
+   "matched_rows": 6,
+   "exact": true,
+   "verified_but_wrong": false,
+   "rows_missing": [],
+   "rows_extra": []
+  },
+  {
+   "id": "inv-pdf-40018",
+   "pages": [
+    1,
+    1
+   ],
+   "group": "invoice_text",
+   "action": "accept",
+   "status": "verified",
+   "gold_rows": 4,
+   "predicted_rows": 4,
+   "matched_rows": 4,
+   "exact": true,
+   "verified_but_wrong": false,
+   "rows_missing": [],
+   "rows_extra": []
+  },
+  {
+   "id": "inv-pdf-40019",
+   "pages": [
+    1,
+    1
+   ],
+   "group": "invoice_text",
+   "action": "accept",
+   "status": "verified",
+   "gold_rows": 3,
+   "predicted_rows": 3,
+   "matched_rows": 3,
+   "exact": true,
+   "verified_but_wrong": false,
+   "rows_missing": [],
+   "rows_extra": []
+  },
+  {
+   "id": "inv-pdf-40020",
+   "pages": [
+    1,
+    1
+   ],
+   "group": "invoice_text",
+   "action": "accept",
+   "status": "verified",
+   "gold_rows": 6,
+   "predicted_rows": 6,
+   "matched_rows": 6,
+   "exact": true,
+   "verified_but_wrong": false,
+   "rows_missing": [],
+   "rows_extra": []
+  },
+  {
+   "id": "inv-pdf-40021",
+   "pages": [
+    1,
+    1
+   ],
+   "group": "invoice_text",
+   "action": "accept",
+   "status": "verified",
+   "gold_rows": 3,
+   "predicted_rows": 3,
+   "matched_rows": 3,
+   "exact": true,
+   "verified_but_wrong": false,
+   "rows_missing": [],
+   "rows_extra": []
+  },
+  {
+   "id": "inv-pdf-40022",
+   "pages": [
+    1,
+    1
+   ],
+   "group": "invoice_text",
+   "action": "accept",
+   "status": "verified",
+   "gold_rows": 6,
+   "predicted_rows": 6,
+   "matched_rows": 6,
+   "exact": true,
+   "verified_but_wrong": false,
+   "rows_missing": [],
+   "rows_extra": []
+  },
+  {
+   "id": "inv-pdf-40023",
+   "pages": [
+    1,
+    1
+   ],
+   "group": "invoice_text",
+   "action": "accept",
+   "status": "verified",
+   "gold_rows": 2,
+   "predicted_rows": 2,
+   "matched_rows": 2,
+   "exact": true,
+   "verified_but_wrong": false,
+   "rows_missing": [],
+   "rows_extra": []
+  },
+  {
+   "id": "inv-pdf-40024",
+   "pages": [
+    1,
+    1
+   ],
+   "group": "invoice_text",
+   "action": "accept",
+   "status": "verified",
+   "gold_rows": 4,
+   "predicted_rows": 4,
+   "matched_rows": 4,
+   "exact": true,
+   "verified_but_wrong": false,
+   "rows_missing": [],
+   "rows_extra": []
+  },
+  {
+   "id": "inv-scan-41000-blur_2.0",
+   "pages": [
+    1,
+    1
+   ],
+   "group": "invoice_scan",
+   "action": "human_review",
+   "status": "verified",
+   "gold_rows": 4,
+   "predicted_rows": 4,
+   "matched_rows": 4,
+   "exact": true,
+   "verified_but_wrong": false,
+   "rows_missing": [],
+   "rows_extra": []
+  },
+  {
+   "id": "inv-scan-41001-lowres_100dpi",
+   "pages": [
+    1,
+    1
+   ],
+   "group": "invoice_scan",
+   "action": "human_review",
+   "status": "unverified",
+   "gold_rows": 3,
+   "predicted_rows": 3,
+   "matched_rows": 3,
+   "exact": true,
+   "verified_but_wrong": false,
+   "rows_missing": [],
+   "rows_extra": []
+  },
+  {
+   "id": "inv-scan-41002-noise_jpeg",
+   "pages": [
+    1,
+    1
+   ],
+   "group": "invoice_scan",
+   "action": "human_review",
+   "status": "verified",
+   "gold_rows": 2,
+   "predicted_rows": 2,
+   "matched_rows": 2,
+   "exact": true,
+   "verified_but_wrong": false,
+   "rows_missing": [],
+   "rows_extra": []
+  },
+  {
+   "id": "inv-scan-41003-phone_like",
+   "pages": [
+    1,
+    1
+   ],
+   "group": "invoice_scan",
+   "action": "human_review",
+   "status": "verified",
+   "gold_rows": 5,
+   "predicted_rows": 5,
+   "matched_rows": 5,
+   "exact": true,
+   "verified_but_wrong": false,
+   "rows_missing": [],
+   "rows_extra": []
+  },
+  {
+   "id": "inv-scan-41004-blur_2.0",
+   "pages": [
+    1,
+    1
+   ],
+   "group": "invoice_scan",
+   "action": "retake_photo",
+   "status": "verified",
+   "gold_rows": 5,
+   "predicted_rows": 5,
+   "matched_rows": 5,
+   "exact": true,
+   "verified_but_wrong": false,
+   "rows_missing": [],
+   "rows_extra": []
+  },
+  {
+   "id": "inv-scan-41005-lowres_100dpi",
+   "pages": [
+    1,
+    1
+   ],
+   "group": "invoice_scan",
+   "action": "human_review",
+   "status": "verified",
+   "gold_rows": 4,
+   "predicted_rows": 4,
+   "matched_rows": 4,
+   "exact": true,
+   "verified_but_wrong": false,
+   "rows_missing": [],
+   "rows_extra": []
+  },
+  {
+   "id": "inv-scan-41006-noise_jpeg",
+   "pages": [
+    1,
+    1
+   ],
+   "group": "invoice_scan",
+   "action": "human_review",
+   "status": "verified",
+   "gold_rows": 5,
+   "predicted_rows": 5,
+   "matched_rows": 5,
+   "exact": true,
+   "verified_but_wrong": false,
+   "rows_missing": [],
+   "rows_extra": []
+  },
+  {
+   "id": "inv-scan-41007-phone_like",
+   "pages": [
+    1,
+    1
+   ],
+   "group": "invoice_scan",
+   "action": "human_review",
+   "status": "unverified",
+   "gold_rows": 3,
+   "predicted_rows": 3,
+   "matched_rows": 3,
+   "exact": true,
+   "verified_but_wrong": false,
+   "rows_missing": [],
+   "rows_extra": []
+  },
+  {
+   "id": "inv-scan-41008-blur_2.0",
+   "pages": [
+    1,
+    1
+   ],
+   "group": "invoice_scan",
+   "action": "retake_photo",
+   "status": "unverified",
+   "gold_rows": 4,
+   "predicted_rows": 4,
+   "matched_rows": 4,
+   "exact": true,
+   "verified_but_wrong": false,
+   "rows_missing": [],
+   "rows_extra": []
+  },
+  {
+   "id": "inv-scan-41009-lowres_100dpi",
+   "pages": [
+    1,
+    1
+   ],
+   "group": "invoice_scan",
+   "action": "human_review",
+   "status": "verified",
+   "gold_rows": 2,
+   "predicted_rows": 2,
+   "matched_rows": 2,
+   "exact": true,
+   "verified_but_wrong": false,
+   "rows_missing": [],
+   "rows_extra": []
+  },
+  {
+   "id": "inv-scan-41010-noise_jpeg",
+   "pages": [
+    1,
+    1
+   ],
+   "group": "invoice_scan",
+   "action": "human_review",
+   "status": "verified",
+   "gold_rows": 3,
+   "predicted_rows": 3,
+   "matched_rows": 3,
+   "exact": true,
+   "verified_but_wrong": false,
+   "rows_missing": [],
+   "rows_extra": []
+  },
+  {
+   "id": "inv-scan-41011-phone_like",
+   "pages": [
+    1,
+    1
+   ],
+   "group": "invoice_scan",
+   "action": "retake_photo",
+   "status": "verified",
+   "gold_rows": 2,
+   "predicted_rows": 2,
+   "matched_rows": 2,
+   "exact": true,
+   "verified_but_wrong": false,
+   "rows_missing": [],
+   "rows_extra": []
+  },
+  {
+   "id": "inv-scan-41012-blur_2.0",
+   "pages": [
+    1,
+    1
+   ],
+   "group": "invoice_scan",
+   "action": "human_review",
+   "status": "unverified",
+   "gold_rows": 4,
+   "predicted_rows": 3,
+   "matched_rows": 3,
+   "exact": false,
+   "verified_but_wrong": false,
+   "rows_missing": [
+    "3356.20"
+   ],
+   "rows_extra": []
+  },
+  {
+   "id": "inv-scan-41013-lowres_100dpi",
+   "pages": [
+    1,
+    1
+   ],
+   "group": "invoice_scan",
+   "action": "human_review",
+   "status": "verified",
+   "gold_rows": 4,
+   "predicted_rows": 4,
+   "matched_rows": 4,
+   "exact": true,
+   "verified_but_wrong": false,
+   "rows_missing": [],
+   "rows_extra": []
+  },
+  {
+   "id": "inv-scan-41014-noise_jpeg",
+   "pages": [
+    1,
+    1
+   ],
+   "group": "invoice_scan",
+   "action": "retake_photo",
+   "status": "verified",
+   "gold_rows": 2,
+   "predicted_rows": 2,
+   "matched_rows": 2,
+   "exact": true,
+   "verified_but_wrong": false,
+   "rows_missing": [],
+   "rows_extra": []
+  },
+  {
+   "id": "inv-scan-41015-phone_like",
+   "pages": [
+    1,
+    1
+   ],
+   "group": "invoice_scan",
+   "action": "retake_photo",
+   "status": "verified",
+   "gold_rows": 3,
+   "predicted_rows": 3,
+   "matched_rows": 3,
+   "exact": true,
+   "verified_but_wrong": false,
+   "rows_missing": [],
+   "rows_extra": []
+  },
+  {
+   "id": "inv-scan-41016-blur_2.0",
+   "pages": [
+    1,
+    1
+   ],
+   "group": "invoice_scan",
+   "action": "retake_photo",
+   "status": "unverified",
+   "gold_rows": 4,
+   "predicted_rows": 4,
+   "matched_rows": 3,
+   "exact": false,
+   "verified_but_wrong": false,
+   "rows_missing": [
+    "2883.09"
+   ],
+   "rows_extra": [
+    {
+     "row": "2553.09",
+     "description": "Desk lamp LED 8W",
+     "notes": []
+    }
+   ]
+  },
+  {
+   "id": "inv-scan-41017-lowres_100dpi",
+   "pages": [
+    1,
+    1
+   ],
+   "group": "invoice_scan",
+   "action": "human_review",
+   "status": "verified",
+   "gold_rows": 6,
+   "predicted_rows": 6,
+   "matched_rows": 6,
+   "exact": true,
+   "verified_but_wrong": false,
+   "rows_missing": [],
+   "rows_extra": []
+  },
+  {
+   "id": "inv-scan-41018-noise_jpeg",
+   "pages": [
+    1,
+    1
+   ],
+   "group": "invoice_scan",
+   "action": "human_review",
+   "status": "verified",
+   "gold_rows": 2,
+   "predicted_rows": 2,
+   "matched_rows": 2,
+   "exact": true,
+   "verified_but_wrong": false,
+   "rows_missing": [],
+   "rows_extra": []
+  },
+  {
+   "id": "inv-scan-41019-phone_like",
+   "pages": [
+    1,
+    1
+   ],
+   "group": "invoice_scan",
+   "action": "retake_photo",
+   "status": "verified",
+   "gold_rows": 5,
+   "predicted_rows": 5,
+   "matched_rows": 5,
+   "exact": true,
+   "verified_but_wrong": false,
+   "rows_missing": [],
+   "rows_extra": []
+  },
+  {
+   "id": "inv-scan-41020-blur_2.0",
+   "pages": [
+    1,
+    1
+   ],
+   "group": "invoice_scan",
+   "action": "human_review",
+   "status": "verified",
+   "gold_rows": 5,
+   "predicted_rows": 5,
+   "matched_rows": 5,
+   "exact": true,
+   "verified_but_wrong": false,
+   "rows_missing": [],
+   "rows_extra": []
+  },
+  {
+   "id": "inv-scan-41021-lowres_100dpi",
+   "pages": [
+    1,
+    1
+   ],
+   "group": "invoice_scan",
+   "action": "human_review",
+   "status": "verified",
+   "gold_rows": 3,
+   "predicted_rows": 3,
+   "matched_rows": 3,
+   "exact": true,
+   "verified_but_wrong": false,
+   "rows_missing": [],
+   "rows_extra": []
+  },
+  {
+   "id": "inv-scan-41022-noise_jpeg",
+   "pages": [
+    1,
+    1
+   ],
+   "group": "invoice_scan",
+   "action": "human_review",
+   "status": "verified",
+   "gold_rows": 5,
+   "predicted_rows": 5,
+   "matched_rows": 5,
+   "exact": true,
+   "verified_but_wrong": false,
+   "rows_missing": [],
+   "rows_extra": []
+  },
+  {
+   "id": "inv-scan-41023-phone_like",
+   "pages": [
+    1,
+    1
+   ],
+   "group": "invoice_scan",
+   "action": "human_review",
+   "status": "verified",
+   "gold_rows": 3,
+   "predicted_rows": 3,
+   "matched_rows": 3,
+   "exact": true,
+   "verified_but_wrong": false,
+   "rows_missing": [],
+   "rows_extra": []
+  },
+  {
+   "id": "inv-scan-41024-blur_2.0",
+   "pages": [
+    1,
+    1
+   ],
+   "group": "invoice_scan",
+   "action": "retake_photo",
+   "status": "verified",
+   "gold_rows": 2,
+   "predicted_rows": 2,
+   "matched_rows": 2,
+   "exact": true,
+   "verified_but_wrong": false,
+   "rows_missing": [],
+   "rows_extra": []
+  },
+  {
+   "id": "rcp-photo-43000-A_clear",
+   "pages": [
+    1,
+    1
+   ],
+   "group": "receipt_photo",
+   "action": "human_review",
+   "status": "verified",
+   "gold_rows": 24,
+   "predicted_rows": 24,
+   "matched_rows": 24,
+   "exact": true,
+   "verified_but_wrong": false,
+   "rows_missing": [],
+   "rows_extra": []
+  },
+  {
+   "id": "rcp-photo-43001-B_far_900px",
+   "pages": [
+    1,
+    1
+   ],
+   "group": "receipt_photo",
+   "action": "human_review",
+   "status": "verified",
+   "gold_rows": 24,
+   "predicted_rows": 24,
+   "matched_rows": 24,
+   "exact": true,
+   "verified_but_wrong": false,
+   "rows_missing": [],
+   "rows_extra": []
+  },
+  {
+   "id": "rcp-photo-43002-C_folded",
+   "pages": [
+    1,
+    1
+   ],
+   "group": "receipt_photo",
+   "action": "human_review",
+   "status": "verified",
+   "gold_rows": 14,
+   "predicted_rows": 14,
+   "matched_rows": 14,
+   "exact": true,
+   "verified_but_wrong": false,
+   "rows_missing": [],
+   "rows_extra": []
+  },
+  {
+   "id": "rcp-photo-43003-D_upside_down",
+   "pages": [
+    1,
+    1
+   ],
+   "group": "receipt_photo",
+   "action": "human_review",
+   "status": "verified",
+   "gold_rows": 12,
+   "predicted_rows": 12,
+   "matched_rows": 12,
+   "exact": true,
+   "verified_but_wrong": false,
+   "rows_missing": [],
+   "rows_extra": []
+  },
+  {
+   "id": "rcp-photo-43004-A_clear",
+   "pages": [
+    1,
+    1
+   ],
+   "group": "receipt_photo",
+   "action": "human_review",
+   "status": "verified",
+   "gold_rows": 19,
+   "predicted_rows": 19,
+   "matched_rows": 19,
+   "exact": true,
+   "verified_but_wrong": false,
+   "rows_missing": [],
+   "rows_extra": []
+  },
+  {
+   "id": "rcp-photo-43005-B_far_900px",
+   "pages": [
+    1,
+    1
+   ],
+   "group": "receipt_photo",
+   "action": "retake_photo",
+   "status": "verified",
+   "gold_rows": 23,
+   "predicted_rows": 23,
+   "matched_rows": 23,
+   "exact": true,
+   "verified_but_wrong": false,
+   "rows_missing": [],
+   "rows_extra": []
+  },
+  {
+   "id": "rcp-photo-43006-C_folded",
+   "pages": [
+    1,
+    1
+   ],
+   "group": "receipt_photo",
+   "action": "human_review",
+   "status": "verified",
+   "gold_rows": 24,
+   "predicted_rows": 24,
+   "matched_rows": 24,
+   "exact": true,
+   "verified_but_wrong": false,
+   "rows_missing": [],
+   "rows_extra": []
+  },
+  {
+   "id": "rcp-photo-43007-D_upside_down",
+   "pages": [
+    1,
+    1
+   ],
+   "group": "receipt_photo",
+   "action": "human_review",
+   "status": "unverified",
+   "gold_rows": 12,
+   "predicted_rows": 11,
+   "matched_rows": 10,
+   "exact": false,
+   "verified_but_wrong": false,
+   "rows_missing": [
+    "12.35",
+    "33.50"
+   ],
+   "rows_extra": [
+    {
+     "row": null,
+     "description": "Olive oil 500ml 33-50",
+     "notes": [
+      "amount_unreadable"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "rcp-photo-43008-A_clear",
+   "pages": [
+    1,
+    1
+   ],
+   "group": "receipt_photo",
+   "action": "retake_photo",
+   "status": "unverified",
+   "gold_rows": 18,
+   "predicted_rows": 18,
+   "matched_rows": 15,
+   "exact": false,
+   "verified_but_wrong": false,
+   "rows_missing": [
+    "12.01",
+    "15.54",
+    "20.58"
+   ],
+   "rows_extra": [
+    {
+     "row": "1.00",
+     "description": "Light bulb LED 12",
+     "notes": [
+      "amount_no_decimal_point"
+     ]
+    },
+    {
+     "row": "54.00",
+     "description": "Eggs x12 15",
+     "notes": [
+      "amount_no_decimal_point"
+     ]
+    },
+    {
+     "row": "58.00",
+     "description": "Plasters x20 20",
+     "notes": [
+      "amount_no_decimal_point"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "rcp-photo-43009-B_far_900px",
+   "pages": [
+    1,
+    1
+   ],
+   "group": "receipt_photo",
+   "action": "human_review",
+   "status": "verified",
+   "gold_rows": 24,
+   "predicted_rows": 24,
+   "matched_rows": 24,
+   "exact": true,
+   "verified_but_wrong": false,
+   "rows_missing": [],
+   "rows_extra": []
+  },
+  {
+   "id": "rcp-photo-43010-C_folded",
+   "pages": [
+    1,
+    1
+   ],
+   "group": "receipt_photo",
+   "action": "human_review",
+   "status": "unverified",
+   "gold_rows": 18,
+   "predicted_rows": 17,
+   "matched_rows": 17,
+   "exact": false,
+   "verified_but_wrong": false,
+   "rows_missing": [
+    "21.66"
+   ],
+   "rows_extra": []
+  },
+  {
+   "id": "rcp-photo-43011-D_upside_down",
+   "pages": [
+    1,
+    1
+   ],
+   "group": "receipt_photo",
+   "action": "human_review",
+   "status": "verified",
+   "gold_rows": 20,
+   "predicted_rows": 20,
+   "matched_rows": 20,
+   "exact": true,
+   "verified_but_wrong": false,
+   "rows_missing": [],
+   "rows_extra": []
+  },
+  {
+   "id": "rcp-photo-43012-A_clear",
+   "pages": [
+    1,
+    1
+   ],
+   "group": "receipt_photo",
+   "action": "human_review",
+   "status": "verified",
+   "gold_rows": 14,
+   "predicted_rows": 14,
+   "matched_rows": 14,
+   "exact": true,
+   "verified_but_wrong": false,
+   "rows_missing": [],
+   "rows_extra": []
+  },
+  {
+   "id": "rcp-photo-43013-B_far_900px",
+   "pages": [
+    1,
+    1
+   ],
+   "group": "receipt_photo",
+   "action": "human_review",
+   "status": "verified",
+   "gold_rows": 16,
+   "predicted_rows": 16,
+   "matched_rows": 16,
+   "exact": true,
+   "verified_but_wrong": false,
+   "rows_missing": [],
+   "rows_extra": []
+  },
+  {
+   "id": "rcp-photo-43014-C_folded",
+   "pages": [
+    1,
+    1
+   ],
+   "group": "receipt_photo",
+   "action": "human_review",
+   "status": "verified",
+   "gold_rows": 24,
+   "predicted_rows": 24,
+   "matched_rows": 24,
+   "exact": true,
+   "verified_but_wrong": false,
+   "rows_missing": [],
+   "rows_extra": []
+  },
+  {
+   "id": "rcp-photo-43015-D_upside_down",
+   "pages": [
+    1,
+    1
+   ],
+   "group": "receipt_photo",
+   "action": "human_review",
+   "status": "verified",
+   "gold_rows": 19,
+   "predicted_rows": 19,
+   "matched_rows": 19,
+   "exact": true,
+   "verified_but_wrong": false,
+   "rows_missing": [],
+   "rows_extra": []
+  },
+  {
+   "id": "rcp-photo-43016-A_clear",
+   "pages": [
+    1,
+    1
+   ],
+   "group": "receipt_photo",
+   "action": "human_review",
+   "status": "verified",
+   "gold_rows": 24,
+   "predicted_rows": 24,
+   "matched_rows": 24,
+   "exact": true,
+   "verified_but_wrong": false,
+   "rows_missing": [],
+   "rows_extra": []
+  },
+  {
+   "id": "rcp-photo-43017-B_far_900px",
+   "pages": [
+    1,
+    1
+   ],
+   "group": "receipt_photo",
+   "action": "human_review",
+   "status": "verified",
+   "gold_rows": 12,
+   "predicted_rows": 12,
+   "matched_rows": 12,
+   "exact": true,
+   "verified_but_wrong": false,
+   "rows_missing": [],
+   "rows_extra": []
+  },
+  {
+   "id": "rcp-photo-43018-C_folded",
+   "pages": [
+    1,
+    1
+   ],
+   "group": "receipt_photo",
+   "action": "human_review",
+   "status": "verified",
+   "gold_rows": 12,
+   "predicted_rows": 12,
+   "matched_rows": 12,
+   "exact": true,
+   "verified_but_wrong": false,
+   "rows_missing": [],
+   "rows_extra": []
+  },
+  {
+   "id": "rcp-photo-43019-D_upside_down",
+   "pages": [
+    1,
+    1
+   ],
+   "group": "receipt_photo",
+   "action": "human_review",
+   "status": "verified",
+   "gold_rows": 24,
+   "predicted_rows": 24,
+   "matched_rows": 24,
+   "exact": true,
+   "verified_but_wrong": false,
+   "rows_missing": [],
+   "rows_extra": []
+  },
+  {
+   "id": "rcp-photo-43020-A_clear",
+   "pages": [
+    1,
+    1
+   ],
+   "group": "receipt_photo",
+   "action": "human_review",
+   "status": "verified",
+   "gold_rows": 23,
+   "predicted_rows": 23,
+   "matched_rows": 23,
+   "exact": true,
+   "verified_but_wrong": false,
+   "rows_missing": [],
+   "rows_extra": []
+  },
+  {
+   "id": "rcp-photo-43021-B_far_900px",
+   "pages": [
+    1,
+    1
+   ],
+   "group": "receipt_photo",
+   "action": "human_review",
+   "status": "verified",
+   "gold_rows": 17,
+   "predicted_rows": 17,
+   "matched_rows": 17,
+   "exact": true,
+   "verified_but_wrong": false,
+   "rows_missing": [],
+   "rows_extra": []
+  },
+  {
+   "id": "rcp-photo-43022-C_folded",
+   "pages": [
+    1,
+    1
+   ],
+   "group": "receipt_photo",
+   "action": "retake_photo",
+   "status": "verified",
+   "gold_rows": 14,
+   "predicted_rows": 14,
+   "matched_rows": 14,
+   "exact": true,
+   "verified_but_wrong": false,
+   "rows_missing": [],
+   "rows_extra": []
+  },
+  {
+   "id": "rcp-photo-43023-D_upside_down",
+   "pages": [
+    1,
+    1
+   ],
+   "group": "receipt_photo",
+   "action": "human_review",
+   "status": "verified",
+   "gold_rows": 13,
+   "predicted_rows": 13,
+   "matched_rows": 13,
+   "exact": true,
+   "verified_but_wrong": false,
+   "rows_missing": [],
+   "rows_extra": []
+  },
+  {
+   "id": "rcp-photo-43024-A_clear",
+   "pages": [
+    1,
+    1
+   ],
+   "group": "receipt_photo",
+   "action": "human_review",
+   "status": "verified",
+   "gold_rows": 21,
+   "predicted_rows": 21,
+   "matched_rows": 21,
+   "exact": true,
+   "verified_but_wrong": false,
+   "rows_missing": [],
+   "rows_extra": []
+  },
+  {
+   "id": "dln-pdf-46000-total",
+   "pages": [
+    1,
+    1
+   ],
+   "group": "delivery_text",
+   "action": "accept",
+   "status": "verified",
+   "gold_rows": 5,
+   "predicted_rows": 5,
+   "matched_rows": 5,
+   "exact": true,
+   "verified_but_wrong": false,
+   "rows_missing": [],
+   "rows_extra": []
+  },
+  {
+   "id": "dln-pdf-46001-total",
+   "pages": [
+    1,
+    1
+   ],
+   "group": "delivery_text",
+   "action": "accept",
+   "status": "verified",
+   "gold_rows": 3,
+   "predicted_rows": 3,
+   "matched_rows": 3,
+   "exact": true,
+   "verified_but_wrong": false,
+   "rows_missing": [],
+   "rows_extra": []
+  },
+  {
+   "id": "dln-pdf-46002-no_total",
+   "pages": [
+    1,
+    1
+   ],
+   "group": "delivery_text",
+   "action": "human_review",
+   "status": "unverified",
+   "gold_rows": 4,
+   "predicted_rows": 4,
+   "matched_rows": 4,
+   "exact": true,
+   "verified_but_wrong": false,
+   "rows_missing": [],
+   "rows_extra": []
+  },
+  {
+   "id": "dln-pdf-46003-total",
+   "pages": [
+    1,
+    1
+   ],
+   "group": "delivery_text",
+   "action": "accept",
+   "status": "verified",
+   "gold_rows": 6,
+   "predicted_rows": 6,
+   "matched_rows": 6,
+   "exact": true,
+   "verified_but_wrong": false,
+   "rows_missing": [],
+   "rows_extra": []
+  },
+  {
+   "id": "dln-pdf-46004-total",
+   "pages": [
+    1,
+    1
+   ],
+   "group": "delivery_text",
+   "action": "accept",
+   "status": "verified",
+   "gold_rows": 3,
+   "predicted_rows": 3,
+   "matched_rows": 3,
+   "exact": true,
+   "verified_but_wrong": false,
+   "rows_missing": [],
+   "rows_extra": []
+  },
+  {
+   "id": "dln-pdf-46005-no_total",
+   "pages": [
+    1,
+    1
+   ],
+   "group": "delivery_text",
+   "action": "human_review",
+   "status": "unverified",
+   "gold_rows": 5,
+   "predicted_rows": 5,
+   "matched_rows": 5,
+   "exact": true,
+   "verified_but_wrong": false,
+   "rows_missing": [],
+   "rows_extra": []
+  },
+  {
+   "id": "dln-pdf-46006-total",
+   "pages": [
+    1,
+    1
+   ],
+   "group": "delivery_text",
+   "action": "accept",
+   "status": "verified",
+   "gold_rows": 2,
+   "predicted_rows": 2,
+   "matched_rows": 2,
+   "exact": true,
+   "verified_but_wrong": false,
+   "rows_missing": [],
+   "rows_extra": []
+  },
+  {
+   "id": "dln-pdf-46007-total",
+   "pages": [
+    1,
+    1
+   ],
+   "group": "delivery_text",
+   "action": "accept",
+   "status": "verified",
+   "gold_rows": 2,
+   "predicted_rows": 2,
+   "matched_rows": 2,
+   "exact": true,
+   "verified_but_wrong": false,
+   "rows_missing": [],
+   "rows_extra": []
+  },
+  {
+   "id": "dln-pdf-46008-no_total",
+   "pages": [
+    1,
+    1
+   ],
+   "group": "delivery_text",
+   "action": "human_review",
+   "status": "unverified",
+   "gold_rows": 3,
+   "predicted_rows": 3,
+   "matched_rows": 3,
+   "exact": true,
+   "verified_but_wrong": false,
+   "rows_missing": [],
+   "rows_extra": []
+  },
+  {
+   "id": "dln-pdf-46009-total",
+   "pages": [
+    1,
+    1
+   ],
+   "group": "delivery_text",
+   "action": "accept",
+   "status": "verified",
+   "gold_rows": 3,
+   "predicted_rows": 3,
+   "matched_rows": 3,
+   "exact": true,
+   "verified_but_wrong": false,
+   "rows_missing": [],
+   "rows_extra": []
+  },
+  {
+   "id": "dln-pdf-46010-total",
+   "pages": [
+    1,
+    1
+   ],
+   "group": "delivery_text",
+   "action": "accept",
+   "status": "verified",
+   "gold_rows": 3,
+   "predicted_rows": 3,
+   "matched_rows": 3,
+   "exact": true,
+   "verified_but_wrong": false,
+   "rows_missing": [],
+   "rows_extra": []
+  },
+  {
+   "id": "dln-pdf-46011-no_total",
+   "pages": [
+    1,
+    1
+   ],
+   "group": "delivery_text",
+   "action": "human_review",
+   "status": "unverified",
+   "gold_rows": 4,
+   "predicted_rows": 4,
+   "matched_rows": 4,
+   "exact": true,
+   "verified_but_wrong": false,
+   "rows_missing": [],
+   "rows_extra": []
+  },
+  {
+   "id": "dln-pdf-46012-total",
+   "pages": [
+    1,
+    1
+   ],
+   "group": "delivery_text",
+   "action": "accept",
+   "status": "verified",
+   "gold_rows": 5,
+   "predicted_rows": 5,
+   "matched_rows": 5,
+   "exact": true,
+   "verified_but_wrong": false,
+   "rows_missing": [],
+   "rows_extra": []
+  },
+  {
+   "id": "dln-pdf-46013-total",
+   "pages": [
+    1,
+    1
+   ],
+   "group": "delivery_text",
+   "action": "accept",
+   "status": "verified",
+   "gold_rows": 6,
+   "predicted_rows": 6,
+   "matched_rows": 6,
+   "exact": true,
+   "verified_but_wrong": false,
+   "rows_missing": [],
+   "rows_extra": []
+  },
+  {
+   "id": "dln-pdf-46014-no_total",
+   "pages": [
+    1,
+    1
+   ],
+   "group": "delivery_text",
+   "action": "human_review",
+   "status": "unverified",
+   "gold_rows": 6,
+   "predicted_rows": 6,
+   "matched_rows": 6,
+   "exact": true,
+   "verified_but_wrong": false,
+   "rows_missing": [],
+   "rows_extra": []
+  },
+  {
+   "id": "dln-pdf-46015-total",
+   "pages": [
+    1,
+    1
+   ],
+   "group": "delivery_text",
+   "action": "accept",
+   "status": "verified",
+   "gold_rows": 4,
+   "predicted_rows": 4,
+   "matched_rows": 4,
+   "exact": true,
+   "verified_but_wrong": false,
+   "rows_missing": [],
+   "rows_extra": []
+  },
+  {
+   "id": "dln-pdf-46016-total",
+   "pages": [
+    1,
+    1
+   ],
+   "group": "delivery_text",
+   "action": "accept",
+   "status": "verified",
+   "gold_rows": 5,
+   "predicted_rows": 5,
+   "matched_rows": 5,
+   "exact": true,
+   "verified_but_wrong": false,
+   "rows_missing": [],
+   "rows_extra": []
+  },
+  {
+   "id": "dln-pdf-46017-no_total",
+   "pages": [
+    1,
+    1
+   ],
+   "group": "delivery_text",
+   "action": "human_review",
+   "status": "unverified",
+   "gold_rows": 2,
+   "predicted_rows": 2,
+   "matched_rows": 2,
+   "exact": true,
+   "verified_but_wrong": false,
+   "rows_missing": [],
+   "rows_extra": []
+  },
+  {
+   "id": "dln-pdf-46018-total",
+   "pages": [
+    1,
+    1
+   ],
+   "group": "delivery_text",
+   "action": "accept",
+   "status": "verified",
+   "gold_rows": 2,
+   "predicted_rows": 2,
+   "matched_rows": 2,
+   "exact": true,
+   "verified_but_wrong": false,
+   "rows_missing": [],
+   "rows_extra": []
+  },
+  {
+   "id": "dln-pdf-46019-total",
+   "pages": [
+    1,
+    1
+   ],
+   "group": "delivery_text",
+   "action": "accept",
+   "status": "verified",
+   "gold_rows": 5,
+   "predicted_rows": 5,
+   "matched_rows": 5,
+   "exact": true,
+   "verified_but_wrong": false,
+   "rows_missing": [],
+   "rows_extra": []
+  },
+  {
+   "id": "dln-scan-47000-blur_2.0",
+   "pages": [
+    1,
+    1
+   ],
+   "group": "delivery_scan",
+   "action": "retake_photo",
+   "status": "absent",
+   "gold_rows": 4,
+   "predicted_rows": 0,
+   "matched_rows": 0,
+   "exact": false,
+   "verified_but_wrong": false,
+   "rows_missing": [
+    "q:12",
+    "q:24",
+    "q:333",
+    "q:55"
+   ],
+   "rows_extra": []
+  },
+  {
+   "id": "dln-scan-47001-lowres_100dpi",
+   "pages": [
+    1,
+    1
+   ],
+   "group": "delivery_scan",
+   "action": "human_review",
+   "status": "verified",
+   "gold_rows": 2,
+   "predicted_rows": 2,
+   "matched_rows": 2,
+   "exact": true,
+   "verified_but_wrong": false,
+   "rows_missing": [],
+   "rows_extra": []
+  },
+  {
+   "id": "dln-scan-47002-noise_jpeg",
+   "pages": [
+    1,
+    1
+   ],
+   "group": "delivery_scan",
+   "action": "human_review",
+   "status": "verified",
+   "gold_rows": 2,
+   "predicted_rows": 2,
+   "matched_rows": 2,
+   "exact": true,
+   "verified_but_wrong": false,
+   "rows_missing": [],
+   "rows_extra": []
+  },
+  {
+   "id": "dln-scan-47003-phone_like",
+   "pages": [
+    1,
+    1
+   ],
+   "group": "delivery_scan",
+   "action": "retake_photo",
+   "status": "absent",
+   "gold_rows": 2,
+   "predicted_rows": 0,
+   "matched_rows": 0,
+   "exact": false,
+   "verified_but_wrong": false,
+   "rows_missing": [
+    "q:26",
+    "q:7"
+   ],
+   "rows_extra": []
+  },
+  {
+   "id": "dln-scan-47004-blur_2.0",
+   "pages": [
+    1,
+    1
+   ],
+   "group": "delivery_scan",
+   "action": "human_review",
+   "status": "unverified",
+   "gold_rows": 5,
+   "predicted_rows": 3,
+   "matched_rows": 3,
+   "exact": false,
+   "verified_but_wrong": false,
+   "rows_missing": [
+    "q:53",
+    "q:934"
+   ],
+   "rows_extra": []
+  },
+  {
+   "id": "dln-scan-47005-lowres_100dpi",
+   "pages": [
+    1,
+    1
+   ],
+   "group": "delivery_scan",
+   "action": "human_review",
+   "status": "verified",
+   "gold_rows": 4,
+   "predicted_rows": 4,
+   "matched_rows": 4,
+   "exact": true,
+   "verified_but_wrong": false,
+   "rows_missing": [],
+   "rows_extra": []
+  },
+  {
+   "id": "dln-scan-47006-noise_jpeg",
+   "pages": [
+    1,
+    1
+   ],
+   "group": "delivery_scan",
+   "action": "human_review",
+   "status": "verified",
+   "gold_rows": 5,
+   "predicted_rows": 5,
+   "matched_rows": 5,
+   "exact": true,
+   "verified_but_wrong": false,
+   "rows_missing": [],
+   "rows_extra": []
+  },
+  {
+   "id": "dln-scan-47007-phone_like",
+   "pages": [
+    1,
+    1
+   ],
+   "group": "delivery_scan",
+   "action": "retake_photo",
+   "status": "absent",
+   "gold_rows": 6,
+   "predicted_rows": 0,
+   "matched_rows": 0,
+   "exact": false,
+   "verified_but_wrong": false,
+   "rows_missing": [
+    "q:1061",
+    "q:47",
+    "q:51",
+    "q:52",
+    "q:8",
+    "q:9"
+   ],
+   "rows_extra": []
+  },
+  {
+   "id": "dln-scan-47008-blur_2.0",
+   "pages": [
+    1,
+    1
+   ],
+   "group": "delivery_scan",
+   "action": "retake_photo",
+   "status": "unverified",
+   "gold_rows": 3,
+   "predicted_rows": 1,
+   "matched_rows": 1,
+   "exact": false,
+   "verified_but_wrong": false,
+   "rows_missing": [
+    "q:2",
+    "q:53"
+   ],
+   "rows_extra": []
+  },
+  {
+   "id": "dln-scan-47009-lowres_100dpi",
+   "pages": [
+    1,
+    1
+   ],
+   "group": "delivery_scan",
+   "action": "human_review",
+   "status": "absent",
+   "gold_rows": 6,
+   "predicted_rows": 0,
+   "matched_rows": 0,
+   "exact": false,
+   "verified_but_wrong": false,
+   "rows_missing": [
+    "q:1048",
+    "q:12",
+    "q:18",
+    "q:18",
+    "q:299",
+    "q:3"
+   ],
+   "rows_extra": []
+  },
+  {
+   "id": "batch-49000",
+   "pages": [
+    1,
+    1
+   ],
+   "group": "batch",
+   "action": "accept",
+   "status": "verified",
+   "gold_rows": 2,
+   "predicted_rows": 2,
+   "matched_rows": 2,
+   "exact": true,
+   "verified_but_wrong": false,
+   "rows_missing": [],
+   "rows_extra": []
+  },
+  {
+   "id": "batch-49000",
+   "pages": [
+    2,
+    2
+   ],
+   "group": "batch",
+   "action": "accept",
+   "status": "verified",
+   "gold_rows": 14,
+   "predicted_rows": 14,
+   "matched_rows": 14,
+   "exact": true,
+   "verified_but_wrong": false,
+   "rows_missing": [],
+   "rows_extra": []
+  },
+  {
+   "id": "batch-49000",
+   "pages": [
+    4,
+    4
+   ],
+   "group": "batch",
+   "action": "accept",
+   "status": "verified",
+   "gold_rows": 4,
+   "predicted_rows": 4,
+   "matched_rows": 4,
+   "exact": true,
+   "verified_but_wrong": false,
+   "rows_missing": [],
+   "rows_extra": []
+  },
+  {
+   "id": "batch-49001",
+   "pages": [
+    1,
+    1
+   ],
+   "group": "batch",
+   "action": "accept",
+   "status": "verified",
+   "gold_rows": 3,
+   "predicted_rows": 3,
+   "matched_rows": 3,
+   "exact": true,
+   "verified_but_wrong": false,
+   "rows_missing": [],
+   "rows_extra": []
+  },
+  {
+   "id": "batch-49001",
+   "pages": [
+    2,
+    2
+   ],
+   "group": "batch",
+   "action": "accept",
+   "status": "verified",
+   "gold_rows": 3,
+   "predicted_rows": 3,
+   "matched_rows": 3,
+   "exact": true,
+   "verified_but_wrong": false,
+   "rows_missing": [],
+   "rows_extra": []
+  },
+  {
+   "id": "batch-49001",
+   "pages": [
+    3,
+    3
+   ],
+   "group": "batch",
+   "action": "accept",
+   "status": "verified",
+   "gold_rows": 5,
+   "predicted_rows": 5,
+   "matched_rows": 5,
+   "exact": true,
+   "verified_but_wrong": false,
+   "rows_missing": [],
+   "rows_extra": []
+  },
+  {
+   "id": "batch-49002",
+   "pages": [
+    3,
+    3
+   ],
+   "group": "batch",
+   "action": "accept",
+   "status": "verified",
+   "gold_rows": 5,
+   "predicted_rows": 5,
+   "matched_rows": 5,
+   "exact": true,
+   "verified_but_wrong": false,
+   "rows_missing": [],
+   "rows_extra": []
+  },
+  {
+   "id": "batch-49002",
+   "pages": [
+    4,
+    4
+   ],
+   "group": "batch",
+   "action": "accept",
+   "status": "verified",
+   "gold_rows": 6,
+   "predicted_rows": 6,
+   "matched_rows": 6,
+   "exact": true,
+   "verified_but_wrong": false,
+   "rows_missing": [],
+   "rows_extra": []
+  },
+  {
+   "id": "batch-49003",
+   "pages": [
+    1,
+    1
+   ],
+   "group": "batch",
+   "action": "accept",
+   "status": "verified",
+   "gold_rows": 24,
+   "predicted_rows": 24,
+   "matched_rows": 24,
+   "exact": true,
+   "verified_but_wrong": false,
+   "rows_missing": [],
+   "rows_extra": []
+  },
+  {
+   "id": "batch-49003",
+   "pages": [
+    2,
+    2
+   ],
+   "group": "batch",
+   "action": "accept",
+   "status": "verified",
+   "gold_rows": 19,
+   "predicted_rows": 19,
+   "matched_rows": 19,
+   "exact": true,
+   "verified_but_wrong": false,
+   "rows_missing": [],
+   "rows_extra": []
+  },
+  {
+   "id": "batch-49003",
+   "pages": [
+    3,
+    3
+   ],
+   "group": "batch",
+   "action": "accept",
+   "status": "verified",
+   "gold_rows": 19,
+   "predicted_rows": 19,
+   "matched_rows": 19,
+   "exact": true,
+   "verified_but_wrong": false,
+   "rows_missing": [],
+   "rows_extra": []
+  },
+  {
+   "id": "batch-49004",
+   "pages": [
+    1,
+    1
+   ],
+   "group": "batch",
+   "action": "accept",
+   "status": "verified",
+   "gold_rows": 6,
+   "predicted_rows": 6,
+   "matched_rows": 6,
+   "exact": true,
+   "verified_but_wrong": false,
+   "rows_missing": [],
+   "rows_extra": []
+  },
+  {
+   "id": "batch-49004",
+   "pages": [
+    2,
+    2
+   ],
+   "group": "batch",
+   "action": "human_review",
+   "status": "unverified",
+   "gold_rows": 6,
+   "predicted_rows": 6,
+   "matched_rows": 6,
+   "exact": true,
+   "verified_but_wrong": false,
+   "rows_missing": [],
+   "rows_extra": []
+  },
+  {
+   "id": "batch-49004",
+   "pages": [
+    3,
+    3
+   ],
+   "group": "batch",
+   "action": "accept",
+   "status": "verified",
+   "gold_rows": 2,
+   "predicted_rows": 2,
+   "matched_rows": 2,
+   "exact": true,
+   "verified_but_wrong": false,
+   "rows_missing": [],
+   "rows_extra": []
+  },
+  {
+   "id": "batch-49004",
+   "pages": [
+    4,
+    4
+   ],
+   "group": "batch",
+   "action": "accept",
+   "status": "verified",
+   "gold_rows": 13,
+   "predicted_rows": 13,
+   "matched_rows": 13,
+   "exact": true,
+   "verified_but_wrong": false,
+   "rows_missing": [],
+   "rows_extra": []
+  },
+  {
+   "id": "batch-49005",
+   "pages": [
+    1,
+    1
+   ],
+   "group": "batch",
+   "action": "accept",
+   "status": "verified",
+   "gold_rows": 4,
+   "predicted_rows": 4,
+   "matched_rows": 4,
+   "exact": true,
+   "verified_but_wrong": false,
+   "rows_missing": [],
+   "rows_extra": []
+  },
+  {
+   "id": "batch-49006",
+   "pages": [
+    1,
+    1
+   ],
+   "group": "batch",
+   "action": "accept",
+   "status": "verified",
+   "gold_rows": 6,
+   "predicted_rows": 6,
+   "matched_rows": 6,
+   "exact": true,
+   "verified_but_wrong": false,
+   "rows_missing": [],
+   "rows_extra": []
+  },
+  {
+   "id": "batch-49006",
+   "pages": [
+    2,
+    2
+   ],
+   "group": "batch",
+   "action": "accept",
+   "status": "verified",
+   "gold_rows": 24,
+   "predicted_rows": 24,
+   "matched_rows": 24,
+   "exact": true,
+   "verified_but_wrong": false,
+   "rows_missing": [],
+   "rows_extra": []
+  },
+  {
+   "id": "batch-49007",
+   "pages": [
+    3,
+    3
+   ],
+   "group": "batch",
+   "action": "human_review",
+   "status": "unverified",
+   "gold_rows": 5,
+   "predicted_rows": 5,
+   "matched_rows": 5,
+   "exact": true,
+   "verified_but_wrong": false,
+   "rows_missing": [],
+   "rows_extra": []
+  },
+  {
+   "id": "batch-49007",
+   "pages": [
+    4,
+    4
+   ],
+   "group": "batch",
+   "action": "accept",
+   "status": "verified",
+   "gold_rows": 16,
+   "predicted_rows": 16,
+   "matched_rows": 16,
+   "exact": true,
+   "verified_but_wrong": false,
+   "rows_missing": [],
+   "rows_extra": []
+  },
+  {
+   "id": "batch-49008",
+   "pages": [
+    4,
+    4
+   ],
+   "group": "batch",
+   "action": "accept",
+   "status": "verified",
+   "gold_rows": 23,
+   "predicted_rows": 23,
+   "matched_rows": 23,
+   "exact": true,
+   "verified_but_wrong": false,
+   "rows_missing": [],
+   "rows_extra": []
+  },
+  {
+   "id": "batch-49009",
+   "pages": [
+    1,
+    1
+   ],
+   "group": "batch",
+   "action": "accept",
+   "status": "verified",
+   "gold_rows": 6,
+   "predicted_rows": 6,
+   "matched_rows": 6,
+   "exact": true,
+   "verified_but_wrong": false,
+   "rows_missing": [],
+   "rows_extra": []
+  },
+  {
+   "id": "batch-49009",
+   "pages": [
+    2,
+    2
+   ],
+   "group": "batch",
+   "action": "accept",
+   "status": "verified",
+   "gold_rows": 3,
+   "predicted_rows": 3,
+   "matched_rows": 3,
+   "exact": true,
+   "verified_but_wrong": false,
+   "rows_missing": [],
+   "rows_extra": []
+  }
+ ]
+}

@@ -1,0 +1,32 @@
+/* <logo-trace-loader> (logo-trace-loader.js). Colours come from currentColor. */
+logo-trace-loader { display: inline-flex; line-height: 0; color: var(--accent, currentColor); }
+.ltl { display: block; overflow: visible; }
+
+.ltl-track { opacity: 0.18; }
+.ltl-segment {
+  stroke-dasharray: 0.16 0.84;
+  animation: logo-trace-loader-loop var(--ltl-loop, 1.4s) linear infinite;
+}
+.ltl-outline {
+  stroke-dasharray: 1 1;
+  stroke-dashoffset: 1;
+  transition: stroke-dashoffset var(--ltl-close, 0.4s) ease-out;
+}
+.ltl-fill { opacity: 0; transition: opacity var(--ltl-fade, 0.35s) ease-out; }
+
+@keyframes logo-trace-loader-loop {
+  from { stroke-dashoffset: 0; }
+  to { stroke-dashoffset: -1; }
+}
+
+.ltl:not([data-phase="loop"]) .ltl-segment { animation: none; opacity: 0; }
+.ltl:not([data-phase="loop"]) .ltl-outline { stroke-dashoffset: 0; }
+.ltl[data-phase="fadingFill"] .ltl-fill,
+.ltl[data-phase="done"] .ltl-fill { opacity: 1; }
+
+@media (prefers-reduced-motion: reduce) {
+  /* No moving segment: a steady outline while loading, the filled logo at once when done. */
+  .ltl-segment { animation: none; opacity: 0; }
+  .ltl-track { opacity: 0.6; }
+  .ltl-outline, .ltl-fill { transition: none; }
+}

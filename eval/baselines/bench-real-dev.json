@@ -1,0 +1,5592 @@
+{
+ "meta": {
+  "suite": "bench-real-dev",
+  "splits": [
+   "dev"
+  ],
+  "manifest_sha256": "c951c72f35e92db38f9baae68ec04883b59d9a23f0cd5538d95047eb080e7e50",
+  "config": {
+   "date_order": "DMY",
+   "decimal_hint": "None",
+   "tolerance": "0",
+   "required": "('total', 'date', 'document_number')",
+   "min_agreement": "0.75",
+   "min_agreement_unconfirmable": "1.0",
+   "review_ocr_document_number": "True",
+   "line_items_required": "True",
+   "llm_mode": "off",
+   "tagger_path": "None",
+   "tagger_mode": "off",
+   "min_field_confidence": "0.925",
+   "today": "2026-12-31",
+   "reread": "True",
+   "ocr": "tesseract+rapid-w2",
+   "text_layer_check": "1"
+  },
+  "config_sha256": "82b657f6a9cc680baa0f7aef0bd52e3b957fe44b5d9a737eafb47771c533aa8c",
+  "versions": {
+   "documind": "0.1.0",
+   "python": "3.12.10",
+   "ocr": "tesseract 5.5.0 + rapidocr 3.10.0 (PP-OCRv6 small, onnxruntime)",
+   "comparators": "fields-v1"
+  },
+  "hardware": {
+   "platform": "Windows-11-10.0.26300-SP0",
+   "processor": "Intel64 Family 6 Model 186 Stepping 3, GenuineIntel",
+   "cpus": 12
+  },
+  "created": "2026-11-03T16:17:39+00:00",
+  "wall_seconds": 11451.7
+ },
+ "metrics": {
+  "documents": 150,
+  "fields": {
+   "supplier_name": {
+    "tp": 25,
+    "fp": 15,
+    "fn": 15,
+    "tn": 0,
+    "precision": 0.625,
+    "recall": 0.625,
+    "f1": 0.625,
+    "f1_ci95": [
+     0.4857,
+     0.775
+    ],
+    "wrong_value_rate": 0.375
+   },
+   "document_number": {
+    "tp": 47,
+    "fp": 0,
+    "fn": 3,
+    "tn": 0,
+    "precision": 1.0,
+    "recall": 0.94,
+    "f1": 0.9691,
+    "f1_ci95": [
+     0.9254,
+     1.0
+    ],
+    "wrong_value_rate": 0.0
+   },
+   "date": {
+    "tp": 50,
+    "fp": 0,
+    "fn": 0,
+    "tn": 0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "f1_ci95": [
+     1.0,
+     1.0
+    ],
+    "wrong_value_rate": 0.0
+   },
+   "due_date": {
+    "tp": 40,
+    "fp": 0,
+    "fn": 0,
+    "tn": 0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "f1_ci95": [
+     1.0,
+     1.0
+    ],
+    "wrong_value_rate": 0.0
+   },
+   "currency": {
+    "tp": 31,
+    "fp": 0,
+    "fn": 0,
+    "tn": 0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "f1_ci95": [
+     1.0,
+     1.0
+    ],
+    "wrong_value_rate": 0.0
+   },
+   "subtotal": {
+    "tp": 70,
+    "fp": 6,
+    "fn": 31,
+    "tn": 0,
+    "precision": 0.9211,
+    "recall": 0.6931,
+    "f1": 0.791,
+    "f1_ci95": [
+     0.7108,
+     0.8571
+    ],
+    "wrong_value_rate": 0.0789
+   },
+   "tax": {
+    "tp": 36,
+    "fp": 12,
+    "fn": 30,
+    "tn": 0,
+    "precision": 0.75,
+    "recall": 0.5455,
+    "f1": 0.6316,
+    "f1_ci95": [
+     0.5185,
+     0.7423
+    ],
+    "wrong_value_rate": 0.25
+   },
+   "total": {
+    "tp": 104,
+    "fp": 16,
+    "fn": 42,
+    "tn": 0,
+    "precision": 0.8667,
+    "recall": 0.7123,
+    "f1": 0.782,
+    "f1_ci95": [
+     0.716,
+     0.837
+    ],
+    "wrong_value_rate": 0.1333
+   },
+   "amount_paid": {
+    "tp": 0,
+    "fp": 0,
+    "fn": 0,
+    "tn": 0,
+    "precision": null,
+    "recall": null,
+    "f1": null,
+    "f1_ci95": null,
+    "wrong_value_rate": null
+   },
+   "original_invoice_number": {
+    "tp": 0,
+    "fp": 0,
+    "fn": 0,
+    "tn": 0,
+    "precision": null,
+    "recall": null,
+    "f1": null,
+    "f1_ci95": null,
+    "wrong_value_rate": null
+   },
+   "order_reference": {
+    "tp": 0,
+    "fp": 0,
+    "fn": 0,
+    "tn": 0,
+    "precision": null,
+    "recall": null,
+    "f1": null,
+    "f1_ci95": null,
+    "wrong_value_rate": null
+   },
+   "delivery_address": {
+    "tp": 0,
+    "fp": 0,
+    "fn": 0,
+    "tn": 0,
+    "precision": null,
+    "recall": null,
+    "f1": null,
+    "f1_ci95": null,
+    "wrong_value_rate": null
+   },
+   "total_quantity": {
+    "tp": 0,
+    "fp": 0,
+    "fn": 0,
+    "tn": 0,
+    "precision": null,
+    "recall": null,
+    "f1": null,
+    "f1_ci95": null,
+    "wrong_value_rate": null
+   }
+  },
+  "micro_f1": 0.8258,
+  "micro_f1_ci95": [
+   0.7812,
+   0.8608
+  ],
+  "macro_f1": 0.8498,
+  "macro_f1_ci95": [
+   0.8181,
+   0.8776
+  ],
+  "wrong_value_rate": 0.1084,
+  "item_names": {
+   "matched": 131,
+   "right": 59,
+   "corrected": 1,
+   "corrected_right": 1,
+   "right_to_wrong": 0
+  },
+  "decisions": {
+   "retake_photo": 92,
+   "human_review": 55,
+   "rejected": 3
+  },
+  "accept_rate": 0.0,
+  "accept_rate_ci95": [
+   0.0,
+   0.0
+  ],
+  "safety": {
+   "accepted": 0,
+   "accepted_with_a_wrong_field": 0,
+   "upper_bound_95_if_zero": null,
+   "line_items_verified_but_wrong": 2,
+   "accepted_wrong_field": 0,
+   "accepted_wrong_type": 0,
+   "accepted_wrong_split": 0,
+   "accepted_wrong_quantity": 0,
+   "look_alikes_accepted": 0
+  },
+  "files": {
+   "files": 150,
+   "split_exact": 150,
+   "documents_per_file_max": 1
+  },
+  "routing": {
+   "invoice": {
+    "invoice": 39,
+    "unknown": 11
+   },
+   "receipt": {
+    "unknown": 97,
+    "rejected": 3
+   }
+  },
+  "by_group": {
+   "cord": {
+    "documents": 100,
+    "accepted": 0,
+    "accepted_wrong": 0,
+    "micro_f1": 0.6092,
+    "routed_right": 0,
+    "items_verified": 26,
+    "upper_bound_95_if_zero": null
+   },
+   "fatura-template-06": {
+    "documents": 5,
+    "accepted": 0,
+    "accepted_wrong": 0,
+    "micro_f1": 1.0,
+    "routed_right": 4,
+    "items_verified": 2,
+    "upper_bound_95_if_zero": null
+   },
+   "fatura-template-09": {
+    "documents": 5,
+    "accepted": 0,
+    "accepted_wrong": 0,
+    "micro_f1": 1.0,
+    "routed_right": 1,
+    "items_verified": 0,
+    "upper_bound_95_if_zero": null
+   },
+   "fatura-template-10": {
+    "documents": 5,
+    "accepted": 0,
+    "accepted_wrong": 0,
+    "micro_f1": 0.8214,
+    "routed_right": 3,
+    "items_verified": 0,
+    "upper_bound_95_if_zero": null
+   },
+   "fatura-template-17": {
+    "documents": 5,
+    "accepted": 0,
+    "accepted_wrong": 0,
+    "micro_f1": 1.0,
+    "routed_right": 5,
+    "items_verified": 0,
+    "upper_bound_95_if_zero": null
+   },
+   "fatura-template-18": {
+    "documents": 5,
+    "accepted": 0,
+    "accepted_wrong": 0,
+    "micro_f1": 0.8718,
+    "routed_right": 4,
+    "items_verified": 0,
+    "upper_bound_95_if_zero": null
+   },
+   "fatura-template-33": {
+    "documents": 5,
+    "accepted": 0,
+    "accepted_wrong": 0,
+    "micro_f1": 1.0,
+    "routed_right": 4,
+    "items_verified": 0,
+    "upper_bound_95_if_zero": null
+   },
+   "fatura-template-38": {
+    "documents": 5,
+    "accepted": 0,
+    "accepted_wrong": 0,
+    "micro_f1": 1.0,
+    "routed_right": 5,
+    "items_verified": 2,
+    "upper_bound_95_if_zero": null
+   },
+   "fatura-template-43": {
+    "documents": 5,
+    "accepted": 0,
+    "accepted_wrong": 0,
+    "micro_f1": 0.9394,
+    "routed_right": 5,
+    "items_verified": 2,
+    "upper_bound_95_if_zero": null
+   },
+   "fatura-template-47": {
+    "documents": 5,
+    "accepted": 0,
+    "accepted_wrong": 0,
+    "micro_f1": 1.0,
+    "routed_right": 4,
+    "items_verified": 0,
+    "upper_bound_95_if_zero": null
+   },
+   "fatura-template-48": {
+    "documents": 5,
+    "accepted": 0,
+    "accepted_wrong": 0,
+    "micro_f1": 0.8438,
+    "routed_right": 4,
+    "items_verified": 4,
+    "upper_bound_95_if_zero": null
+   }
+  },
+  "by_type": {
+   "invoice": {
+    "documents": 50,
+    "accepted": 0,
+    "accepted_wrong": 0,
+    "micro_f1": 0.9459,
+    "routed_right": 39,
+    "items_verified": 10,
+    "upper_bound_95_if_zero": null
+   },
+   "receipt": {
+    "documents": 100,
+    "accepted": 0,
+    "accepted_wrong": 0,
+    "micro_f1": 0.6092,
+    "routed_right": 0,
+    "items_verified": 26,
+    "upper_bound_95_if_zero": null
+   }
+  },
+  "by_layout": {
+   "real": {
+    "documents": 100,
+    "accepted": 0,
+    "accepted_wrong": 0,
+    "micro_f1": 0.6092,
+    "routed_right": 0,
+    "items_verified": 26,
+    "upper_bound_95_if_zero": null
+   },
+   "unseen-template": {
+    "documents": 50,
+    "accepted": 0,
+    "accepted_wrong": 0,
+    "micro_f1": 0.9459,
+    "routed_right": 39,
+    "items_verified": 10,
+    "upper_bound_95_if_zero": null
+   }
+  },
+  "line_items": {
+   "documents_with_items": 97,
+   "documents_all_rows_exact": 34,
+   "row_recall": 0.569,
+   "row_precision": 0.6875,
+   "status": {
+    "unverified": 75,
+    "verified": 36,
+    "absent": 39
+   }
+  },
+  "by_path": {
+   "photo": {
+    "documents": 97,
+    "accepted": 0,
+    "accepted_with_a_wrong_field": 0,
+    "micro_f1": 0.6254,
+    "seconds_median": 28.036
+   },
+   "rejected": {
+    "documents": 3,
+    "accepted": 0,
+    "accepted_with_a_wrong_field": 0,
+    "micro_f1": null,
+    "seconds_median": 1622.7458
+   },
+   "scan_ocr": {
+    "documents": 50,
+    "accepted": 0,
+    "accepted_with_a_wrong_field": 0,
+    "micro_f1": 0.9459,
+    "seconds_median": 62.5562
+   }
+  },
+  "top_review_reasons": {
+   "document_cut_off": 49,
+   "document_number:ocr_document_number_unchecked": 47,
+   "subtotal:failed:R-ARITH-002": 35,
+   "total:failed:R-ARITH-002": 35,
+   "numbers_unreadable": 33,
+   "supplier_name:low_field_confidence": 31,
+   "total:low_field_confidence": 25,
+   "line_items_unverified": 24
+  },
+  "calibration": {
+   "fields": 452,
+   "wrong": 49,
+   "ece": 0.0596,
+   "auroc": 0.7841,
+   "threshold": 0.925,
+   "coverage": 0.6482,
+   "wrong_among_kept": 14,
+   "error_rate_kept": 0.0478,
+   "upper_bound_95_if_zero": null
+  },
+  "seconds": {
+   "mean": 228.4841,
+   "median": 41.2028
+  }
+ },
+ "errors": [
+  {
+   "id": "cord-dev-000",
+   "field": "*",
+   "pages": [
+    1,
+    1
+   ],
+   "kind": "wrong_type",
+   "gold_type": "receipt",
+   "routed_type": "unknown",
+   "action": "retake_photo"
+  },
+  {
+   "id": "cord-dev-000",
+   "pages": [
+    1,
+    1
+   ],
+   "field": "total",
+   "prediction": null,
+   "gold": "45500.00",
+   "kind": "missed",
+   "action": "retake_photo"
+  },
+  {
+   "id": "cord-dev-001",
+   "field": "*",
+   "pages": [
+    1,
+    1
+   ],
+   "kind": "wrong_type",
+   "gold_type": "receipt",
+   "routed_type": "unknown",
+   "action": "retake_photo"
+  },
+  {
+   "id": "cord-dev-002",
+   "field": "*",
+   "pages": [
+    1,
+    1
+   ],
+   "kind": "wrong_type",
+   "gold_type": "receipt",
+   "routed_type": "unknown",
+   "action": "retake_photo"
+  },
+  {
+   "id": "cord-dev-002",
+   "pages": [
+    1,
+    1
+   ],
+   "field": "subtotal",
+   "prediction": "80000",
+   "gold": "18181.00",
+   "kind": "wrong",
+   "action": "retake_photo"
+  },
+  {
+   "id": "cord-dev-002",
+   "pages": [
+    1,
+    1
+   ],
+   "field": "tax",
+   "prediction": "18181",
+   "gold": "1818.00",
+   "kind": "wrong",
+   "action": "retake_photo"
+  },
+  {
+   "id": "cord-dev-002",
+   "pages": [
+    1,
+    1
+   ],
+   "field": "total",
+   "prediction": "100000",
+   "gold": "20000.00",
+   "kind": "wrong",
+   "action": "retake_photo"
+  },
+  {
+   "id": "cord-dev-003",
+   "field": "*",
+   "pages": [
+    1,
+    1
+   ],
+   "kind": "wrong_type",
+   "gold_type": "receipt",
+   "routed_type": "unknown",
+   "action": "retake_photo"
+  },
+  {
+   "id": "cord-dev-003",
+   "pages": [
+    1,
+    1
+   ],
+   "field": "subtotal",
+   "prediction": null,
+   "gold": "28000.00",
+   "kind": "missed",
+   "action": "retake_photo"
+  },
+  {
+   "id": "cord-dev-003",
+   "pages": [
+    1,
+    1
+   ],
+   "field": "tax",
+   "prediction": null,
+   "gold": "0.00",
+   "kind": "missed",
+   "action": "retake_photo"
+  },
+  {
+   "id": "cord-dev-004",
+   "field": "*",
+   "pages": [
+    1,
+    1
+   ],
+   "kind": "wrong_type",
+   "gold_type": "receipt",
+   "routed_type": "unknown",
+   "action": "retake_photo"
+  },
+  {
+   "id": "cord-dev-004",
+   "pages": [
+    1,
+    1
+   ],
+   "field": "subtotal",
+   "prediction": null,
+   "gold": "41000.00",
+   "kind": "missed",
+   "action": "retake_photo"
+  },
+  {
+   "id": "cord-dev-004",
+   "pages": [
+    1,
+    1
+   ],
+   "field": "total",
+   "prediction": "50000",
+   "gold": "41000.00",
+   "kind": "wrong",
+   "action": "retake_photo"
+  },
+  {
+   "id": "cord-dev-005",
+   "field": "*",
+   "pages": [
+    1,
+    1
+   ],
+   "kind": "wrong_type",
+   "gold_type": "receipt",
+   "routed_type": "unknown",
+   "action": "retake_photo"
+  },
+  {
+   "id": "cord-dev-005",
+   "pages": [
+    1,
+    1
+   ],
+   "field": "subtotal",
+   "prediction": null,
+   "gold": "7273.00",
+   "kind": "missed",
+   "action": "retake_photo"
+  },
+  {
+   "id": "cord-dev-005",
+   "pages": [
+    1,
+    1
+   ],
+   "field": "tax",
+   "prediction": "8000",
+   "gold": "727.00",
+   "kind": "wrong",
+   "action": "retake_photo"
+  },
+  {
+   "id": "cord-dev-006",
+   "field": "*",
+   "pages": [
+    1,
+    1
+   ],
+   "kind": "wrong_type",
+   "gold_type": "receipt",
+   "routed_type": "unknown",
+   "action": "retake_photo"
+  },
+  {
+   "id": "cord-dev-006",
+   "pages": [
+    1,
+    1
+   ],
+   "field": "total",
+   "prediction": "52000",
+   "gold": "123000.00",
+   "kind": "wrong",
+   "action": "retake_photo"
+  },
+  {
+   "id": "cord-dev-007",
+   "field": "*",
+   "pages": [
+    1,
+    1
+   ],
+   "kind": "wrong_type",
+   "gold_type": "receipt",
+   "routed_type": "unknown",
+   "action": "retake_photo"
+  },
+  {
+   "id": "cord-dev-008",
+   "field": "*",
+   "pages": [
+    1,
+    1
+   ],
+   "kind": "wrong_type",
+   "gold_type": "receipt",
+   "routed_type": "unknown",
+   "action": "retake_photo"
+  },
+  {
+   "id": "cord-dev-008",
+   "pages": [
+    1,
+    1
+   ],
+   "field": "subtotal",
+   "prediction": null,
+   "gold": "11700.00",
+   "kind": "missed",
+   "action": "retake_photo"
+  },
+  {
+   "id": "cord-dev-009",
+   "field": "*",
+   "pages": [
+    1,
+    1
+   ],
+   "kind": "wrong_type",
+   "gold_type": "receipt",
+   "routed_type": "unknown",
+   "action": "retake_photo"
+  },
+  {
+   "id": "cord-dev-010",
+   "field": "*",
+   "pages": [
+    1,
+    1
+   ],
+   "kind": "wrong_type",
+   "gold_type": "receipt",
+   "routed_type": "unknown",
+   "action": "retake_photo"
+  },
+  {
+   "id": "cord-dev-010",
+   "pages": [
+    1,
+    1
+   ],
+   "field": "total",
+   "prediction": null,
+   "gold": "60000.00",
+   "kind": "missed",
+   "action": "retake_photo"
+  },
+  {
+   "id": "cord-dev-011",
+   "field": "*",
+   "pages": [
+    1,
+    1
+   ],
+   "kind": "wrong_type",
+   "gold_type": "receipt",
+   "routed_type": "unknown",
+   "action": "human_review"
+  },
+  {
+   "id": "cord-dev-011",
+   "pages": [
+    1,
+    1
+   ],
+   "field": "tax",
+   "prediction": null,
+   "gold": "8100.00",
+   "kind": "missed",
+   "action": "human_review"
+  },
+  {
+   "id": "cord-dev-012",
+   "field": "*",
+   "pages": [
+    1,
+    1
+   ],
+   "kind": "wrong_type",
+   "gold_type": "receipt",
+   "routed_type": "unknown",
+   "action": "retake_photo"
+  },
+  {
+   "id": "cord-dev-012",
+   "pages": [
+    1,
+    1
+   ],
+   "field": "total",
+   "prediction": null,
+   "gold": "72000.00",
+   "kind": "missed",
+   "action": "retake_photo"
+  },
+  {
+   "id": "cord-dev-013",
+   "field": "*",
+   "pages": [
+    1,
+    1
+   ],
+   "kind": "wrong_type",
+   "gold_type": "receipt",
+   "routed_type": "unknown",
+   "action": "human_review"
+  },
+  {
+   "id": "cord-dev-014",
+   "field": "*",
+   "pages": [
+    1,
+    1
+   ],
+   "kind": "wrong_type",
+   "gold_type": "receipt",
+   "routed_type": "unknown",
+   "action": "retake_photo"
+  },
+  {
+   "id": "cord-dev-015",
+   "field": "*",
+   "pages": [
+    1,
+    1
+   ],
+   "kind": "wrong_type",
+   "gold_type": "receipt",
+   "routed_type": "unknown",
+   "action": "retake_photo"
+  },
+  {
+   "id": "cord-dev-016",
+   "field": "*",
+   "pages": [
+    1,
+    1
+   ],
+   "kind": "wrong_type",
+   "gold_type": "receipt",
+   "routed_type": "unknown",
+   "action": "retake_photo"
+  },
+  {
+   "id": "cord-dev-017",
+   "field": "*",
+   "pages": [
+    1,
+    1
+   ],
+   "kind": "wrong_type",
+   "gold_type": "receipt",
+   "routed_type": "unknown",
+   "action": "retake_photo"
+  },
+  {
+   "id": "cord-dev-018",
+   "field": "*",
+   "pages": [
+    1,
+    1
+   ],
+   "kind": "wrong_type",
+   "gold_type": "receipt",
+   "routed_type": "unknown",
+   "action": "retake_photo"
+  },
+  {
+   "id": "cord-dev-019",
+   "field": "*",
+   "pages": [
+    1,
+    1
+   ],
+   "kind": "wrong_type",
+   "gold_type": "receipt",
+   "routed_type": "unknown",
+   "action": "retake_photo"
+  },
+  {
+   "id": "cord-dev-019",
+   "pages": [
+    1,
+    1
+   ],
+   "field": "total",
+   "prediction": null,
+   "gold": "42500.00",
+   "kind": "missed",
+   "action": "retake_photo"
+  },
+  {
+   "id": "cord-dev-020",
+   "field": "*",
+   "pages": [
+    1,
+    1
+   ],
+   "kind": "wrong_type",
+   "gold_type": "receipt",
+   "routed_type": "unknown",
+   "action": "retake_photo"
+  },
+  {
+   "id": "cord-dev-020",
+   "pages": [
+    1,
+    1
+   ],
+   "field": "subtotal",
+   "prediction": null,
+   "gold": "15000.00",
+   "kind": "missed",
+   "action": "retake_photo"
+  },
+  {
+   "id": "cord-dev-020",
+   "pages": [
+    1,
+    1
+   ],
+   "field": "tax",
+   "prediction": "500",
+   "gold": "1500.00",
+   "kind": "wrong",
+   "action": "retake_photo"
+  },
+  {
+   "id": "cord-dev-020",
+   "pages": [
+    1,
+    1
+   ],
+   "field": "total",
+   "prediction": "500",
+   "gold": "16500.00",
+   "kind": "wrong",
+   "action": "retake_photo"
+  },
+  {
+   "id": "cord-dev-021",
+   "field": "*",
+   "pages": [
+    1,
+    1
+   ],
+   "kind": "wrong_type",
+   "gold_type": "receipt",
+   "routed_type": "unknown",
+   "action": "retake_photo"
+  },
+  {
+   "id": "cord-dev-021",
+   "pages": [
+    1,
+    1
+   ],
+   "field": "subtotal",
+   "prediction": null,
+   "gold": "194726.00",
+   "kind": "missed",
+   "action": "retake_photo"
+  },
+  {
+   "id": "cord-dev-021",
+   "pages": [
+    1,
+    1
+   ],
+   "field": "tax",
+   "prediction": null,
+   "gold": "20446.00",
+   "kind": "missed",
+   "action": "retake_photo"
+  },
+  {
+   "id": "cord-dev-021",
+   "pages": [
+    1,
+    1
+   ],
+   "field": "total",
+   "prediction": null,
+   "gold": "224908.00",
+   "kind": "missed",
+   "action": "retake_photo"
+  },
+  {
+   "id": "cord-dev-022",
+   "field": "*",
+   "pages": [
+    1,
+    1
+   ],
+   "kind": "wrong_type",
+   "gold_type": "receipt",
+   "routed_type": "unknown",
+   "action": "retake_photo"
+  },
+  {
+   "id": "cord-dev-023",
+   "field": "*",
+   "pages": [
+    1,
+    1
+   ],
+   "kind": "wrong_type",
+   "gold_type": "receipt",
+   "routed_type": "unknown",
+   "action": "retake_photo"
+  },
+  {
+   "id": "cord-dev-023",
+   "pages": [
+    1,
+    1
+   ],
+   "field": "subtotal",
+   "prediction": "1818",
+   "gold": "18182.00",
+   "kind": "wrong",
+   "action": "retake_photo"
+  },
+  {
+   "id": "cord-dev-023",
+   "pages": [
+    1,
+    1
+   ],
+   "field": "tax",
+   "prediction": null,
+   "gold": "1818.00",
+   "kind": "missed",
+   "action": "retake_photo"
+  },
+  {
+   "id": "cord-dev-024",
+   "field": "*",
+   "pages": [
+    1,
+    1
+   ],
+   "kind": "wrong_type",
+   "gold_type": "receipt",
+   "routed_type": "unknown",
+   "action": "retake_photo"
+  },
+  {
+   "id": "cord-dev-025",
+   "field": "*",
+   "pages": [
+    1,
+    1
+   ],
+   "kind": "wrong_type",
+   "gold_type": "receipt",
+   "routed_type": "unknown",
+   "action": "retake_photo"
+  },
+  {
+   "id": "cord-dev-025",
+   "pages": [
+    1,
+    1
+   ],
+   "field": "tax",
+   "prediction": null,
+   "gold": "18900.00",
+   "kind": "missed",
+   "action": "retake_photo"
+  },
+  {
+   "id": "cord-dev-025",
+   "pages": [
+    1,
+    1
+   ],
+   "field": "total",
+   "prediction": null,
+   "gold": "207900.00",
+   "kind": "missed",
+   "action": "retake_photo"
+  },
+  {
+   "id": "cord-dev-026",
+   "field": "*",
+   "pages": [
+    1,
+    1
+   ],
+   "kind": "wrong_type",
+   "gold_type": "receipt",
+   "routed_type": "unknown",
+   "action": "retake_photo"
+  },
+  {
+   "id": "cord-dev-026",
+   "pages": [
+    1,
+    1
+   ],
+   "field": "total",
+   "prediction": null,
+   "gold": "35000.00",
+   "kind": "missed",
+   "action": "retake_photo"
+  },
+  {
+   "id": "cord-dev-027",
+   "field": "*",
+   "pages": [
+    1,
+    1
+   ],
+   "kind": "wrong_type",
+   "gold_type": "receipt",
+   "routed_type": "unknown",
+   "action": "retake_photo"
+  },
+  {
+   "id": "cord-dev-027",
+   "pages": [
+    1,
+    1
+   ],
+   "field": "subtotal",
+   "prediction": null,
+   "gold": "16363.00",
+   "kind": "missed",
+   "action": "retake_photo"
+  },
+  {
+   "id": "cord-dev-027",
+   "pages": [
+    1,
+    1
+   ],
+   "field": "tax",
+   "prediction": "16363",
+   "gold": "1636.00",
+   "kind": "wrong",
+   "action": "retake_photo"
+  },
+  {
+   "id": "cord-dev-027",
+   "pages": [
+    1,
+    1
+   ],
+   "field": "total",
+   "prediction": "1636",
+   "gold": "17999.00",
+   "kind": "wrong",
+   "action": "retake_photo"
+  },
+  {
+   "id": "cord-dev-028",
+   "field": "*",
+   "pages": [
+    1,
+    1
+   ],
+   "kind": "wrong_type",
+   "gold_type": "receipt",
+   "routed_type": "unknown",
+   "action": "retake_photo"
+  },
+  {
+   "id": "cord-dev-028",
+   "pages": [
+    1,
+    1
+   ],
+   "field": "total",
+   "prediction": "22",
+   "gold": "22000.00",
+   "kind": "wrong",
+   "action": "retake_photo"
+  },
+  {
+   "id": "cord-dev-029",
+   "field": "*",
+   "pages": [
+    1,
+    1
+   ],
+   "kind": "wrong_type",
+   "gold_type": "receipt",
+   "routed_type": "unknown",
+   "action": "retake_photo"
+  },
+  {
+   "id": "cord-dev-030",
+   "field": "*",
+   "pages": [
+    1,
+    1
+   ],
+   "kind": "wrong_type",
+   "gold_type": "receipt",
+   "routed_type": "unknown",
+   "action": "retake_photo"
+  },
+  {
+   "id": "cord-dev-031",
+   "field": "*",
+   "pages": [
+    1,
+    1
+   ],
+   "kind": "wrong_type",
+   "gold_type": "receipt",
+   "routed_type": "unknown",
+   "action": "retake_photo"
+  },
+  {
+   "id": "cord-dev-032",
+   "field": "*",
+   "pages": [
+    1,
+    1
+   ],
+   "kind": "wrong_type",
+   "gold_type": "receipt",
+   "routed_type": "unknown",
+   "action": "retake_photo"
+  },
+  {
+   "id": "cord-dev-032",
+   "pages": [
+    1,
+    1
+   ],
+   "field": "total",
+   "prediction": null,
+   "gold": "6000.00",
+   "kind": "missed",
+   "action": "retake_photo"
+  },
+  {
+   "id": "cord-dev-033",
+   "field": "*",
+   "pages": [
+    1,
+    1
+   ],
+   "kind": "wrong_type",
+   "gold_type": "receipt",
+   "routed_type": "unknown",
+   "action": "retake_photo"
+  },
+  {
+   "id": "cord-dev-034",
+   "field": "*",
+   "pages": [
+    1,
+    1
+   ],
+   "kind": "wrong_type",
+   "gold_type": "receipt",
+   "routed_type": "unknown",
+   "action": "retake_photo"
+  },
+  {
+   "id": "cord-dev-034",
+   "pages": [
+    1,
+    1
+   ],
+   "field": "tax",
+   "prediction": "758",
+   "gold": "25758.00",
+   "kind": "wrong",
+   "action": "retake_photo"
+  },
+  {
+   "id": "cord-dev-035",
+   "field": "*",
+   "pages": [
+    1,
+    1
+   ],
+   "kind": "wrong_type",
+   "gold_type": "receipt",
+   "routed_type": "unknown",
+   "action": "retake_photo"
+  },
+  {
+   "id": "cord-dev-035",
+   "pages": [
+    1,
+    1
+   ],
+   "field": "total",
+   "prediction": null,
+   "gold": "304326.00",
+   "kind": "missed",
+   "action": "retake_photo"
+  },
+  {
+   "id": "cord-dev-036",
+   "field": "*",
+   "pages": [
+    1,
+    1
+   ],
+   "kind": "wrong_type",
+   "gold_type": "receipt",
+   "routed_type": "unknown",
+   "action": "retake_photo"
+  },
+  {
+   "id": "cord-dev-037",
+   "field": "*",
+   "pages": [
+    1,
+    1
+   ],
+   "kind": "wrong_type",
+   "gold_type": "receipt",
+   "routed_type": "unknown",
+   "action": "retake_photo"
+  },
+  {
+   "id": "cord-dev-038",
+   "field": "*",
+   "pages": [
+    1,
+    1
+   ],
+   "kind": "wrong_type",
+   "gold_type": "receipt",
+   "routed_type": "unknown",
+   "action": "retake_photo"
+  },
+  {
+   "id": "cord-dev-038",
+   "pages": [
+    1,
+    1
+   ],
+   "field": "total",
+   "prediction": "820000",
+   "gold": "20000.00",
+   "kind": "wrong",
+   "action": "retake_photo"
+  },
+  {
+   "id": "cord-dev-039",
+   "field": "*",
+   "pages": [
+    1,
+    1
+   ],
+   "kind": "wrong_type",
+   "gold_type": "receipt",
+   "routed_type": "unknown",
+   "action": "retake_photo"
+  },
+  {
+   "id": "cord-dev-039",
+   "pages": [
+    1,
+    1
+   ],
+   "field": "subtotal",
+   "prediction": null,
+   "gold": "89000.00",
+   "kind": "missed",
+   "action": "retake_photo"
+  },
+  {
+   "id": "cord-dev-039",
+   "pages": [
+    1,
+    1
+   ],
+   "field": "tax",
+   "prediction": "100000",
+   "gold": "8900.00",
+   "kind": "wrong",
+   "action": "retake_photo"
+  },
+  {
+   "id": "cord-dev-039",
+   "pages": [
+    1,
+    1
+   ],
+   "field": "total",
+   "prediction": null,
+   "gold": "97900.00",
+   "kind": "missed",
+   "action": "retake_photo"
+  },
+  {
+   "id": "cord-dev-040",
+   "field": "*",
+   "pages": [
+    1,
+    1
+   ],
+   "kind": "wrong_type",
+   "gold_type": "receipt",
+   "routed_type": "unknown",
+   "action": "retake_photo"
+  },
+  {
+   "id": "cord-dev-041",
+   "field": "*",
+   "pages": [
+    1,
+    1
+   ],
+   "kind": "wrong_type",
+   "gold_type": "receipt",
+   "routed_type": "unknown",
+   "action": "retake_photo"
+  },
+  {
+   "id": "cord-dev-042",
+   "field": "*",
+   "pages": [
+    1,
+    1
+   ],
+   "kind": "wrong_type",
+   "gold_type": "receipt",
+   "routed_type": "unknown",
+   "action": "retake_photo"
+  },
+  {
+   "id": "cord-dev-042",
+   "pages": [
+    1,
+    1
+   ],
+   "field": "total",
+   "prediction": "0",
+   "gold": "53000.00",
+   "kind": "wrong",
+   "action": "retake_photo"
+  },
+  {
+   "id": "cord-dev-043",
+   "field": "*",
+   "pages": [
+    1,
+    1
+   ],
+   "kind": "wrong_type",
+   "gold_type": "receipt",
+   "routed_type": "unknown",
+   "action": "retake_photo"
+  },
+  {
+   "id": "cord-dev-044",
+   "field": "*",
+   "error": "ocr_failed"
+  },
+  {
+   "id": "cord-dev-044",
+   "field": "*",
+   "pages": [
+    1,
+    1
+   ],
+   "kind": "wrong_type",
+   "gold_type": "receipt",
+   "routed_type": "rejected",
+   "action": "rejected"
+  },
+  {
+   "id": "cord-dev-044",
+   "pages": [
+    1,
+    1
+   ],
+   "field": "subtotal",
+   "prediction": null,
+   "gold": "16363.00",
+   "kind": "missed",
+   "action": "rejected"
+  },
+  {
+   "id": "cord-dev-044",
+   "pages": [
+    1,
+    1
+   ],
+   "field": "tax",
+   "prediction": null,
+   "gold": "1636.00",
+   "kind": "missed",
+   "action": "rejected"
+  },
+  {
+   "id": "cord-dev-044",
+   "pages": [
+    1,
+    1
+   ],
+   "field": "total",
+   "prediction": null,
+   "gold": "17999.00",
+   "kind": "missed",
+   "action": "rejected"
+  },
+  {
+   "id": "cord-dev-045",
+   "field": "*",
+   "pages": [
+    1,
+    1
+   ],
+   "kind": "wrong_type",
+   "gold_type": "receipt",
+   "routed_type": "unknown",
+   "action": "retake_photo"
+  },
+  {
+   "id": "cord-dev-046",
+   "field": "*",
+   "pages": [
+    1,
+    1
+   ],
+   "kind": "wrong_type",
+   "gold_type": "receipt",
+   "routed_type": "unknown",
+   "action": "retake_photo"
+  },
+  {
+   "id": "cord-dev-047",
+   "field": "*",
+   "pages": [
+    1,
+    1
+   ],
+   "kind": "wrong_type",
+   "gold_type": "receipt",
+   "routed_type": "unknown",
+   "action": "retake_photo"
+  },
+  {
+   "id": "cord-dev-047",
+   "pages": [
+    1,
+    1
+   ],
+   "field": "subtotal",
+   "prediction": null,
+   "gold": "42000.00",
+   "kind": "missed",
+   "action": "retake_photo"
+  },
+  {
+   "id": "cord-dev-048",
+   "field": "*",
+   "pages": [
+    1,
+    1
+   ],
+   "kind": "wrong_type",
+   "gold_type": "receipt",
+   "routed_type": "unknown",
+   "action": "retake_photo"
+  },
+  {
+   "id": "cord-dev-048",
+   "pages": [
+    1,
+    1
+   ],
+   "field": "tax",
+   "prediction": null,
+   "gold": "5592.00",
+   "kind": "missed",
+   "action": "retake_photo"
+  },
+  {
+   "id": "cord-dev-048",
+   "pages": [
+    1,
+    1
+   ],
+   "field": "total",
+   "prediction": null,
+   "gold": "61500.00",
+   "kind": "missed",
+   "action": "retake_photo"
+  },
+  {
+   "id": "cord-dev-049",
+   "field": "*",
+   "pages": [
+    1,
+    1
+   ],
+   "kind": "wrong_type",
+   "gold_type": "receipt",
+   "routed_type": "unknown",
+   "action": "human_review"
+  },
+  {
+   "id": "cord-dev-049",
+   "pages": [
+    1,
+    1
+   ],
+   "field": "subtotal",
+   "prediction": "0",
+   "gold": "74000.00",
+   "kind": "wrong",
+   "action": "human_review"
+  },
+  {
+   "id": "cord-dev-050",
+   "field": "*",
+   "pages": [
+    1,
+    1
+   ],
+   "kind": "wrong_type",
+   "gold_type": "receipt",
+   "routed_type": "unknown",
+   "action": "retake_photo"
+  },
+  {
+   "id": "cord-dev-050",
+   "pages": [
+    1,
+    1
+   ],
+   "field": "total",
+   "prediction": "26",
+   "gold": "26000.00",
+   "kind": "wrong",
+   "action": "retake_photo"
+  },
+  {
+   "id": "cord-dev-051",
+   "field": "*",
+   "pages": [
+    1,
+    1
+   ],
+   "kind": "wrong_type",
+   "gold_type": "receipt",
+   "routed_type": "unknown",
+   "action": "human_review"
+  },
+  {
+   "id": "cord-dev-051",
+   "pages": [
+    1,
+    1
+   ],
+   "field": "subtotal",
+   "prediction": null,
+   "gold": "57200.00",
+   "kind": "missed",
+   "action": "human_review"
+  },
+  {
+   "id": "cord-dev-051",
+   "pages": [
+    1,
+    1
+   ],
+   "field": "total",
+   "prediction": null,
+   "gold": "57200.00",
+   "kind": "missed",
+   "action": "human_review"
+  },
+  {
+   "id": "cord-dev-052",
+   "field": "*",
+   "pages": [
+    1,
+    1
+   ],
+   "kind": "wrong_type",
+   "gold_type": "receipt",
+   "routed_type": "unknown",
+   "action": "retake_photo"
+  },
+  {
+   "id": "cord-dev-052",
+   "pages": [
+    1,
+    1
+   ],
+   "field": "total",
+   "prediction": "56",
+   "gold": "56000.00",
+   "kind": "wrong",
+   "action": "retake_photo"
+  },
+  {
+   "id": "cord-dev-053",
+   "field": "*",
+   "pages": [
+    1,
+    1
+   ],
+   "kind": "wrong_type",
+   "gold_type": "receipt",
+   "routed_type": "unknown",
+   "action": "retake_photo"
+  },
+  {
+   "id": "cord-dev-054",
+   "field": "*",
+   "pages": [
+    1,
+    1
+   ],
+   "kind": "wrong_type",
+   "gold_type": "receipt",
+   "routed_type": "unknown",
+   "action": "retake_photo"
+  },
+  {
+   "id": "cord-dev-054",
+   "pages": [
+    1,
+    1
+   ],
+   "field": "total",
+   "prediction": null,
+   "gold": "40000.00",
+   "kind": "missed",
+   "action": "retake_photo"
+  },
+  {
+   "id": "cord-dev-055",
+   "field": "*",
+   "pages": [
+    1,
+    1
+   ],
+   "kind": "wrong_type",
+   "gold_type": "receipt",
+   "routed_type": "unknown",
+   "action": "human_review"
+  },
+  {
+   "id": "cord-dev-056",
+   "field": "*",
+   "pages": [
+    1,
+    1
+   ],
+   "kind": "wrong_type",
+   "gold_type": "receipt",
+   "routed_type": "unknown",
+   "action": "retake_photo"
+  },
+  {
+   "id": "cord-dev-056",
+   "pages": [
+    1,
+    1
+   ],
+   "field": "subtotal",
+   "prediction": null,
+   "gold": "20000.00",
+   "kind": "missed",
+   "action": "retake_photo"
+  },
+  {
+   "id": "cord-dev-056",
+   "pages": [
+    1,
+    1
+   ],
+   "field": "total",
+   "prediction": null,
+   "gold": "20000.00",
+   "kind": "missed",
+   "action": "retake_photo"
+  },
+  {
+   "id": "cord-dev-057",
+   "field": "*",
+   "pages": [
+    1,
+    1
+   ],
+   "kind": "wrong_type",
+   "gold_type": "receipt",
+   "routed_type": "unknown",
+   "action": "retake_photo"
+  },
+  {
+   "id": "cord-dev-057",
+   "pages": [
+    1,
+    1
+   ],
+   "field": "subtotal",
+   "prediction": null,
+   "gold": "247500.00",
+   "kind": "missed",
+   "action": "retake_photo"
+  },
+  {
+   "id": "cord-dev-057",
+   "pages": [
+    1,
+    1
+   ],
+   "field": "tax",
+   "prediction": null,
+   "gold": "26235.00",
+   "kind": "missed",
+   "action": "retake_photo"
+  },
+  {
+   "id": "cord-dev-057",
+   "pages": [
+    1,
+    1
+   ],
+   "field": "total",
+   "prediction": null,
+   "gold": "288585.00",
+   "kind": "missed",
+   "action": "retake_photo"
+  },
+  {
+   "id": "cord-dev-058",
+   "field": "*",
+   "pages": [
+    1,
+    1
+   ],
+   "kind": "wrong_type",
+   "gold_type": "receipt",
+   "routed_type": "unknown",
+   "action": "retake_photo"
+  },
+  {
+   "id": "cord-dev-058",
+   "pages": [
+    1,
+    1
+   ],
+   "field": "subtotal",
+   "prediction": null,
+   "gold": "25000.00",
+   "kind": "missed",
+   "action": "retake_photo"
+  },
+  {
+   "id": "cord-dev-058",
+   "pages": [
+    1,
+    1
+   ],
+   "field": "total",
+   "prediction": null,
+   "gold": "25000.00",
+   "kind": "missed",
+   "action": "retake_photo"
+  },
+  {
+   "id": "cord-dev-059",
+   "field": "*",
+   "error": "ocr_failed"
+  },
+  {
+   "id": "cord-dev-059",
+   "field": "*",
+   "pages": [
+    1,
+    1
+   ],
+   "kind": "wrong_type",
+   "gold_type": "receipt",
+   "routed_type": "rejected",
+   "action": "rejected"
+  },
+  {
+   "id": "cord-dev-059",
+   "pages": [
+    1,
+    1
+   ],
+   "field": "subtotal",
+   "prediction": null,
+   "gold": "561800.00",
+   "kind": "missed",
+   "action": "rejected"
+  },
+  {
+   "id": "cord-dev-059",
+   "pages": [
+    1,
+    1
+   ],
+   "field": "tax",
+   "prediction": null,
+   "gold": "60394.00",
+   "kind": "missed",
+   "action": "rejected"
+  },
+  {
+   "id": "cord-dev-059",
+   "pages": [
+    1,
+    1
+   ],
+   "field": "total",
+   "prediction": null,
+   "gold": "664329.00",
+   "kind": "missed",
+   "action": "rejected"
+  },
+  {
+   "id": "cord-dev-060",
+   "field": "*",
+   "pages": [
+    1,
+    1
+   ],
+   "kind": "wrong_type",
+   "gold_type": "receipt",
+   "routed_type": "unknown",
+   "action": "retake_photo"
+  },
+  {
+   "id": "cord-dev-060",
+   "pages": [
+    1,
+    1
+   ],
+   "field": "total",
+   "prediction": "180",
+   "gold": "180000.00",
+   "kind": "wrong",
+   "action": "retake_photo"
+  },
+  {
+   "id": "cord-dev-061",
+   "field": "*",
+   "error": "ocr_failed"
+  },
+  {
+   "id": "cord-dev-061",
+   "field": "*",
+   "pages": [
+    1,
+    1
+   ],
+   "kind": "wrong_type",
+   "gold_type": "receipt",
+   "routed_type": "rejected",
+   "action": "rejected"
+  },
+  {
+   "id": "cord-dev-061",
+   "pages": [
+    1,
+    1
+   ],
+   "field": "subtotal",
+   "prediction": null,
+   "gold": "7500.00",
+   "kind": "missed",
+   "action": "rejected"
+  },
+  {
+   "id": "cord-dev-061",
+   "pages": [
+    1,
+    1
+   ],
+   "field": "tax",
+   "prediction": null,
+   "gold": "750.00",
+   "kind": "missed",
+   "action": "rejected"
+  },
+  {
+   "id": "cord-dev-061",
+   "pages": [
+    1,
+    1
+   ],
+   "field": "total",
+   "prediction": null,
+   "gold": "8250.00",
+   "kind": "missed",
+   "action": "rejected"
+  },
+  {
+   "id": "cord-dev-062",
+   "field": "*",
+   "pages": [
+    1,
+    1
+   ],
+   "kind": "wrong_type",
+   "gold_type": "receipt",
+   "routed_type": "unknown",
+   "action": "retake_photo"
+  },
+  {
+   "id": "cord-dev-062",
+   "pages": [
+    1,
+    1
+   ],
+   "field": "total",
+   "prediction": null,
+   "gold": "62000.00",
+   "kind": "missed",
+   "action": "retake_photo"
+  },
+  {
+   "id": "cord-dev-063",
+   "field": "*",
+   "pages": [
+    1,
+    1
+   ],
+   "kind": "wrong_type",
+   "gold_type": "receipt",
+   "routed_type": "unknown",
+   "action": "retake_photo"
+  },
+  {
+   "id": "cord-dev-063",
+   "pages": [
+    1,
+    1
+   ],
+   "field": "subtotal",
+   "prediction": null,
+   "gold": "51636.00",
+   "kind": "missed",
+   "action": "retake_photo"
+  },
+  {
+   "id": "cord-dev-063",
+   "pages": [
+    1,
+    1
+   ],
+   "field": "tax",
+   "prediction": "10",
+   "gold": "5164.00",
+   "kind": "wrong",
+   "action": "retake_photo"
+  },
+  {
+   "id": "cord-dev-063",
+   "pages": [
+    1,
+    1
+   ],
+   "field": "total",
+   "prediction": "110000",
+   "gold": "56800.00",
+   "kind": "wrong",
+   "action": "retake_photo"
+  },
+  {
+   "id": "cord-dev-064",
+   "field": "*",
+   "pages": [
+    1,
+    1
+   ],
+   "kind": "wrong_type",
+   "gold_type": "receipt",
+   "routed_type": "unknown",
+   "action": "retake_photo"
+  },
+  {
+   "id": "cord-dev-064",
+   "pages": [
+    1,
+    1
+   ],
+   "field": "total",
+   "prediction": "2",
+   "gold": "20000.00",
+   "kind": "wrong",
+   "action": "retake_photo"
+  },
+  {
+   "id": "cord-dev-065",
+   "field": "*",
+   "pages": [
+    1,
+    1
+   ],
+   "kind": "wrong_type",
+   "gold_type": "receipt",
+   "routed_type": "unknown",
+   "action": "retake_photo"
+  },
+  {
+   "id": "cord-dev-065",
+   "pages": [
+    1,
+    1
+   ],
+   "field": "subtotal",
+   "prediction": null,
+   "gold": "49636.00",
+   "kind": "missed",
+   "action": "retake_photo"
+  },
+  {
+   "id": "cord-dev-065",
+   "pages": [
+    1,
+    1
+   ],
+   "field": "tax",
+   "prediction": "10",
+   "gold": "4964.00",
+   "kind": "wrong",
+   "action": "retake_photo"
+  },
+  {
+   "id": "cord-dev-066",
+   "field": "*",
+   "pages": [
+    1,
+    1
+   ],
+   "kind": "wrong_type",
+   "gold_type": "receipt",
+   "routed_type": "unknown",
+   "action": "retake_photo"
+  },
+  {
+   "id": "cord-dev-066",
+   "pages": [
+    1,
+    1
+   ],
+   "field": "total",
+   "prediction": null,
+   "gold": "7000.00",
+   "kind": "missed",
+   "action": "retake_photo"
+  },
+  {
+   "id": "cord-dev-067",
+   "field": "*",
+   "pages": [
+    1,
+    1
+   ],
+   "kind": "wrong_type",
+   "gold_type": "receipt",
+   "routed_type": "unknown",
+   "action": "retake_photo"
+  },
+  {
+   "id": "cord-dev-067",
+   "pages": [
+    1,
+    1
+   ],
+   "field": "tax",
+   "prediction": "606",
+   "gold": "6909.00",
+   "kind": "wrong",
+   "action": "retake_photo"
+  },
+  {
+   "id": "cord-dev-068",
+   "field": "*",
+   "pages": [
+    1,
+    1
+   ],
+   "kind": "wrong_type",
+   "gold_type": "receipt",
+   "routed_type": "unknown",
+   "action": "retake_photo"
+  },
+  {
+   "id": "cord-dev-068",
+   "pages": [
+    1,
+    1
+   ],
+   "field": "total",
+   "prediction": "2",
+   "gold": "26000.00",
+   "kind": "wrong",
+   "action": "retake_photo"
+  },
+  {
+   "id": "cord-dev-069",
+   "field": "*",
+   "pages": [
+    1,
+    1
+   ],
+   "kind": "wrong_type",
+   "gold_type": "receipt",
+   "routed_type": "unknown",
+   "action": "retake_photo"
+  },
+  {
+   "id": "cord-dev-069",
+   "pages": [
+    1,
+    1
+   ],
+   "field": "subtotal",
+   "prediction": null,
+   "gold": "151500.00",
+   "kind": "missed",
+   "action": "retake_photo"
+  },
+  {
+   "id": "cord-dev-069",
+   "pages": [
+    1,
+    1
+   ],
+   "field": "tax",
+   "prediction": null,
+   "gold": "15908.00",
+   "kind": "missed",
+   "action": "retake_photo"
+  },
+  {
+   "id": "cord-dev-069",
+   "pages": [
+    1,
+    1
+   ],
+   "field": "total",
+   "prediction": null,
+   "gold": "174983.00",
+   "kind": "missed",
+   "action": "retake_photo"
+  },
+  {
+   "id": "cord-dev-070",
+   "field": "*",
+   "pages": [
+    1,
+    1
+   ],
+   "kind": "wrong_type",
+   "gold_type": "receipt",
+   "routed_type": "unknown",
+   "action": "retake_photo"
+  },
+  {
+   "id": "cord-dev-070",
+   "pages": [
+    1,
+    1
+   ],
+   "field": "subtotal",
+   "prediction": "11073",
+   "gold": "103000.00",
+   "kind": "wrong",
+   "action": "retake_photo"
+  },
+  {
+   "id": "cord-dev-070",
+   "pages": [
+    1,
+    1
+   ],
+   "field": "tax",
+   "prediction": null,
+   "gold": "11073.00",
+   "kind": "missed",
+   "action": "retake_photo"
+  },
+  {
+   "id": "cord-dev-070",
+   "pages": [
+    1,
+    1
+   ],
+   "field": "total",
+   "prediction": null,
+   "gold": "121798.00",
+   "kind": "missed",
+   "action": "retake_photo"
+  },
+  {
+   "id": "cord-dev-071",
+   "field": "*",
+   "pages": [
+    1,
+    1
+   ],
+   "kind": "wrong_type",
+   "gold_type": "receipt",
+   "routed_type": "unknown",
+   "action": "retake_photo"
+  },
+  {
+   "id": "cord-dev-072",
+   "field": "*",
+   "pages": [
+    1,
+    1
+   ],
+   "kind": "wrong_type",
+   "gold_type": "receipt",
+   "routed_type": "unknown",
+   "action": "retake_photo"
+  },
+  {
+   "id": "cord-dev-073",
+   "field": "*",
+   "pages": [
+    1,
+    1
+   ],
+   "kind": "wrong_type",
+   "gold_type": "receipt",
+   "routed_type": "unknown",
+   "action": "retake_photo"
+  },
+  {
+   "id": "cord-dev-073",
+   "pages": [
+    1,
+    1
+   ],
+   "field": "total",
+   "prediction": "0",
+   "gold": "20000.00",
+   "kind": "wrong",
+   "action": "retake_photo"
+  },
+  {
+   "id": "cord-dev-074",
+   "field": "*",
+   "pages": [
+    1,
+    1
+   ],
+   "kind": "wrong_type",
+   "gold_type": "receipt",
+   "routed_type": "unknown",
+   "action": "retake_photo"
+  },
+  {
+   "id": "cord-dev-074",
+   "pages": [
+    1,
+    1
+   ],
+   "field": "subtotal",
+   "prediction": null,
+   "gold": "20000.00",
+   "kind": "missed",
+   "action": "retake_photo"
+  },
+  {
+   "id": "cord-dev-075",
+   "field": "*",
+   "pages": [
+    1,
+    1
+   ],
+   "kind": "wrong_type",
+   "gold_type": "receipt",
+   "routed_type": "unknown",
+   "action": "retake_photo"
+  },
+  {
+   "id": "cord-dev-075",
+   "pages": [
+    1,
+    1
+   ],
+   "field": "tax",
+   "prediction": null,
+   "gold": "6046.00",
+   "kind": "missed",
+   "action": "retake_photo"
+  },
+  {
+   "id": "cord-dev-076",
+   "field": "*",
+   "pages": [
+    1,
+    1
+   ],
+   "kind": "wrong_type",
+   "gold_type": "receipt",
+   "routed_type": "unknown",
+   "action": "retake_photo"
+  },
+  {
+   "id": "cord-dev-077",
+   "field": "*",
+   "pages": [
+    1,
+    1
+   ],
+   "kind": "wrong_type",
+   "gold_type": "receipt",
+   "routed_type": "unknown",
+   "action": "retake_photo"
+  },
+  {
+   "id": "cord-dev-078",
+   "field": "*",
+   "pages": [
+    1,
+    1
+   ],
+   "kind": "wrong_type",
+   "gold_type": "receipt",
+   "routed_type": "unknown",
+   "action": "retake_photo"
+  },
+  {
+   "id": "cord-dev-078",
+   "pages": [
+    1,
+    1
+   ],
+   "field": "subtotal",
+   "prediction": null,
+   "gold": "154000.00",
+   "kind": "missed",
+   "action": "retake_photo"
+  },
+  {
+   "id": "cord-dev-078",
+   "pages": [
+    1,
+    1
+   ],
+   "field": "tax",
+   "prediction": null,
+   "gold": "16170.00",
+   "kind": "missed",
+   "action": "retake_photo"
+  },
+  {
+   "id": "cord-dev-079",
+   "field": "*",
+   "pages": [
+    1,
+    1
+   ],
+   "kind": "wrong_type",
+   "gold_type": "receipt",
+   "routed_type": "unknown",
+   "action": "retake_photo"
+  },
+  {
+   "id": "cord-dev-080",
+   "field": "*",
+   "pages": [
+    1,
+    1
+   ],
+   "kind": "wrong_type",
+   "gold_type": "receipt",
+   "routed_type": "unknown",
+   "action": "retake_photo"
+  },
+  {
+   "id": "cord-dev-080",
+   "pages": [
+    1,
+    1
+   ],
+   "field": "total",
+   "prediction": "29000",
+   "gold": "25000.00",
+   "kind": "wrong",
+   "action": "retake_photo"
+  },
+  {
+   "id": "cord-dev-081",
+   "field": "*",
+   "pages": [
+    1,
+    1
+   ],
+   "kind": "wrong_type",
+   "gold_type": "receipt",
+   "routed_type": "unknown",
+   "action": "retake_photo"
+  },
+  {
+   "id": "cord-dev-081",
+   "pages": [
+    1,
+    1
+   ],
+   "field": "tax",
+   "prediction": null,
+   "gold": "25091.00",
+   "kind": "missed",
+   "action": "retake_photo"
+  },
+  {
+   "id": "cord-dev-082",
+   "field": "*",
+   "pages": [
+    1,
+    1
+   ],
+   "kind": "wrong_type",
+   "gold_type": "receipt",
+   "routed_type": "unknown",
+   "action": "retake_photo"
+  },
+  {
+   "id": "cord-dev-082",
+   "pages": [
+    1,
+    1
+   ],
+   "field": "subtotal",
+   "prediction": null,
+   "gold": "35000.00",
+   "kind": "missed",
+   "action": "retake_photo"
+  },
+  {
+   "id": "cord-dev-083",
+   "field": "*",
+   "pages": [
+    1,
+    1
+   ],
+   "kind": "wrong_type",
+   "gold_type": "receipt",
+   "routed_type": "unknown",
+   "action": "retake_photo"
+  },
+  {
+   "id": "cord-dev-083",
+   "pages": [
+    1,
+    1
+   ],
+   "field": "tax",
+   "prediction": "17000",
+   "gold": "0.00",
+   "kind": "wrong",
+   "action": "retake_photo"
+  },
+  {
+   "id": "cord-dev-084",
+   "field": "*",
+   "pages": [
+    1,
+    1
+   ],
+   "kind": "wrong_type",
+   "gold_type": "receipt",
+   "routed_type": "unknown",
+   "action": "retake_photo"
+  },
+  {
+   "id": "cord-dev-085",
+   "field": "*",
+   "pages": [
+    1,
+    1
+   ],
+   "kind": "wrong_type",
+   "gold_type": "receipt",
+   "routed_type": "unknown",
+   "action": "retake_photo"
+  },
+  {
+   "id": "cord-dev-085",
+   "pages": [
+    1,
+    1
+   ],
+   "field": "subtotal",
+   "prediction": "1364",
+   "gold": "13636.00",
+   "kind": "wrong",
+   "action": "retake_photo"
+  },
+  {
+   "id": "cord-dev-085",
+   "pages": [
+    1,
+    1
+   ],
+   "field": "tax",
+   "prediction": "13636",
+   "gold": "1364.00",
+   "kind": "wrong",
+   "action": "retake_photo"
+  },
+  {
+   "id": "cord-dev-086",
+   "field": "*",
+   "pages": [
+    1,
+    1
+   ],
+   "kind": "wrong_type",
+   "gold_type": "receipt",
+   "routed_type": "unknown",
+   "action": "retake_photo"
+  },
+  {
+   "id": "cord-dev-087",
+   "field": "*",
+   "pages": [
+    1,
+    1
+   ],
+   "kind": "wrong_type",
+   "gold_type": "receipt",
+   "routed_type": "unknown",
+   "action": "retake_photo"
+  },
+  {
+   "id": "cord-dev-087",
+   "pages": [
+    1,
+    1
+   ],
+   "field": "subtotal",
+   "prediction": "30000",
+   "gold": "29000.00",
+   "kind": "wrong",
+   "action": "retake_photo"
+  },
+  {
+   "id": "cord-dev-088",
+   "field": "*",
+   "pages": [
+    1,
+    1
+   ],
+   "kind": "wrong_type",
+   "gold_type": "receipt",
+   "routed_type": "unknown",
+   "action": "retake_photo"
+  },
+  {
+   "id": "cord-dev-089",
+   "field": "*",
+   "pages": [
+    1,
+    1
+   ],
+   "kind": "wrong_type",
+   "gold_type": "receipt",
+   "routed_type": "unknown",
+   "action": "retake_photo"
+  },
+  {
+   "id": "cord-dev-090",
+   "field": "*",
+   "pages": [
+    1,
+    1
+   ],
+   "kind": "wrong_type",
+   "gold_type": "receipt",
+   "routed_type": "unknown",
+   "action": "retake_photo"
+  },
+  {
+   "id": "cord-dev-091",
+   "field": "*",
+   "pages": [
+    1,
+    1
+   ],
+   "kind": "wrong_type",
+   "gold_type": "receipt",
+   "routed_type": "unknown",
+   "action": "retake_photo"
+  },
+  {
+   "id": "cord-dev-091",
+   "pages": [
+    1,
+    1
+   ],
+   "field": "subtotal",
+   "prediction": null,
+   "gold": "40000.00",
+   "kind": "missed",
+   "action": "retake_photo"
+  },
+  {
+   "id": "cord-dev-092",
+   "field": "*",
+   "pages": [
+    1,
+    1
+   ],
+   "kind": "wrong_type",
+   "gold_type": "receipt",
+   "routed_type": "unknown",
+   "action": "retake_photo"
+  },
+  {
+   "id": "cord-dev-092",
+   "pages": [
+    1,
+    1
+   ],
+   "field": "tax",
+   "prediction": null,
+   "gold": "2091.00",
+   "kind": "missed",
+   "action": "retake_photo"
+  },
+  {
+   "id": "cord-dev-092",
+   "pages": [
+    1,
+    1
+   ],
+   "field": "total",
+   "prediction": null,
+   "gold": "23000.00",
+   "kind": "missed",
+   "action": "retake_photo"
+  },
+  {
+   "id": "cord-dev-093",
+   "field": "*",
+   "pages": [
+    1,
+    1
+   ],
+   "kind": "wrong_type",
+   "gold_type": "receipt",
+   "routed_type": "unknown",
+   "action": "retake_photo"
+  },
+  {
+   "id": "cord-dev-093",
+   "pages": [
+    1,
+    1
+   ],
+   "field": "tax",
+   "prediction": "15650",
+   "gold": "15636.00",
+   "kind": "wrong",
+   "action": "retake_photo"
+  },
+  {
+   "id": "cord-dev-094",
+   "field": "*",
+   "pages": [
+    1,
+    1
+   ],
+   "kind": "wrong_type",
+   "gold_type": "receipt",
+   "routed_type": "unknown",
+   "action": "retake_photo"
+  },
+  {
+   "id": "cord-dev-094",
+   "pages": [
+    1,
+    1
+   ],
+   "field": "subtotal",
+   "prediction": null,
+   "gold": "69000.00",
+   "kind": "missed",
+   "action": "retake_photo"
+  },
+  {
+   "id": "cord-dev-094",
+   "pages": [
+    1,
+    1
+   ],
+   "field": "total",
+   "prediction": null,
+   "gold": "80100.00",
+   "kind": "missed",
+   "action": "retake_photo"
+  },
+  {
+   "id": "cord-dev-095",
+   "field": "*",
+   "pages": [
+    1,
+    1
+   ],
+   "kind": "wrong_type",
+   "gold_type": "receipt",
+   "routed_type": "unknown",
+   "action": "retake_photo"
+  },
+  {
+   "id": "cord-dev-095",
+   "pages": [
+    1,
+    1
+   ],
+   "field": "tax",
+   "prediction": null,
+   "gold": "2700.00",
+   "kind": "missed",
+   "action": "retake_photo"
+  },
+  {
+   "id": "cord-dev-096",
+   "field": "*",
+   "pages": [
+    1,
+    1
+   ],
+   "kind": "wrong_type",
+   "gold_type": "receipt",
+   "routed_type": "unknown",
+   "action": "retake_photo"
+  },
+  {
+   "id": "cord-dev-096",
+   "pages": [
+    1,
+    1
+   ],
+   "field": "tax",
+   "prediction": null,
+   "gold": "1159.00",
+   "kind": "missed",
+   "action": "retake_photo"
+  },
+  {
+   "id": "cord-dev-097",
+   "field": "*",
+   "pages": [
+    1,
+    1
+   ],
+   "kind": "wrong_type",
+   "gold_type": "receipt",
+   "routed_type": "unknown",
+   "action": "retake_photo"
+  },
+  {
+   "id": "cord-dev-098",
+   "field": "*",
+   "pages": [
+    1,
+    1
+   ],
+   "kind": "wrong_type",
+   "gold_type": "receipt",
+   "routed_type": "unknown",
+   "action": "retake_photo"
+  },
+  {
+   "id": "cord-dev-099",
+   "field": "*",
+   "pages": [
+    1,
+    1
+   ],
+   "kind": "wrong_type",
+   "gold_type": "receipt",
+   "routed_type": "unknown",
+   "action": "retake_photo"
+  },
+  {
+   "id": "cord-dev-099",
+   "pages": [
+    1,
+    1
+   ],
+   "field": "subtotal",
+   "prediction": null,
+   "gold": "39000.00",
+   "kind": "missed",
+   "action": "retake_photo"
+  },
+  {
+   "id": "fatura-dev-t06-i154",
+   "field": "*",
+   "pages": [
+    1,
+    1
+   ],
+   "kind": "wrong_type",
+   "gold_type": "invoice",
+   "routed_type": "unknown",
+   "action": "human_review"
+  },
+  {
+   "id": "fatura-dev-t09-i100",
+   "field": "*",
+   "pages": [
+    1,
+    1
+   ],
+   "kind": "wrong_type",
+   "gold_type": "invoice",
+   "routed_type": "unknown",
+   "action": "human_review"
+  },
+  {
+   "id": "fatura-dev-t09-i156",
+   "field": "*",
+   "pages": [
+    1,
+    1
+   ],
+   "kind": "wrong_type",
+   "gold_type": "invoice",
+   "routed_type": "unknown",
+   "action": "human_review"
+  },
+  {
+   "id": "fatura-dev-t09-i166",
+   "field": "*",
+   "pages": [
+    1,
+    1
+   ],
+   "kind": "wrong_type",
+   "gold_type": "invoice",
+   "routed_type": "unknown",
+   "action": "human_review"
+  },
+  {
+   "id": "fatura-dev-t09-i193",
+   "field": "*",
+   "pages": [
+    1,
+    1
+   ],
+   "kind": "wrong_type",
+   "gold_type": "invoice",
+   "routed_type": "unknown",
+   "action": "human_review"
+  },
+  {
+   "id": "fatura-dev-t10-i064",
+   "pages": [
+    1,
+    1
+   ],
+   "field": "supplier_name",
+   "prediction": "Tammyland, SD 42587 US",
+   "gold": "Mclean-Cochran",
+   "kind": "wrong",
+   "action": "human_review"
+  },
+  {
+   "id": "fatura-dev-t10-i065",
+   "pages": [
+    1,
+    1
+   ],
+   "field": "supplier_name",
+   "prediction": "Tammyland, SD 42587 US",
+   "gold": "Mclean-Cochran",
+   "kind": "wrong",
+   "action": "human_review"
+  },
+  {
+   "id": "fatura-dev-t10-i089",
+   "pages": [
+    1,
+    1
+   ],
+   "field": "supplier_name",
+   "prediction": "Tammyland, SD 42587 US",
+   "gold": "Mclean-Cochran",
+   "kind": "wrong",
+   "action": "human_review"
+  },
+  {
+   "id": "fatura-dev-t10-i098",
+   "field": "*",
+   "pages": [
+    1,
+    1
+   ],
+   "kind": "wrong_type",
+   "gold_type": "invoice",
+   "routed_type": "unknown",
+   "action": "human_review"
+  },
+  {
+   "id": "fatura-dev-t10-i098",
+   "pages": [
+    1,
+    1
+   ],
+   "field": "supplier_name",
+   "prediction": "Tammyland, SD 42587 US",
+   "gold": "Mclean-Cochran",
+   "kind": "wrong",
+   "action": "human_review"
+  },
+  {
+   "id": "fatura-dev-t10-i117",
+   "field": "*",
+   "pages": [
+    1,
+    1
+   ],
+   "kind": "wrong_type",
+   "gold_type": "invoice",
+   "routed_type": "unknown",
+   "action": "human_review"
+  },
+  {
+   "id": "fatura-dev-t10-i117",
+   "pages": [
+    1,
+    1
+   ],
+   "field": "supplier_name",
+   "prediction": "Tammyland, SD 42587 US",
+   "gold": "Mclean-Cochran",
+   "kind": "wrong",
+   "action": "human_review"
+  },
+  {
+   "id": "fatura-dev-t18-i017",
+   "pages": [
+    1,
+    1
+   ],
+   "field": "supplier_name",
+   "prediction": "SIMPDEHY",
+   "gold": "Montgomery, Harrison and Vaughan",
+   "kind": "wrong",
+   "action": "human_review"
+  },
+  {
+   "id": "fatura-dev-t18-i063",
+   "pages": [
+    1,
+    1
+   ],
+   "field": "supplier_name",
+   "prediction": "SIMPDEHY",
+   "gold": "Montgomery, Harrison and Vaughan",
+   "kind": "wrong",
+   "action": "human_review"
+  },
+  {
+   "id": "fatura-dev-t18-i124",
+   "pages": [
+    1,
+    1
+   ],
+   "field": "supplier_name",
+   "prediction": "SIMPDEHY",
+   "gold": "Montgomery, Harrison and Vaughan",
+   "kind": "wrong",
+   "action": "human_review"
+  },
+  {
+   "id": "fatura-dev-t18-i128",
+   "field": "*",
+   "pages": [
+    1,
+    1
+   ],
+   "kind": "wrong_type",
+   "gold_type": "invoice",
+   "routed_type": "unknown",
+   "action": "human_review"
+  },
+  {
+   "id": "fatura-dev-t18-i128",
+   "pages": [
+    1,
+    1
+   ],
+   "field": "supplier_name",
+   "prediction": "IMPDEHY",
+   "gold": "Montgomery, Harrison and Vaughan",
+   "kind": "wrong",
+   "action": "human_review"
+  },
+  {
+   "id": "fatura-dev-t18-i167",
+   "pages": [
+    1,
+    1
+   ],
+   "field": "supplier_name",
+   "prediction": "SIMPDEHY",
+   "gold": "Montgomery, Harrison and Vaughan",
+   "kind": "wrong",
+   "action": "human_review"
+  },
+  {
+   "id": "fatura-dev-t33-i152",
+   "field": "*",
+   "pages": [
+    1,
+    1
+   ],
+   "kind": "wrong_type",
+   "gold_type": "invoice",
+   "routed_type": "unknown",
+   "action": "human_review"
+  },
+  {
+   "id": "fatura-dev-t43-i033",
+   "pages": [
+    1,
+    1
+   ],
+   "field": "total",
+   "prediction": null,
+   "gold": "521.64",
+   "kind": "missed",
+   "action": "human_review"
+  },
+  {
+   "id": "fatura-dev-t43-i073",
+   "pages": [
+    1,
+    1
+   ],
+   "field": "document_number",
+   "prediction": null,
+   "gold": "7Y3M1d-131",
+   "kind": "missed",
+   "action": "human_review"
+  },
+  {
+   "id": "fatura-dev-t43-i090",
+   "pages": [
+    1,
+    1
+   ],
+   "field": "document_number",
+   "prediction": null,
+   "gold": "4Y9M7d-599",
+   "kind": "missed",
+   "action": "human_review"
+  },
+  {
+   "id": "fatura-dev-t43-i118",
+   "pages": [
+    1,
+    1
+   ],
+   "field": "document_number",
+   "prediction": null,
+   "gold": "INV80363237",
+   "kind": "missed",
+   "action": "human_review"
+  },
+  {
+   "id": "fatura-dev-t47-i027",
+   "field": "*",
+   "pages": [
+    1,
+    1
+   ],
+   "kind": "wrong_type",
+   "gold_type": "invoice",
+   "routed_type": "unknown",
+   "action": "human_review"
+  },
+  {
+   "id": "fatura-dev-t48-i061",
+   "pages": [
+    1,
+    1
+   ],
+   "field": "supplier_name",
+   "prediction": "CALLINTY",
+   "gold": "Brooks LLC",
+   "kind": "wrong",
+   "action": "human_review"
+  },
+  {
+   "id": "fatura-dev-t48-i070",
+   "pages": [
+    1,
+    1
+   ],
+   "field": "supplier_name",
+   "prediction": "CAILLENTY",
+   "gold": "Brooks LLC",
+   "kind": "wrong",
+   "action": "human_review"
+  },
+  {
+   "id": "fatura-dev-t48-i090",
+   "field": "*",
+   "pages": [
+    1,
+    1
+   ],
+   "kind": "wrong_type",
+   "gold_type": "invoice",
+   "routed_type": "unknown",
+   "action": "human_review"
+  },
+  {
+   "id": "fatura-dev-t48-i090",
+   "pages": [
+    1,
+    1
+   ],
+   "field": "supplier_name",
+   "prediction": "CAILLENTY",
+   "gold": "Brooks LLC",
+   "kind": "wrong",
+   "action": "human_review"
+  },
+  {
+   "id": "fatura-dev-t48-i160",
+   "pages": [
+    1,
+    1
+   ],
+   "field": "supplier_name",
+   "prediction": "CAILLENTY",
+   "gold": "Brooks LLC",
+   "kind": "wrong",
+   "action": "human_review"
+  },
+  {
+   "id": "fatura-dev-t48-i171",
+   "pages": [
+    1,
+    1
+   ],
+   "field": "supplier_name",
+   "prediction": "CAILLENTY",
+   "gold": "Brooks LLC",
+   "kind": "wrong",
+   "action": "human_review"
+  }
+ ],
+ "items": [
+  {
+   "id": "cord-dev-000",
+   "pages": [
+    1,
+    1
+   ],
+   "group": "cord",
+   "action": "retake_photo",
+   "status": "unverified",
+   "gold_rows": 3,
+   "predicted_rows": 3,
+   "matched_rows": 1,
+   "exact": false,
+   "verified_but_wrong": false,
+   "rows_missing": [
+    "16000.00",
+    "16500.00"
+   ],
+   "rows_extra": [
+    {
+     "row": "45500.00",
+     "description": "TO TART T",
+     "notes": [
+      "name_trimmed"
+     ]
+    },
+    {
+     "row": "50000.00",
+     "description": "AL 35",
+     "notes": [
+      "quantity_line_unreadable",
+      "name_trimmed"
+     ]
+    }
+   ],
+   "names_corrected": []
+  },
+  {
+   "id": "cord-dev-001",
+   "pages": [
+    1,
+    1
+   ],
+   "group": "cord",
+   "action": "retake_photo",
+   "status": "unverified",
+   "gold_rows": 1,
+   "predicted_rows": 3,
+   "matched_rows": 1,
+   "exact": false,
+   "verified_but_wrong": false,
+   "rows_missing": [],
+   "rows_extra": [
+    {
+     "row": "1.00",
+     "description": "trode",
+     "notes": [
+      "name_trimmed"
+     ]
+    },
+    {
+     "row": null,
+     "description": "enn es tet ee Oe a OS YO ORS OD GH aut eRe GD Ges SED GR Ge as GE HE A om Ow oer Ce ee ee ee Ge oe",
+     "notes": [
+      "amount_unreadable"
+     ]
+    }
+   ],
+   "names_corrected": []
+  },
+  {
+   "id": "cord-dev-002",
+   "pages": [
+    1,
+    1
+   ],
+   "group": "cord",
+   "action": "retake_photo",
+   "status": "unverified",
+   "gold_rows": 1,
+   "predicted_rows": 1,
+   "matched_rows": 0,
+   "exact": false,
+   "verified_but_wrong": false,
+   "rows_missing": [
+    "20000.00"
+   ],
+   "rows_extra": [
+    {
+     "row": "1818.00",
+     "description": "Lous",
+     "notes": []
+    }
+   ],
+   "names_corrected": []
+  },
+  {
+   "id": "cord-dev-003",
+   "pages": [
+    1,
+    1
+   ],
+   "group": "cord",
+   "action": "retake_photo",
+   "status": "verified",
+   "gold_rows": 1,
+   "predicted_rows": 1,
+   "matched_rows": 1,
+   "exact": true,
+   "verified_but_wrong": false,
+   "rows_missing": [],
+   "rows_extra": [],
+   "names_corrected": []
+  },
+  {
+   "id": "cord-dev-004",
+   "pages": [
+    1,
+    1
+   ],
+   "group": "cord",
+   "action": "retake_photo",
+   "status": "unverified",
+   "gold_rows": 2,
+   "predicted_rows": 3,
+   "matched_rows": 2,
+   "exact": false,
+   "verified_but_wrong": false,
+   "rows_missing": [],
+   "rows_extra": [
+    {
+     "row": "41000.00",
+     "description": "BBQ Chicken",
+     "notes": [
+      "name_trimmed"
+     ]
+    }
+   ],
+   "names_corrected": []
+  },
+  {
+   "id": "cord-dev-005",
+   "pages": [
+    1,
+    1
+   ],
+   "group": "cord",
+   "action": "retake_photo",
+   "status": "unverified",
+   "gold_rows": 1,
+   "predicted_rows": 4,
+   "matched_rows": 0,
+   "exact": false,
+   "verified_but_wrong": false,
+   "rows_missing": [
+    "8000.00"
+   ],
+   "rows_extra": [
+    {
+     "row": "2.00",
+     "description": "vie ae",
+     "notes": [
+      "name_trimmed"
+     ]
+    },
+    {
+     "row": null,
+     "description": "fae te",
+     "notes": [
+      "amount_unreadable",
+      "name_trimmed"
+     ]
+    },
+    {
+     "row": null,
+     "description": "Sen",
+     "notes": [
+      "amount_unreadable"
+     ]
+    },
+    {
+     "row": "7.00",
+     "description": "MINERAL",
+     "notes": [
+      "quantity_line_unreadable"
+     ]
+    }
+   ],
+   "names_corrected": []
+  },
+  {
+   "id": "cord-dev-006",
+   "pages": [
+    1,
+    1
+   ],
+   "group": "cord",
+   "action": "retake_photo",
+   "status": "unverified",
+   "gold_rows": 3,
+   "predicted_rows": 1,
+   "matched_rows": 1,
+   "exact": false,
+   "verified_but_wrong": false,
+   "rows_missing": [
+    "52000.00",
+    "52000.00"
+   ],
+   "rows_extra": [],
+   "names_corrected": []
+  },
+  {
+   "id": "cord-dev-007",
+   "pages": [
+    1,
+    1
+   ],
+   "group": "cord",
+   "action": "retake_photo",
+   "status": "absent",
+   "gold_rows": 1,
+   "predicted_rows": 0,
+   "matched_rows": 0,
+   "exact": false,
+   "verified_but_wrong": false,
+   "rows_missing": [
+    "63636.00"
+   ],
+   "rows_extra": [],
+   "names_corrected": []
+  },
+  {
+   "id": "cord-dev-008",
+   "pages": [
+    1,
+    1
+   ],
+   "group": "cord",
+   "action": "retake_photo",
+   "status": "unverified",
+   "gold_rows": 2,
+   "predicted_rows": 1,
+   "matched_rows": 1,
+   "exact": false,
+   "verified_but_wrong": false,
+   "rows_missing": [
+    "0.00"
+   ],
+   "rows_extra": [],
+   "names_corrected": []
+  },
+  {
+   "id": "cord-dev-009",
+   "pages": [
+    1,
+    1
+   ],
+   "group": "cord",
+   "action": "retake_photo",
+   "status": "unverified",
+   "gold_rows": 1,
+   "predicted_rows": 1,
+   "matched_rows": 0,
+   "exact": false,
+   "verified_but_wrong": false,
+   "rows_missing": [
+    "20000.00"
+   ],
+   "rows_extra": [
+    {
+     "row": "0.00",
+     "description": "q Tahu Ikan Oma Giok",
+     "notes": [
+      "name_trimmed"
+     ]
+    }
+   ],
+   "names_corrected": []
+  },
+  {
+   "id": "cord-dev-010",
+   "pages": [
+    1,
+    1
+   ],
+   "group": "cord",
+   "action": "retake_photo",
+   "status": "unverified",
+   "gold_rows": 2,
+   "predicted_rows": 2,
+   "matched_rows": 0,
+   "exact": false,
+   "verified_but_wrong": false,
+   "rows_missing": [
+    "20000.00",
+    "40000.00"
+   ],
+   "rows_extra": [
+    {
+     "row": "0.00",
+     "description": "2 2 Serbu Peanut 1",
+     "notes": [
+      "name_trimmed"
+     ]
+    },
+    {
+     "row": "0.00",
+     "description": "Choco",
+     "notes": [
+      "name_trimmed"
+     ]
+    }
+   ],
+   "names_corrected": []
+  },
+  {
+   "id": "cord-dev-011",
+   "pages": [
+    1,
+    1
+   ],
+   "group": "cord",
+   "action": "human_review",
+   "status": "verified",
+   "gold_rows": 4,
+   "predicted_rows": 4,
+   "matched_rows": 4,
+   "exact": true,
+   "verified_but_wrong": false,
+   "rows_missing": [],
+   "rows_extra": [],
+   "names_corrected": []
+  },
+  {
+   "id": "cord-dev-012",
+   "pages": [
+    1,
+    1
+   ],
+   "group": "cord",
+   "action": "retake_photo",
+   "status": "unverified",
+   "gold_rows": 1,
+   "predicted_rows": 2,
+   "matched_rows": 1,
+   "exact": false,
+   "verified_but_wrong": false,
+   "rows_missing": [],
+   "rows_extra": [
+    {
+     "row": "72000.00",
+     "description": "ES KOPI SUSU 4",
+     "notes": []
+    }
+   ],
+   "names_corrected": []
+  },
+  {
+   "id": "cord-dev-013",
+   "pages": [
+    1,
+    1
+   ],
+   "group": "cord",
+   "action": "human_review",
+   "status": "unverified",
+   "gold_rows": 2,
+   "predicted_rows": 2,
+   "matched_rows": 2,
+   "exact": true,
+   "verified_but_wrong": false,
+   "rows_missing": [],
+   "rows_extra": [],
+   "names_corrected": []
+  },
+  {
+   "id": "cord-dev-014",
+   "pages": [
+    1,
+    1
+   ],
+   "group": "cord",
+   "action": "retake_photo",
+   "status": "absent",
+   "gold_rows": 2,
+   "predicted_rows": 0,
+   "matched_rows": 0,
+   "exact": false,
+   "verified_but_wrong": false,
+   "rows_missing": [
+    "12000.00",
+    "24000.00"
+   ],
+   "rows_extra": [],
+   "names_corrected": []
+  },
+  {
+   "id": "cord-dev-015",
+   "pages": [
+    1,
+    1
+   ],
+   "group": "cord",
+   "action": "retake_photo",
+   "status": "absent",
+   "gold_rows": 2,
+   "predicted_rows": 0,
+   "matched_rows": 0,
+   "exact": false,
+   "verified_but_wrong": false,
+   "rows_missing": [
+    "24000.00",
+    "30000.00"
+   ],
+   "rows_extra": [],
+   "names_corrected": []
+  },
+  {
+   "id": "cord-dev-016",
+   "pages": [
+    1,
+    1
+   ],
+   "group": "cord",
+   "action": "retake_photo",
+   "status": "absent",
+   "gold_rows": 1,
+   "predicted_rows": 0,
+   "matched_rows": 0,
+   "exact": false,
+   "verified_but_wrong": false,
+   "rows_missing": [
+    "20000.00"
+   ],
+   "rows_extra": [],
+   "names_corrected": []
+  },
+  {
+   "id": "cord-dev-017",
+   "pages": [
+    1,
+    1
+   ],
+   "group": "cord",
+   "action": "retake_photo",
+   "status": "unverified",
+   "gold_rows": 1,
+   "predicted_rows": 1,
+   "matched_rows": 0,
+   "exact": false,
+   "verified_but_wrong": false,
+   "rows_missing": [
+    "20000.00"
+   ],
+   "rows_extra": [
+    {
+     "row": "1602.00",
+     "description": "LEMONADE",
+     "notes": [
+      "quantity_line_unreadable"
+     ]
+    }
+   ],
+   "names_corrected": []
+  },
+  {
+   "id": "cord-dev-018",
+   "pages": [
+    1,
+    1
+   ],
+   "group": "cord",
+   "action": "retake_photo",
+   "status": "absent",
+   "gold_rows": 2,
+   "predicted_rows": 0,
+   "matched_rows": 0,
+   "exact": false,
+   "verified_but_wrong": false,
+   "rows_missing": [
+    "10000.00",
+    "15000.00"
+   ],
+   "rows_extra": [],
+   "names_corrected": []
+  },
+  {
+   "id": "cord-dev-019",
+   "pages": [
+    1,
+    1
+   ],
+   "group": "cord",
+   "action": "retake_photo",
+   "status": "unverified",
+   "gold_rows": 3,
+   "predicted_rows": 3,
+   "matched_rows": 1,
+   "exact": false,
+   "verified_but_wrong": false,
+   "rows_missing": [
+    "12500.00",
+    "13000.00"
+   ],
+   "rows_extra": [
+    {
+     "row": "50000.00",
+     "description": "17 ge GREEN MONSIEUR 42,500",
+     "notes": []
+    },
+    {
+     "row": "7500.00",
+     "description": "FUTAMI G TRT CROQUE",
+     "notes": [
+      "quantity_from_name"
+     ]
+    }
+   ],
+   "names_corrected": []
+  },
+  {
+   "id": "cord-dev-020",
+   "pages": [
+    1,
+    1
+   ],
+   "group": "cord",
+   "action": "retake_photo",
+   "status": "verified",
+   "gold_rows": 2,
+   "predicted_rows": 1,
+   "matched_rows": 0,
+   "exact": false,
+   "verified_but_wrong": true,
+   "rows_missing": [
+    "10000.00",
+    "5000.00"
+   ],
+   "rows_extra": [
+    {
+     "row": "0.00",
+     "description": "2 1 JAMUR TAHU",
+     "notes": [
+      "name_trimmed"
+     ]
+    }
+   ],
+   "names_corrected": []
+  },
+  {
+   "id": "cord-dev-021",
+   "pages": [
+    1,
+    1
+   ],
+   "group": "cord",
+   "action": "retake_photo",
+   "status": "unverified",
+   "gold_rows": 4,
+   "predicted_rows": 2,
+   "matched_rows": 0,
+   "exact": false,
+   "verified_but_wrong": false,
+   "rows_missing": [
+    "-34363.00",
+    "113636.00",
+    "29090.00",
+    "86363.00"
+   ],
+   "rows_extra": [
+    {
+     "row": "363.00",
+     "description": "Chicken Vege Rice Bow]",
+     "notes": [
+      "quantity_from_name",
+      "name_trimmed"
+     ]
+    },
+    {
+     "row": "363.00",
+     "description": "Discount BCA 15%",
+     "notes": [
+      "quantity_from_name",
+      "name_trimmed"
+     ]
+    }
+   ],
+   "names_corrected": []
+  },
+  {
+   "id": "cord-dev-022",
+   "pages": [
+    1,
+    1
+   ],
+   "group": "cord",
+   "action": "retake_photo",
+   "status": "verified",
+   "gold_rows": 1,
+   "predicted_rows": 1,
+   "matched_rows": 1,
+   "exact": true,
+   "verified_but_wrong": false,
+   "rows_missing": [],
+   "rows_extra": [],
+   "names_corrected": []
+  },
+  {
+   "id": "cord-dev-023",
+   "pages": [
+    1,
+    1
+   ],
+   "group": "cord",
+   "action": "retake_photo",
+   "status": "unverified",
+   "gold_rows": 1,
+   "predicted_rows": 2,
+   "matched_rows": 1,
+   "exact": false,
+   "verified_but_wrong": false,
+   "rows_missing": [],
+   "rows_extra": [
+    {
+     "row": "18182.00",
+     "description": "gone et",
+     "notes": []
+    }
+   ],
+   "names_corrected": []
+  },
+  {
+   "id": "cord-dev-024",
+   "pages": [
+    1,
+    1
+   ],
+   "group": "cord",
+   "action": "retake_photo",
+   "status": "unverified",
+   "gold_rows": 6,
+   "predicted_rows": 4,
+   "matched_rows": 4,
+   "exact": false,
+   "verified_but_wrong": false,
+   "rows_missing": [
+    "12000.00",
+    "13500.00"
+   ],
+   "rows_extra": [],
+   "names_corrected": []
+  },
+  {
+   "id": "cord-dev-025",
+   "pages": [
+    1,
+    1
+   ],
+   "group": "cord",
+   "action": "retake_photo",
+   "status": "unverified",
+   "gold_rows": 7,
+   "predicted_rows": 6,
+   "matched_rows": 4,
+   "exact": false,
+   "verified_but_wrong": false,
+   "rows_missing": [
+    "23000.00",
+    "30000.00",
+    "7000.00"
+   ],
+   "rows_extra": [
+    {
+     "row": "4.00",
+     "description": "rit",
+     "notes": []
+    },
+    {
+     "row": "2.00",
+     "description": "161s Bz Es Teh Tawar av",
+     "notes": [
+      "name_trimmed"
+     ]
+    }
+   ],
+   "names_corrected": []
+  },
+  {
+   "id": "cord-dev-026",
+   "pages": [
+    1,
+    1
+   ],
+   "group": "cord",
+   "action": "retake_photo",
+   "status": "unverified",
+   "gold_rows": 5,
+   "predicted_rows": 2,
+   "matched_rows": 1,
+   "exact": false,
+   "verified_but_wrong": false,
+   "rows_missing": [
+    "14000.00",
+    "2000.00",
+    "6000.00",
+    "8000.00"
+   ],
+   "rows_extra": [
+    {
+     "row": "5000.00",
+     "description": "Ix",
+     "notes": []
+    }
+   ],
+   "names_corrected": []
+  },
+  {
+   "id": "cord-dev-027",
+   "pages": [
+    1,
+    1
+   ],
+   "group": "cord",
+   "action": "retake_photo",
+   "status": "unverified",
+   "gold_rows": 1,
+   "predicted_rows": 5,
+   "matched_rows": 1,
+   "exact": false,
+   "verified_but_wrong": false,
+   "rows_missing": [],
+   "rows_extra": [
+    {
+     "row": "4.00",
+     "description": "vb",
+     "notes": [
+      "name_trimmed"
+     ]
+    },
+    {
+     "row": "6.00",
+     "description": "Na hig",
+     "notes": [
+      "name_trimmed"
+     ]
+    },
+    {
+     "row": "4.00",
+     "description": "he Se",
+     "notes": [
+      "name_trimmed"
+     ]
+    },
+    {
+     "row": "4.00",
+     "description": "THAI",
+     "notes": [
+      "name_trimmed"
+     ]
+    }
+   ],
+   "names_corrected": []
+  },
+  {
+   "id": "cord-dev-028",
+   "pages": [
+    1,
+    1
+   ],
+   "group": "cord",
+   "action": "retake_photo",
+   "status": "absent",
+   "gold_rows": 2,
+   "predicted_rows": 0,
+   "matched_rows": 0,
+   "exact": false,
+   "verified_but_wrong": false,
+   "rows_missing": [
+    "10000.00",
+    "12000.00"
+   ],
+   "rows_extra": [],
+   "names_corrected": []
+  },
+  {
+   "id": "cord-dev-029",
+   "pages": [
+    1,
+    1
+   ],
+   "group": "cord",
+   "action": "retake_photo",
+   "status": "verified",
+   "gold_rows": 1,
+   "predicted_rows": 1,
+   "matched_rows": 1,
+   "exact": true,
+   "verified_but_wrong": false,
+   "rows_missing": [],
+   "rows_extra": [],
+   "names_corrected": []
+  },
+  {
+   "id": "cord-dev-030",
+   "pages": [
+    1,
+    1
+   ],
+   "group": "cord",
+   "action": "retake_photo",
+   "status": "verified",
+   "gold_rows": 2,
+   "predicted_rows": 2,
+   "matched_rows": 2,
+   "exact": true,
+   "verified_but_wrong": false,
+   "rows_missing": [],
+   "rows_extra": [],
+   "names_corrected": []
+  },
+  {
+   "id": "cord-dev-031",
+   "pages": [
+    1,
+    1
+   ],
+   "group": "cord",
+   "action": "retake_photo",
+   "status": "verified",
+   "gold_rows": 1,
+   "predicted_rows": 1,
+   "matched_rows": 1,
+   "exact": true,
+   "verified_but_wrong": false,
+   "rows_missing": [],
+   "rows_extra": [],
+   "names_corrected": []
+  },
+  {
+   "id": "cord-dev-032",
+   "pages": [
+    1,
+    1
+   ],
+   "group": "cord",
+   "action": "retake_photo",
+   "status": "absent",
+   "gold_rows": 1,
+   "predicted_rows": 0,
+   "matched_rows": 0,
+   "exact": false,
+   "verified_but_wrong": false,
+   "rows_missing": [
+    "6000.00"
+   ],
+   "rows_extra": [],
+   "names_corrected": []
+  },
+  {
+   "id": "cord-dev-033",
+   "pages": [
+    1,
+    1
+   ],
+   "group": "cord",
+   "action": "retake_photo",
+   "status": "verified",
+   "gold_rows": 2,
+   "predicted_rows": 2,
+   "matched_rows": 2,
+   "exact": true,
+   "verified_but_wrong": false,
+   "rows_missing": [],
+   "rows_extra": [],
+   "names_corrected": []
+  },
+  {
+   "id": "cord-dev-034",
+   "pages": [
+    1,
+    1
+   ],
+   "group": "cord",
+   "action": "retake_photo",
+   "status": "verified",
+   "gold_rows": 4,
+   "predicted_rows": 4,
+   "matched_rows": 4,
+   "exact": true,
+   "verified_but_wrong": false,
+   "rows_missing": [],
+   "rows_extra": [],
+   "names_corrected": []
+  },
+  {
+   "id": "cord-dev-035",
+   "pages": [
+    1,
+    1
+   ],
+   "group": "cord",
+   "action": "retake_photo",
+   "status": "verified",
+   "gold_rows": 4,
+   "predicted_rows": 4,
+   "matched_rows": 4,
+   "exact": true,
+   "verified_but_wrong": false,
+   "rows_missing": [],
+   "rows_extra": [],
+   "names_corrected": []
+  },
+  {
+   "id": "cord-dev-036",
+   "pages": [
+    1,
+    1
+   ],
+   "group": "cord",
+   "action": "retake_photo",
+   "status": "unverified",
+   "gold_rows": 4,
+   "predicted_rows": 3,
+   "matched_rows": 1,
+   "exact": false,
+   "verified_but_wrong": false,
+   "rows_missing": [
+    "0.00",
+    "0.00",
+    "0.00"
+   ],
+   "rows_extra": [
+    {
+     "row": null,
+     "description": "Top Oreo",
+     "notes": [
+      "amount_unreadable"
+     ]
+    },
+    {
+     "row": "1.00",
+     "description": "Top-Dreo Top Banana",
+     "notes": [
+      "name_trimmed"
+     ]
+    }
+   ],
+   "names_corrected": []
+  },
+  {
+   "id": "cord-dev-037",
+   "pages": [
+    1,
+    1
+   ],
+   "group": "cord",
+   "action": "retake_photo",
+   "status": "verified",
+   "gold_rows": 2,
+   "predicted_rows": 2,
+   "matched_rows": 2,
+   "exact": true,
+   "verified_but_wrong": false,
+   "rows_missing": [],
+   "rows_extra": [],
+   "names_corrected": []
+  },
+  {
+   "id": "cord-dev-038",
+   "pages": [
+    1,
+    1
+   ],
+   "group": "cord",
+   "action": "retake_photo",
+   "status": "absent",
+   "gold_rows": 1,
+   "predicted_rows": 0,
+   "matched_rows": 0,
+   "exact": false,
+   "verified_but_wrong": false,
+   "rows_missing": [
+    "20000.00"
+   ],
+   "rows_extra": [],
+   "names_corrected": []
+  },
+  {
+   "id": "cord-dev-039",
+   "pages": [
+    1,
+    1
+   ],
+   "group": "cord",
+   "action": "retake_photo",
+   "status": "unverified",
+   "gold_rows": 5,
+   "predicted_rows": 4,
+   "matched_rows": 1,
+   "exact": false,
+   "verified_but_wrong": false,
+   "rows_missing": [
+    "20000.00",
+    "23000.00",
+    "26000.00",
+    "8000.00"
+   ],
+   "rows_extra": [
+    {
+     "row": null,
+     "description": "PARU TERONG GR ATI/AMPLA",
+     "notes": [
+      "amount_unreadable",
+      "name_trimmed"
+     ]
+    },
+    {
+     "row": null,
+     "description": "porn",
+     "notes": [
+      "amount_unreadable"
+     ]
+    },
+    {
+     "row": "89000.00",
+     "description": "SBL NESTLE 330 5.00xITEMS ML",
+     "notes": []
+    }
+   ],
+   "names_corrected": []
+  },
+  {
+   "id": "cord-dev-040",
+   "pages": [
+    1,
+    1
+   ],
+   "group": "cord",
+   "action": "retake_photo",
+   "status": "verified",
+   "gold_rows": 3,
+   "predicted_rows": 3,
+   "matched_rows": 3,
+   "exact": true,
+   "verified_but_wrong": false,
+   "rows_missing": [],
+   "rows_extra": [],
+   "names_corrected": []
+  },
+  {
+   "id": "cord-dev-041",
+   "pages": [
+    1,
+    1
+   ],
+   "group": "cord",
+   "action": "retake_photo",
+   "status": "unverified",
+   "gold_rows": 11,
+   "predicted_rows": 11,
+   "matched_rows": 10,
+   "exact": false,
+   "verified_but_wrong": false,
+   "rows_missing": [
+    "390000.00"
+   ],
+   "rows_extra": [
+    {
+     "row": "90000.00",
+     "description": "U SEO",
+     "notes": []
+    }
+   ],
+   "names_corrected": []
+  },
+  {
+   "id": "cord-dev-042",
+   "pages": [
+    1,
+    1
+   ],
+   "group": "cord",
+   "action": "retake_photo",
+   "status": "unverified",
+   "gold_rows": 3,
+   "predicted_rows": 1,
+   "matched_rows": 0,
+   "exact": false,
+   "verified_but_wrong": false,
+   "rows_missing": [
+    "17000.00",
+    "17000.00",
+    "19000.00"
+   ],
+   "rows_extra": [
+    {
+     "row": "47000.00",
+     "description": "CINNAMONSUGAR 1",
+     "notes": [
+      "quantity_line_unreadable",
+      "name_trimmed"
+     ]
+    }
+   ],
+   "names_corrected": []
+  },
+  {
+   "id": "cord-dev-043",
+   "pages": [
+    1,
+    1
+   ],
+   "group": "cord",
+   "action": "retake_photo",
+   "status": "unverified",
+   "gold_rows": 2,
+   "predicted_rows": 2,
+   "matched_rows": 1,
+   "exact": false,
+   "verified_but_wrong": false,
+   "rows_missing": [
+    "272000.00"
+   ],
+   "rows_extra": [
+    {
+     "row": "7.00",
+     "description": "ty etal",
+     "notes": []
+    }
+   ],
+   "names_corrected": []
+  },
+  {
+   "id": "cord-dev-044",
+   "pages": [
+    1,
+    1
+   ],
+   "group": "cord",
+   "action": "rejected",
+   "status": "absent",
+   "gold_rows": 1,
+   "predicted_rows": 0,
+   "matched_rows": 0,
+   "exact": false,
+   "verified_but_wrong": false,
+   "rows_missing": [],
+   "rows_extra": [],
+   "names_corrected": []
+  },
+  {
+   "id": "cord-dev-045",
+   "pages": [
+    1,
+    1
+   ],
+   "group": "cord",
+   "action": "retake_photo",
+   "status": "unverified",
+   "gold_rows": 4,
+   "predicted_rows": 3,
+   "matched_rows": 2,
+   "exact": false,
+   "verified_but_wrong": false,
+   "rows_missing": [
+    "25000.00",
+    "95000.00"
+   ],
+   "rows_extra": [
+    {
+     "row": "35000.00",
+     "description": "Omurice Katsu Curry",
+     "notes": [
+      "quantity_from_name",
+      "name_trimmed"
+     ]
+    }
+   ],
+   "names_corrected": []
+  },
+  {
+   "id": "cord-dev-046",
+   "pages": [
+    1,
+    1
+   ],
+   "group": "cord",
+   "action": "retake_photo",
+   "status": "absent",
+   "gold_rows": 1,
+   "predicted_rows": 0,
+   "matched_rows": 0,
+   "exact": false,
+   "verified_but_wrong": false,
+   "rows_missing": [
+    "22000.00"
+   ],
+   "rows_extra": [],
+   "names_corrected": []
+  },
+  {
+   "id": "cord-dev-047",
+   "pages": [
+    1,
+    1
+   ],
+   "group": "cord",
+   "action": "retake_photo",
+   "status": "unverified",
+   "gold_rows": 2,
+   "predicted_rows": 3,
+   "matched_rows": 2,
+   "exact": false,
+   "verified_but_wrong": false,
+   "rows_missing": [],
+   "rows_extra": [
+    {
+     "row": "42000.00",
+     "description": "Seaweed Chicken",
+     "notes": []
+    }
+   ],
+   "names_corrected": []
+  },
+  {
+   "id": "cord-dev-048",
+   "pages": [
+    1,
+    1
+   ],
+   "group": "cord",
+   "action": "retake_photo",
+   "status": "verified",
+   "gold_rows": 3,
+   "predicted_rows": 3,
+   "matched_rows": 3,
+   "exact": true,
+   "verified_but_wrong": false,
+   "rows_missing": [],
+   "rows_extra": [],
+   "names_corrected": []
+  },
+  {
+   "id": "cord-dev-049",
+   "pages": [
+    1,
+    1
+   ],
+   "group": "cord",
+   "action": "human_review",
+   "status": "absent",
+   "gold_rows": 2,
+   "predicted_rows": 0,
+   "matched_rows": 0,
+   "exact": false,
+   "verified_but_wrong": false,
+   "rows_missing": [
+    "22000.00",
+    "52000.00"
+   ],
+   "rows_extra": [],
+   "names_corrected": []
+  },
+  {
+   "id": "cord-dev-050",
+   "pages": [
+    1,
+    1
+   ],
+   "group": "cord",
+   "action": "retake_photo",
+   "status": "absent",
+   "gold_rows": 1,
+   "predicted_rows": 0,
+   "matched_rows": 0,
+   "exact": false,
+   "verified_but_wrong": false,
+   "rows_missing": [
+    "26000.00"
+   ],
+   "rows_extra": [],
+   "names_corrected": []
+  },
+  {
+   "id": "cord-dev-051",
+   "pages": [
+    1,
+    1
+   ],
+   "group": "cord",
+   "action": "human_review",
+   "status": "unverified",
+   "gold_rows": 2,
+   "predicted_rows": 2,
+   "matched_rows": 2,
+   "exact": true,
+   "verified_but_wrong": false,
+   "rows_missing": [],
+   "rows_extra": [],
+   "names_corrected": []
+  },
+  {
+   "id": "cord-dev-052",
+   "pages": [
+    1,
+    1
+   ],
+   "group": "cord",
+   "action": "retake_photo",
+   "status": "unverified",
+   "gold_rows": 3,
+   "predicted_rows": 3,
+   "matched_rows": 1,
+   "exact": false,
+   "verified_but_wrong": false,
+   "rows_missing": [
+    "42000.00",
+    "6000.00"
+   ],
+   "rows_extra": [
+    {
+     "row": "42800.00",
+     "description": "2 KENTHIR 2",
+     "notes": []
+    },
+    {
+     "row": null,
+     "description": "2 KOL GORENG",
+     "notes": [
+      "amount_unreadable",
+      "name_trimmed"
+     ]
+    }
+   ],
+   "names_corrected": []
+  },
+  {
+   "id": "cord-dev-053",
+   "pages": [
+    1,
+    1
+   ],
+   "group": "cord",
+   "action": "retake_photo",
+   "status": "verified",
+   "gold_rows": 4,
+   "predicted_rows": 4,
+   "matched_rows": 4,
+   "exact": true,
+   "verified_but_wrong": false,
+   "rows_missing": [],
+   "rows_extra": [],
+   "names_corrected": []
+  },
+  {
+   "id": "cord-dev-054",
+   "pages": [
+    1,
+    1
+   ],
+   "group": "cord",
+   "action": "retake_photo",
+   "status": "unverified",
+   "gold_rows": 2,
+   "predicted_rows": 2,
+   "matched_rows": 1,
+   "exact": false,
+   "verified_but_wrong": false,
+   "rows_missing": [
+    "40000.00"
+   ],
+   "rows_extra": [
+    {
+     "row": "49000.00",
+     "description": "4003-Blueberry 40.000 Fuji xt",
+     "notes": []
+    }
+   ],
+   "names_corrected": []
+  },
+  {
+   "id": "cord-dev-055",
+   "pages": [
+    1,
+    1
+   ],
+   "group": "cord",
+   "action": "human_review",
+   "status": "unverified",
+   "gold_rows": 2,
+   "predicted_rows": 2,
+   "matched_rows": 2,
+   "exact": true,
+   "verified_but_wrong": false,
+   "rows_missing": [],
+   "rows_extra": [],
+   "names_corrected": []
+  },
+  {
+   "id": "cord-dev-056",
+   "pages": [
+    1,
+    1
+   ],
+   "group": "cord",
+   "action": "retake_photo",
+   "status": "absent",
+   "gold_rows": 1,
+   "predicted_rows": 0,
+   "matched_rows": 0,
+   "exact": false,
+   "verified_but_wrong": false,
+   "rows_missing": [
+    "20000.00"
+   ],
+   "rows_extra": [],
+   "names_corrected": []
+  },
+  {
+   "id": "cord-dev-057",
+   "pages": [
+    1,
+    1
+   ],
+   "group": "cord",
+   "action": "retake_photo",
+   "status": "unverified",
+   "gold_rows": 3,
+   "predicted_rows": 3,
+   "matched_rows": 2,
+   "exact": false,
+   "verified_but_wrong": false,
+   "rows_missing": [
+    "85500.00"
+   ],
+   "rows_extra": [
+    {
+     "row": "26235.00",
+     "description": "SEAFOOD MARINARA MARINARA TEA SALMON 247,500 14.850",
+     "notes": []
+    }
+   ],
+   "names_corrected": []
+  },
+  {
+   "id": "cord-dev-058",
+   "pages": [
+    1,
+    1
+   ],
+   "group": "cord",
+   "action": "retake_photo",
+   "status": "unverified",
+   "gold_rows": 1,
+   "predicted_rows": 1,
+   "matched_rows": 1,
+   "exact": true,
+   "verified_but_wrong": false,
+   "rows_missing": [],
+   "rows_extra": [],
+   "names_corrected": []
+  },
+  {
+   "id": "cord-dev-059",
+   "pages": [
+    1,
+    1
+   ],
+   "group": "cord",
+   "action": "rejected",
+   "status": "absent",
+   "gold_rows": 9,
+   "predicted_rows": 0,
+   "matched_rows": 0,
+   "exact": false,
+   "verified_but_wrong": false,
+   "rows_missing": [],
+   "rows_extra": [],
+   "names_corrected": []
+  },
+  {
+   "id": "cord-dev-060",
+   "pages": [
+    1,
+    1
+   ],
+   "group": "cord",
+   "action": "retake_photo",
+   "status": "unverified",
+   "gold_rows": 1,
+   "predicted_rows": 1,
+   "matched_rows": 1,
+   "exact": true,
+   "verified_but_wrong": false,
+   "rows_missing": [],
+   "rows_extra": [],
+   "names_corrected": []
+  },
+  {
+   "id": "cord-dev-061",
+   "pages": [
+    1,
+    1
+   ],
+   "group": "cord",
+   "action": "rejected",
+   "status": "absent",
+   "gold_rows": 2,
+   "predicted_rows": 0,
+   "matched_rows": 0,
+   "exact": false,
+   "verified_but_wrong": false,
+   "rows_missing": [],
+   "rows_extra": [],
+   "names_corrected": []
+  },
+  {
+   "id": "cord-dev-062",
+   "pages": [
+    1,
+    1
+   ],
+   "group": "cord",
+   "action": "retake_photo",
+   "status": "verified",
+   "gold_rows": 3,
+   "predicted_rows": 3,
+   "matched_rows": 3,
+   "exact": true,
+   "verified_but_wrong": false,
+   "rows_missing": [],
+   "rows_extra": [],
+   "names_corrected": []
+  },
+  {
+   "id": "cord-dev-063",
+   "pages": [
+    1,
+    1
+   ],
+   "group": "cord",
+   "action": "retake_photo",
+   "status": "unverified",
+   "gold_rows": 2,
+   "predicted_rows": 1,
+   "matched_rows": 1,
+   "exact": false,
+   "verified_but_wrong": false,
+   "rows_missing": [
+    "43636.00"
+   ],
+   "rows_extra": [],
+   "names_corrected": []
+  },
+  {
+   "id": "cord-dev-064",
+   "pages": [
+    1,
+    1
+   ],
+   "group": "cord",
+   "action": "retake_photo",
+   "status": "absent",
+   "gold_rows": 1,
+   "predicted_rows": 0,
+   "matched_rows": 0,
+   "exact": false,
+   "verified_but_wrong": false,
+   "rows_missing": [
+    "20000.00"
+   ],
+   "rows_extra": [],
+   "names_corrected": []
+  },
+  {
+   "id": "cord-dev-065",
+   "pages": [
+    1,
+    1
+   ],
+   "group": "cord",
+   "action": "retake_photo",
+   "status": "unverified",
+   "gold_rows": 2,
+   "predicted_rows": 1,
+   "matched_rows": 1,
+   "exact": false,
+   "verified_but_wrong": false,
+   "rows_missing": [
+    "43636.00"
+   ],
+   "rows_extra": [],
+   "names_corrected": []
+  },
+  {
+   "id": "cord-dev-066",
+   "pages": [
+    1,
+    1
+   ],
+   "group": "cord",
+   "action": "retake_photo",
+   "status": "unverified",
+   "gold_rows": 1,
+   "predicted_rows": 1,
+   "matched_rows": 0,
+   "exact": false,
+   "verified_but_wrong": false,
+   "rows_missing": [
+    "7000.00"
+   ],
+   "rows_extra": [
+    {
+     "row": "0.00",
+     "description": "AIR MINERAL . 7. .7,000 0",
+     "notes": []
+    }
+   ],
+   "names_corrected": []
+  },
+  {
+   "id": "cord-dev-067",
+   "pages": [
+    1,
+    1
+   ],
+   "group": "cord",
+   "action": "retake_photo",
+   "status": "verified",
+   "gold_rows": 1,
+   "predicted_rows": 1,
+   "matched_rows": 1,
+   "exact": true,
+   "verified_but_wrong": false,
+   "rows_missing": [],
+   "rows_extra": [],
+   "names_corrected": []
+  },
+  {
+   "id": "cord-dev-068",
+   "pages": [
+    1,
+    1
+   ],
+   "group": "cord",
+   "action": "retake_photo",
+   "status": "unverified",
+   "gold_rows": 1,
+   "predicted_rows": 1,
+   "matched_rows": 1,
+   "exact": true,
+   "verified_but_wrong": false,
+   "rows_missing": [],
+   "rows_extra": [],
+   "names_corrected": []
+  },
+  {
+   "id": "cord-dev-069",
+   "pages": [
+    1,
+    1
+   ],
+   "group": "cord",
+   "action": "retake_photo",
+   "status": "unverified",
+   "gold_rows": 3,
+   "predicted_rows": 4,
+   "matched_rows": 0,
+   "exact": false,
+   "verified_but_wrong": false,
+   "rows_missing": [
+    "34500.00",
+    "57500.00",
+    "59500.00"
+   ],
+   "rows_extra": [
+    {
+     "row": "7.00",
+     "description": "oe",
+     "notes": []
+    },
+    {
+     "row": null,
+     "description": "ote",
+     "notes": [
+      "amount_unreadable",
+      "name_trimmed"
+     ]
+    },
+    {
+     "row": null,
+     "description": "sue",
+     "notes": [
+      "amount_unreadable",
+      "name_trimmed"
+     ]
+    },
+    {
+     "row": "3.00",
+     "description": "f at",
+     "notes": [
+      "name_trimmed"
+     ]
+    }
+   ],
+   "names_corrected": []
+  },
+  {
+   "id": "cord-dev-070",
+   "pages": [
+    1,
+    1
+   ],
+   "group": "cord",
+   "action": "retake_photo",
+   "status": "unverified",
+   "gold_rows": 3,
+   "predicted_rows": 3,
+   "matched_rows": 1,
+   "exact": false,
+   "verified_but_wrong": false,
+   "rows_missing": [
+    "19000.00",
+    "69000.00"
+   ],
+   "rows_extra": [
+    {
+     "row": "103000.00",
+     "description": "1 1 Leson Hot Plate",
+     "notes": []
+    },
+    {
+     "row": "7725.00",
+     "description": "Ocha",
+     "notes": [
+      "quantity_from_name"
+     ]
+    }
+   ],
+   "names_corrected": []
+  },
+  {
+   "id": "cord-dev-071",
+   "pages": [
+    1,
+    1
+   ],
+   "group": "cord",
+   "action": "retake_photo",
+   "status": "verified",
+   "gold_rows": 2,
+   "predicted_rows": 2,
+   "matched_rows": 2,
+   "exact": true,
+   "verified_but_wrong": false,
+   "rows_missing": [],
+   "rows_extra": [],
+   "names_corrected": []
+  },
+  {
+   "id": "cord-dev-072",
+   "pages": [
+    1,
+    1
+   ],
+   "group": "cord",
+   "action": "retake_photo",
+   "status": "absent",
+   "gold_rows": 2,
+   "predicted_rows": 0,
+   "matched_rows": 0,
+   "exact": false,
+   "verified_but_wrong": false,
+   "rows_missing": [
+    "17000.00",
+    "19000.00"
+   ],
+   "rows_extra": [],
+   "names_corrected": []
+  },
+  {
+   "id": "cord-dev-073",
+   "pages": [
+    1,
+    1
+   ],
+   "group": "cord",
+   "action": "retake_photo",
+   "status": "unverified",
+   "gold_rows": 1,
+   "predicted_rows": 1,
+   "matched_rows": 1,
+   "exact": true,
+   "verified_but_wrong": false,
+   "rows_missing": [],
+   "rows_extra": [],
+   "names_corrected": []
+  },
+  {
+   "id": "cord-dev-074",
+   "pages": [
+    1,
+    1
+   ],
+   "group": "cord",
+   "action": "retake_photo",
+   "status": "verified",
+   "gold_rows": 1,
+   "predicted_rows": 1,
+   "matched_rows": 1,
+   "exact": true,
+   "verified_but_wrong": false,
+   "rows_missing": [],
+   "rows_extra": [],
+   "names_corrected": []
+  },
+  {
+   "id": "cord-dev-075",
+   "pages": [
+    1,
+    1
+   ],
+   "group": "cord",
+   "action": "retake_photo",
+   "status": "verified",
+   "gold_rows": 5,
+   "predicted_rows": 5,
+   "matched_rows": 5,
+   "exact": true,
+   "verified_but_wrong": false,
+   "rows_missing": [],
+   "rows_extra": [],
+   "names_corrected": []
+  },
+  {
+   "id": "cord-dev-076",
+   "pages": [
+    1,
+    1
+   ],
+   "group": "cord",
+   "action": "retake_photo",
+   "status": "verified",
+   "gold_rows": 2,
+   "predicted_rows": 2,
+   "matched_rows": 2,
+   "exact": true,
+   "verified_but_wrong": false,
+   "rows_missing": [],
+   "rows_extra": [],
+   "names_corrected": []
+  },
+  {
+   "id": "cord-dev-078",
+   "pages": [
+    1,
+    1
+   ],
+   "group": "cord",
+   "action": "retake_photo",
+   "status": "unverified",
+   "gold_rows": 4,
+   "predicted_rows": 6,
+   "matched_rows": 4,
+   "exact": false,
+   "verified_but_wrong": false,
+   "rows_missing": [],
+   "rows_extra": [
+    {
+     "row": "154000.00",
+     "description": "Su 01 s",
+     "notes": [
+      "thousands_joined"
+     ]
+    },
+    {
+     "row": "700.00",
+     "description": "Serui Charge 5",
+     "notes": [
+      "name_trimmed"
+     ]
+    }
+   ],
+   "names_corrected": []
+  },
+  {
+   "id": "cord-dev-079",
+   "pages": [
+    1,
+    1
+   ],
+   "group": "cord",
+   "action": "retake_photo",
+   "status": "unverified",
+   "gold_rows": 7,
+   "predicted_rows": 6,
+   "matched_rows": 6,
+   "exact": false,
+   "verified_but_wrong": false,
+   "rows_missing": [
+    "24000.00"
+   ],
+   "rows_extra": [],
+   "names_corrected": []
+  },
+  {
+   "id": "cord-dev-080",
+   "pages": [
+    1,
+    1
+   ],
+   "group": "cord",
+   "action": "retake_photo",
+   "status": "unverified",
+   "gold_rows": 1,
+   "predicted_rows": 1,
+   "matched_rows": 1,
+   "exact": true,
+   "verified_but_wrong": false,
+   "rows_missing": [],
+   "rows_extra": [],
+   "names_corrected": []
+  },
+  {
+   "id": "cord-dev-081",
+   "pages": [
+    1,
+    1
+   ],
+   "group": "cord",
+   "action": "retake_photo",
+   "status": "unverified",
+   "gold_rows": 5,
+   "predicted_rows": 5,
+   "matched_rows": 2,
+   "exact": false,
+   "verified_but_wrong": false,
+   "rows_missing": [
+    "19091.00",
+    "60909.00",
+    "99091.00"
+   ],
+   "rows_extra": [
+    {
+     "row": "19061.00",
+     "description": "MIX 4FUN CHOCOLATE",
+     "notes": [
+      "quantity_from_name"
+     ]
+    },
+    {
+     "row": "60609.00",
+     "description": "GREEN ITSODA PITCHER",
+     "notes": [
+      "quantity_from_name"
+     ]
+    },
+    {
+     "row": "16066.00",
+     "description": "SC/R GRILLED STEAK",
+     "notes": [
+      "quantity_from_name"
+     ]
+    }
+   ],
+   "names_corrected": []
+  },
+  {
+   "id": "cord-dev-082",
+   "pages": [
+    1,
+    1
+   ],
+   "group": "cord",
+   "action": "retake_photo",
+   "status": "unverified",
+   "gold_rows": 4,
+   "predicted_rows": 5,
+   "matched_rows": 4,
+   "exact": false,
+   "verified_but_wrong": false,
+   "rows_missing": [],
+   "rows_extra": [
+    {
+     "row": "35000.00",
+     "description": "NET Sales",
+     "notes": []
+    }
+   ],
+   "names_corrected": []
+  },
+  {
+   "id": "cord-dev-083",
+   "pages": [
+    1,
+    1
+   ],
+   "group": "cord",
+   "action": "retake_photo",
+   "status": "unverified",
+   "gold_rows": 1,
+   "predicted_rows": 1,
+   "matched_rows": 0,
+   "exact": false,
+   "verified_but_wrong": false,
+   "rows_missing": [
+    "17000.00"
+   ],
+   "rows_extra": [
+    {
+     "row": "0.00",
+     "description": "1X S-Milk tea",
+     "notes": [
+      "name_trimmed"
+     ]
+    }
+   ],
+   "names_corrected": []
+  },
+  {
+   "id": "cord-dev-084",
+   "pages": [
+    1,
+    1
+   ],
+   "group": "cord",
+   "action": "retake_photo",
+   "status": "verified",
+   "gold_rows": 3,
+   "predicted_rows": 3,
+   "matched_rows": 3,
+   "exact": true,
+   "verified_but_wrong": false,
+   "rows_missing": [],
+   "rows_extra": [],
+   "names_corrected": []
+  },
+  {
+   "id": "cord-dev-085",
+   "pages": [
+    1,
+    1
+   ],
+   "group": "cord",
+   "action": "retake_photo",
+   "status": "unverified",
+   "gold_rows": 1,
+   "predicted_rows": 1,
+   "matched_rows": 1,
+   "exact": true,
+   "verified_but_wrong": false,
+   "rows_missing": [],
+   "rows_extra": [],
+   "names_corrected": []
+  },
+  {
+   "id": "cord-dev-086",
+   "pages": [
+    1,
+    1
+   ],
+   "group": "cord",
+   "action": "retake_photo",
+   "status": "absent",
+   "gold_rows": 2,
+   "predicted_rows": 0,
+   "matched_rows": 0,
+   "exact": false,
+   "verified_but_wrong": false,
+   "rows_missing": [
+    "26000.00",
+    "26000.00"
+   ],
+   "rows_extra": [],
+   "names_corrected": []
+  },
+  {
+   "id": "cord-dev-087",
+   "pages": [
+    1,
+    1
+   ],
+   "group": "cord",
+   "action": "retake_photo",
+   "status": "unverified",
+   "gold_rows": 1,
+   "predicted_rows": 1,
+   "matched_rows": 1,
+   "exact": true,
+   "verified_but_wrong": false,
+   "rows_missing": [],
+   "rows_extra": [],
+   "names_corrected": []
+  },
+  {
+   "id": "cord-dev-088",
+   "pages": [
+    1,
+    1
+   ],
+   "group": "cord",
+   "action": "retake_photo",
+   "status": "verified",
+   "gold_rows": 1,
+   "predicted_rows": 1,
+   "matched_rows": 1,
+   "exact": true,
+   "verified_but_wrong": false,
+   "rows_missing": [],
+   "rows_extra": [],
+   "names_corrected": []
+  },
+  {
+   "id": "cord-dev-089",
+   "pages": [
+    1,
+    1
+   ],
+   "group": "cord",
+   "action": "retake_photo",
+   "status": "verified",
+   "gold_rows": 2,
+   "predicted_rows": 2,
+   "matched_rows": 2,
+   "exact": true,
+   "verified_but_wrong": false,
+   "rows_missing": [],
+   "rows_extra": [],
+   "names_corrected": []
+  },
+  {
+   "id": "cord-dev-091",
+   "pages": [
+    1,
+    1
+   ],
+   "group": "cord",
+   "action": "retake_photo",
+   "status": "unverified",
+   "gold_rows": 2,
+   "predicted_rows": 2,
+   "matched_rows": 1,
+   "exact": false,
+   "verified_but_wrong": false,
+   "rows_missing": [
+    "39091.00"
+   ],
+   "rows_extra": [
+    {
+     "row": "40000.00",
+     "description": "Se101qal",
+     "notes": []
+    }
+   ],
+   "names_corrected": []
+  },
+  {
+   "id": "cord-dev-092",
+   "pages": [
+    1,
+    1
+   ],
+   "group": "cord",
+   "action": "retake_photo",
+   "status": "unverified",
+   "gold_rows": 2,
+   "predicted_rows": 1,
+   "matched_rows": 0,
+   "exact": false,
+   "verified_but_wrong": false,
+   "rows_missing": [
+    "20000.00",
+    "909.00"
+   ],
+   "rows_extra": [
+    {
+     "row": "303.00",
+     "description": "CHARGE TA",
+     "notes": [
+      "quantity_from_name",
+      "name_corrected",
+      "name_trimmed"
+     ]
+    }
+   ],
+   "names_corrected": []
+  },
+  {
+   "id": "cord-dev-093",
+   "pages": [
+    1,
+    1
+   ],
+   "group": "cord",
+   "action": "retake_photo",
+   "status": "unverified",
+   "gold_rows": 2,
+   "predicted_rows": 1,
+   "matched_rows": 0,
+   "exact": false,
+   "verified_but_wrong": false,
+   "rows_missing": [
+    "138182.00",
+    "18182.00"
+   ],
+   "rows_extra": [
+    {
+     "row": "13182.00",
+     "description": "4 I LIPTON Ice OEL",
+     "notes": []
+    }
+   ],
+   "names_corrected": []
+  },
+  {
+   "id": "cord-dev-094",
+   "pages": [
+    1,
+    1
+   ],
+   "group": "cord",
+   "action": "retake_photo",
+   "status": "unverified",
+   "gold_rows": 1,
+   "predicted_rows": 2,
+   "matched_rows": 1,
+   "exact": false,
+   "verified_but_wrong": false,
+   "rows_missing": [],
+   "rows_extra": [
+    {
+     "row": "69000.00",
+     "description": "ly's Shrimp Scampi",
+     "notes": []
+    }
+   ],
+   "names_corrected": []
+  },
+  {
+   "id": "cord-dev-095",
+   "pages": [
+    1,
+    1
+   ],
+   "group": "cord",
+   "action": "retake_photo",
+   "status": "unverified",
+   "gold_rows": 2,
+   "predicted_rows": 1,
+   "matched_rows": 1,
+   "exact": false,
+   "verified_but_wrong": false,
+   "rows_missing": [
+    "13636.00"
+   ],
+   "rows_extra": [],
+   "names_corrected": []
+  },
+  {
+   "id": "cord-dev-097",
+   "pages": [
+    1,
+    1
+   ],
+   "group": "cord",
+   "action": "retake_photo",
+   "status": "verified",
+   "gold_rows": 1,
+   "predicted_rows": 1,
+   "matched_rows": 1,
+   "exact": true,
+   "verified_but_wrong": false,
+   "rows_missing": [],
+   "rows_extra": [],
+   "names_corrected": []
+  },
+  {
+   "id": "cord-dev-098",
+   "pages": [
+    1,
+    1
+   ],
+   "group": "cord",
+   "action": "retake_photo",
+   "status": "verified",
+   "gold_rows": 1,
+   "predicted_rows": 1,
+   "matched_rows": 1,
+   "exact": true,
+   "verified_but_wrong": false,
+   "rows_missing": [],
+   "rows_extra": [],
+   "names_corrected": []
+  },
+  {
+   "id": "cord-dev-099",
+   "pages": [
+    1,
+    1
+   ],
+   "group": "cord",
+   "action": "retake_photo",
+   "status": "verified",
+   "gold_rows": 4,
+   "predicted_rows": 3,
+   "matched_rows": 3,
+   "exact": false,
+   "verified_but_wrong": true,
+   "rows_missing": [
+    "0.00"
+   ],
+   "rows_extra": [],
+   "names_corrected": [
+    {
+     "read": "jiant Squid",
+     "description": "giant Squid",
+     "gold": "Giant Squid",
+     "right": true,
+     "was_right": false
+    }
+   ]
+  }
+ ]
+}

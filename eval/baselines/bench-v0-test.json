@@ -1,0 +1,329 @@
+{
+ "meta": {
+  "suite": "bench-v0-test",
+  "splits": [
+   "test"
+  ],
+  "manifest_sha256": "7a61d115a1ea4cac0a7d373565ff733e24a24eb3f745b2ff6a6d605e53863e09",
+  "config": {
+   "date_order": "DMY",
+   "decimal_hint": "None",
+   "tolerance": "0",
+   "required": "('total', 'date', 'document_number')",
+   "min_agreement": "0.75",
+   "min_agreement_unconfirmable": "1.0",
+   "review_ocr_document_number": "True",
+   "line_items_required": "True",
+   "llm_mode": "off",
+   "min_field_confidence": "0.925",
+   "today": "2026-12-31",
+   "reread": "True",
+   "ocr": "tesseract+rapid-w2",
+   "text_layer_check": "1"
+  },
+  "config_sha256": "901c81efaf00150aa996fd86cad684682314ed1da59d5e8c7f09e9b00d48f8d2",
+  "versions": {
+   "documind": "0.1.0",
+   "python": "3.12.10",
+   "ocr": "tesseract 5.5.0 + rapidocr 3.10.0 (PP-OCRv6 small, onnxruntime)",
+   "comparators": "fields-v0"
+  },
+  "hardware": {
+   "platform": "Windows-11-10.0.26300-SP0",
+   "processor": "Intel64 Family 6 Model 186 Stepping 3, GenuineIntel",
+   "cpus": 12
+  },
+  "created": "2026-10-27T10:22:17+00:00",
+  "wall_seconds": 592.4
+ },
+ "metrics": {
+  "documents": 60,
+  "fields": {
+   "supplier_name": {
+    "tp": 57,
+    "fp": 3,
+    "fn": 3,
+    "tn": 0,
+    "precision": 0.95,
+    "recall": 0.95,
+    "f1": 0.95,
+    "f1_ci95": [
+     0.8833,
+     1.0
+    ],
+    "wrong_value_rate": 0.05
+   },
+   "document_number": {
+    "tp": 57,
+    "fp": 0,
+    "fn": 3,
+    "tn": 0,
+    "precision": 1.0,
+    "recall": 0.95,
+    "f1": 0.9744,
+    "f1_ci95": [
+     0.9381,
+     1.0
+    ],
+    "wrong_value_rate": 0.0
+   },
+   "date": {
+    "tp": 60,
+    "fp": 0,
+    "fn": 0,
+    "tn": 0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "f1_ci95": [
+     1.0,
+     1.0
+    ],
+    "wrong_value_rate": 0.0
+   },
+   "due_date": {
+    "tp": 40,
+    "fp": 0,
+    "fn": 0,
+    "tn": 20,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "f1_ci95": [
+     1.0,
+     1.0
+    ],
+    "wrong_value_rate": 0.0
+   },
+   "currency": {
+    "tp": 39,
+    "fp": 0,
+    "fn": 1,
+    "tn": 20,
+    "precision": 1.0,
+    "recall": 0.975,
+    "f1": 0.9873,
+    "f1_ci95": [
+     0.9552,
+     1.0
+    ],
+    "wrong_value_rate": 0.0
+   },
+   "subtotal": {
+    "tp": 60,
+    "fp": 0,
+    "fn": 0,
+    "tn": 0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "f1_ci95": [
+     1.0,
+     1.0
+    ],
+    "wrong_value_rate": 0.0
+   },
+   "tax": {
+    "tp": 58,
+    "fp": 2,
+    "fn": 2,
+    "tn": 0,
+    "precision": 0.9667,
+    "recall": 0.9667,
+    "f1": 0.9667,
+    "f1_ci95": [
+     0.9167,
+     1.0
+    ],
+    "wrong_value_rate": 0.0333
+   },
+   "total": {
+    "tp": 60,
+    "fp": 0,
+    "fn": 0,
+    "tn": 0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "f1_ci95": [
+     1.0,
+     1.0
+    ],
+    "wrong_value_rate": 0.0
+   },
+   "amount_paid": {
+    "tp": 20,
+    "fp": 0,
+    "fn": 0,
+    "tn": 40,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "f1_ci95": [
+     1.0,
+     1.0
+    ],
+    "wrong_value_rate": 0.0
+   }
+  },
+  "micro_f1": 0.9847,
+  "micro_f1_ci95": [
+   0.9718,
+   0.9945
+  ],
+  "macro_f1": 0.9865,
+  "macro_f1_ci95": [
+   0.9753,
+   0.9953
+  ],
+  "wrong_value_rate": 0.011,
+  "decisions": {
+   "accept": 20,
+   "human_review": 34,
+   "retake_photo": 6
+  },
+  "accept_rate": 0.3333,
+  "accept_rate_ci95": [
+   0.2167,
+   0.45
+  ],
+  "safety": {
+   "accepted": 20,
+   "accepted_with_a_wrong_field": 0,
+   "upper_bound_95_if_zero": 0.15,
+   "line_items_verified_but_wrong": 0
+  },
+  "line_items": {
+   "documents_with_items": 60,
+   "documents_all_rows_exact": 56,
+   "row_recall": 0.9899,
+   "row_precision": 0.9959,
+   "status": {
+    "verified": 54,
+    "unverified": 6
+   }
+  },
+  "by_path": {
+   "photo": {
+    "documents": 20,
+    "accepted": 0,
+    "accepted_with_a_wrong_field": 0,
+    "micro_f1": 1.0,
+    "seconds_median": 31.3896
+   },
+   "scan_ocr": {
+    "documents": 20,
+    "accepted": 0,
+    "accepted_with_a_wrong_field": 0,
+    "micro_f1": 0.9557,
+    "seconds_median": 34.5426
+   },
+   "text_layer": {
+    "documents": 20,
+    "accepted": 20,
+    "accepted_with_a_wrong_field": 0,
+    "micro_f1": 1.0,
+    "seconds_median": 1.5615
+   }
+  },
+  "top_review_reasons": {
+   "document_number:ocr_document_number_unchecked": 31,
+   "numbers_unreadable": 6,
+   "document_number:uncertain_ocr": 5,
+   "line_items_unverified": 5,
+   "supplier_name:uncertain_ocr": 4,
+   "marginal_resolution": 3,
+   "document_number:required_field_missing": 3,
+   "R-REQ-001:fail": 3
+  },
+  "calibration": {
+   "fields": 456,
+   "wrong": 5,
+   "ece": 0.0051,
+   "auroc": 0.9911,
+   "threshold": 0.925,
+   "coverage": 0.9825,
+   "wrong_among_kept": 1,
+   "error_rate_kept": 0.0022,
+   "upper_bound_95_if_zero": null
+  },
+  "seconds": {
+   "mean": 27.9441,
+   "median": 25.548
+  }
+ },
+ "errors": [
+  {
+   "id": "inv-scan-5000-blur_2.0",
+   "field": "supplier_name",
+   "prediction": "ACME Office Supplies Lid",
+   "gold": "ACME Office Supplies Ltd",
+   "kind": "wrong",
+   "action": "human_review"
+  },
+  {
+   "id": "inv-scan-5007-phone_like",
+   "field": "supplier_name",
+   "prediction": "Biuebird Stationers",
+   "gold": "Bluebird Stationers",
+   "kind": "wrong",
+   "action": "retake_photo"
+  },
+  {
+   "id": "inv-scan-5009-lowres_100dpi",
+   "field": "document_number",
+   "prediction": null,
+   "gold": "INV-2024-5856",
+   "kind": "missed",
+   "action": "human_review"
+  },
+  {
+   "id": "inv-scan-5012-blur_2.0",
+   "field": "tax",
+   "prediction": "328",
+   "gold": "328.61",
+   "kind": "wrong",
+   "action": "human_review"
+  },
+  {
+   "id": "inv-scan-5013-lowres_100dpi",
+   "field": "document_number",
+   "prediction": null,
+   "gold": "INV-2026-7282",
+   "kind": "missed",
+   "action": "human_review"
+  },
+  {
+   "id": "inv-scan-5015-phone_like",
+   "field": "currency",
+   "prediction": null,
+   "gold": "EUR",
+   "kind": "missed",
+   "action": "retake_photo"
+  },
+  {
+   "id": "inv-scan-5017-lowres_100dpi",
+   "field": "document_number",
+   "prediction": null,
+   "gold": "INV-2024-0230",
+   "kind": "missed",
+   "action": "human_review"
+  },
+  {
+   "id": "inv-scan-5019-phone_like",
+   "field": "supplier_name",
+   "prediction": "Fabrikam Furniture Lid",
+   "gold": "Fabrikam Furniture Ltd",
+   "kind": "wrong",
+   "action": "retake_photo"
+  },
+  {
+   "id": "inv-scan-5019-phone_like",
+   "field": "tax",
+   "prediction": "67",
+   "gold": "67.86",
+   "kind": "wrong",
+   "action": "retake_photo"
+  }
+ ]
+}

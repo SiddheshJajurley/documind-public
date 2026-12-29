@@ -1,0 +1,17 @@
+{
+ "source": "FATURA train templates (30), annotations TITLE and contact blocks",
+ "titles": [
+  "commercial invoice",
+  "invoice",
+  "tax invoice"
+ ],
+ "contact_keys": [
+  "address",
+  "bill to",
+  "bill_to",
+  "buyer",
+  "email",
+  "site",
+  "tel"
+ ]
+}

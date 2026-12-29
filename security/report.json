@@ -1,0 +1,134 @@
+{
+ "created": "2026-11-11T04:50:02+00:00",
+ "packages": {
+  "runtime": 62,
+  "dev": 60
+ },
+ "python_vulnerabilities": {
+  "runtime": [],
+  "dev_only": [],
+  "failing": []
+ },
+ "image_vulnerabilities": {
+  "image": "documind/app:0.1.0",
+  "by_severity": {
+   "MEDIUM": {
+    "total": 79,
+    "with_fix": 9
+   },
+   "LOW": {
+    "total": 11,
+    "with_fix": 3
+   }
+  },
+  "failing": [],
+  "high_or_critical": []
+ },
+ "licences": {
+  "counts": {
+   "accepted (BSD-3-Clause OR Apache-2.0, with bundled PDFium dependencies)": 1,
+   "accepted (BSD-3-Clause)": 1,
+   "allowed": 54,
+   "library_only": 5
+  },
+  "not_plainly_allowed": [
+   {
+    "package": "certifi",
+    "version": "2026.10.19",
+    "licence": "MPL-2.0",
+    "verdict": "library_only"
+   },
+   {
+    "package": "protobuf",
+    "version": "7.36.2",
+    "licence": null,
+    "verdict": "accepted (BSD-3-Clause)"
+   },
+   {
+    "package": "psycopg",
+    "version": "3.3.6",
+    "licence": "LGPL-3.0-only",
+    "verdict": "library_only"
+   },
+   {
+    "package": "psycopg-binary",
+    "version": "3.3.6",
+    "licence": "LGPL-3.0-only",
+    "verdict": "library_only"
+   },
+   {
+    "package": "psycopg-pool",
+    "version": "3.3.3",
+    "licence": "LGPL-3.0-only",
+    "verdict": "library_only"
+   },
+   {
+    "package": "pypdfium2",
+    "version": "5.14.0",
+    "licence": null,
+    "verdict": "accepted (BSD-3-Clause OR Apache-2.0, with bundled PDFium dependencies)"
+   },
+   {
+    "package": "tqdm",
+    "version": "4.70.1",
+    "licence": "MPL-2.0 AND MIT",
+    "verdict": "library_only"
+   }
+  ]
+ },
+ "models": [
+  {
+   "model": "qwen3.5-2b",
+   "status": "ok",
+   "file": "Qwen3.5-2B-Q4_K_M.gguf"
+  },
+  {
+   "model": "qwen3.5-0.8b",
+   "status": "ok",
+   "file": "Qwen3.5-0.8B-Q4_K_M.gguf"
+  },
+  {
+   "model": "qwen3-4b-2507",
+   "status": "ok",
+   "file": "Qwen3-4B-Instruct-2507-Q4_K_M.gguf"
+  }
+ ],
+ "image_pins": [
+  {
+   "file": "docker/app.Dockerfile",
+   "image": "ubuntu:26.04@sha256:0e73b71479e7bc5f006bca872e25c3cd680dc052a0116f90d63ae363537db0dd",
+   "pinned": true
+  },
+  {
+   "file": "docker/app.Dockerfile",
+   "image": "ghcr.io/astral-sh/uv:0.13.4@sha256:9f130421e930bfbdc563c00740466603f8723158e90297d07957c2294640262b",
+   "pinned": true
+  },
+  {
+   "file": "compose.prod.yaml",
+   "image": "postgres:18@sha256:edb0c08dc33befd0262ab3b5cf1c4f3f8cfd8b09e88c05b45adee29d6761ddb6",
+   "pinned": true
+  },
+  {
+   "file": "compose.prod.yaml",
+   "image": "ghcr.io/ggml-org/llama.cpp:server@sha256:5741ab30aae42af23ca57d9b98a6d4544cb09c21f372f92c5ee55312fa8b8b0c",
+   "pinned": true
+  },
+  {
+   "file": "compose.prod.yaml",
+   "image": "caddy:2-alpine@sha256:eb4d35b7452d1ab6171fbdbe8d9275b2301dad6dad92115d91e19fb9b24d510f",
+   "pinned": true
+  },
+  {
+   "file": "compose.prod.yaml",
+   "image": "caddy:2-alpine@sha256:eb4d35b7452d1ab6171fbdbe8d9275b2301dad6dad92115d91e19fb9b24d510f",
+   "pinned": true
+  },
+  {
+   "file": "compose.prod.yaml",
+   "image": "postgres:18@sha256:edb0c08dc33befd0262ab3b5cf1c4f3f8cfd8b09e88c05b45adee29d6761ddb6",
+   "pinned": true
+  }
+ ],
+ "failures": []
+}

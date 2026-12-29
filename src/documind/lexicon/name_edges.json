@@ -1,0 +1,12 @@
+{
+ "source": "edge symbols: CORD v2 train item names; gap and agreement: bench-v1 dev receipt photos (25) and bench-real dev CORD receipts (100)",
+ "start_symbols": "(*+-=[",
+ "end_symbols": "%)*-.=]",
+ "gap": 4.4,
+ "agreement": 0.713,
+ "fit": {
+  "gaps_inside_names": 677,
+  "largest": 3.4,
+  "marks_in_names": 1
+ }
+}

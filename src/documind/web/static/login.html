@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sign in · DocuMind</title>
+<script src="/static/theme.js"></script>
+<link rel="icon" href="/static/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/static/app.css">
+</head>
+<body>
+<header><span class="brand"><svg width="20" height="20" viewBox="0 0 48 48" aria-hidden="true"><path fill="currentColor" fill-rule="evenodd" d="M12 4H30L40 14V42A2 2 0 0 1 38 44H12A2 2 0 0 1 10 42V6A2 2 0 0 1 12 4ZM30 7.5V14H36.5ZM16 21H32V23.5H16ZM16 27H32V29.5H16ZM16 33H26V35.5H16Z"/></svg>DocuMind</span></header>
+<main>
+  <div class="card signin">
+    <h2 class="flush">Sign in</h2>
+    <form id="form">
+      <label>Username <input id="username" name="username" autocomplete="username" required maxlength="64"></label>
+      <label>Password <input id="password" name="password" type="password" autocomplete="current-password" required maxlength="1024"></label>
+      <button type="submit">Sign in</button>
+      <p id="msg" class="message" role="status"></p>
+    </form>
+  </div>
+</main>
+<script src="/static/login.js"></script>
+</body>
+</html>

@@ -1,0 +1,94 @@
+[project]
+name = "documind"
+version = "0.1.0"
+description = "Local-first document intelligence for invoices, receipts and purchase orders, with evidence for every extracted field."
+readme = "README.md"
+license = "Apache-2.0"
+requires-python = ">=3.12"
+dependencies = [
+    "alembic>=1.20",
+    "argon2-cffi>=25.1",
+    "fastapi>=0.120",
+    "numpy>=2.5.4",
+    # The second OCR engine, a voter beside Tesseract by default (E25). PP-OCR models in ONNX,
+    # shipped inside the rapidocr wheel: nothing is downloaded at run time.
+    "onnxruntime>=1.20",
+    # Image processing (blur, contrast, thresholding). The headless build has no GUI libraries;
+    # its wheel bundles FFmpeg (LGPL), which ADR-0019 allows as an unmodified library.
+    "opencv-python-headless>=5.0",
+    "pillow>=13.0",
+    # PDF text layer and rendering (ADR-0004).
+    "procrastinate>=3.10",
+    "psycopg[binary]>=3.3",
+    "pypdfium2>=5.14",
+    "python-multipart>=0.0.20",
+    "rapidocr>=3.10",
+    "sqlalchemy>=2.1",
+    "uvicorn>=0.38",
+]
+
+[dependency-groups]
+dev = [
+    "cyclonedx-bom>=7.0",
+    "httpx>=0.28",
+    "jsonschema>=4.23",
+    "pip-audit>=2.9",
+    "pyarrow>=20",
+    "pytest>=9.1",
+    "ruff>=0.17",
+    "tokenizers>=0.22",  # the `tagger` extra, for its tests
+]
+
+# Phase 5 (docs/PHASE5_KIT.md): fine-tuning, never in the default install or the image.
+#   GPU laptop:  uv sync --extra train --extra cu128
+#   CPU smoke:   uv sync --extra train --extra cpu
+[project.optional-dependencies]
+# A trained tagger's tokenizer, without PyTorch: the tagger runs on ONNX Runtime (ADR-0061). Only
+# where DOCUMIND_TAGGER is set (ADR-0076): uv sync --extra tagger
+tagger = ["tokenizers>=0.22"]
+train = [
+    "transformers>=4.57",
+    "safetensors>=0.6",
+    "onnx>=1.20",  # scripts/export_onnx.py: torch.onnx.export needs it (ADR-0061)
+]
+cpu = ["torch>=2.9"]
+cu128 = ["torch>=2.9"]
+
+[tool.uv]
+conflicts = [[{ extra = "cpu" }, { extra = "cu128" }]]
+
+[tool.uv.sources]
+torch = [
+    { index = "pytorch-cpu", extra = "cpu" },
+    { index = "pytorch-cu128", extra = "cu128" },
+]
+
+[[tool.uv.index]]
+name = "pytorch-cpu"
+url = "https://download.pytorch.org/whl/cpu"
+explicit = true
+
+[[tool.uv.index]]
+name = "pytorch-cu128"
+url = "https://download.pytorch.org/whl/cu128"
+explicit = true
+
+[build-system]
+requires = ["uv_build>=0.13.4,<0.14"]
+build-backend = "uv_build"
+
+[tool.ruff]
+line-length = 100
+target-version = "py312"
+
+[tool.ruff.lint]
+select = ["E", "W", "F", "I", "B", "UP"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-ra --strict-markers --import-mode=importlib"
+markers = [
+    "engine: needs a real OCR engine (Tesseract installed natively, or the Docker image)",
+    "db: needs the Compose PostgreSQL on 127.0.0.1:55432 (uses its own documind_test database)",
+    "sandbox: starts parser child processes (a few seconds each on Windows)",
+]

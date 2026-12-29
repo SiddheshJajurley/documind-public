@@ -1,0 +1,36 @@
+name: Security scan
+
+# Audit finding F-19: a CVE published after the last lock change (opentelemetry-api 1.45.1,
+# CVE-2026-126360) went unnoticed because dependencies were scanned only when the lock changed.
+# This runs every week, and by hand, against the locked dependencies. It does not deploy.
+
+on:
+  schedule:
+    - cron: "0 6 * * 1"  # Mondays 06:00 UTC
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  pip-audit:
+    name: Locked dependencies (pip-audit)
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version-file: .python-version
+
+      - name: Install uv
+        uses: astral-sh/setup-uv@v6
+
+      - name: Install the locked runtime and development dependencies
+        run: uv sync --locked --group dev
+
+      - name: Audit them (fails on any known vulnerability)
+        run: uv run pip-audit --skip-editable --progress-spinner off

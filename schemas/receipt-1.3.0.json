@@ -1,0 +1,1940 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "$id": "https://documind.local/schemas/receipt-1.3.0.json",
+ "title": "DocuMind receipt/1.3.0",
+ "type": "object",
+ "properties": {
+  "schema_id": {
+   "const": "receipt/1.3.0"
+  },
+  "document_type": {
+   "type": "object",
+   "properties": {
+    "kind": {
+     "enum": [
+      "receipt"
+     ]
+    },
+    "invoice_points": {
+     "type": "integer"
+    },
+    "receipt_points": {
+     "type": "integer"
+    },
+    "signals": {
+     "type": "array",
+     "items": {
+      "type": "string"
+     }
+    },
+    "other_title": {
+     "anyOf": [
+      {
+       "type": "null"
+      },
+      {
+       "type": "string"
+      }
+     ]
+    }
+   },
+   "required": [
+    "kind",
+    "invoice_points",
+    "receipt_points",
+    "signals",
+    "other_title"
+   ],
+   "additionalProperties": false
+  },
+  "decision": {
+   "type": "object",
+   "properties": {
+    "action": {
+     "enum": [
+      "accept",
+      "human_review",
+      "retake_photo"
+     ]
+    },
+    "reasons": {
+     "type": "array",
+     "items": {
+      "type": "string"
+     }
+    }
+   },
+   "required": [
+    "action",
+    "reasons"
+   ],
+   "additionalProperties": false
+  },
+  "fields": {
+   "type": "object",
+   "properties": {
+    "supplier_name": {
+     "$ref": "#/$defs/field_supplier_name"
+    },
+    "document_number": {
+     "$ref": "#/$defs/field_document_number"
+    },
+    "date": {
+     "$ref": "#/$defs/field_date"
+    },
+    "due_date": {
+     "$ref": "#/$defs/field_due_date"
+    },
+    "currency": {
+     "$ref": "#/$defs/field_currency"
+    },
+    "subtotal": {
+     "$ref": "#/$defs/field_subtotal"
+    },
+    "tax": {
+     "$ref": "#/$defs/field_tax"
+    },
+    "total": {
+     "$ref": "#/$defs/field_total"
+    },
+    "amount_paid": {
+     "$ref": "#/$defs/field_amount_paid"
+    }
+   },
+   "required": [
+    "supplier_name",
+    "document_number",
+    "date",
+    "due_date",
+    "currency",
+    "subtotal",
+    "tax",
+    "total",
+    "amount_paid"
+   ],
+   "additionalProperties": false
+  },
+  "llm": {
+   "anyOf": [
+    {
+     "type": "null"
+    },
+    {
+     "type": "object"
+    }
+   ]
+  },
+  "tagger": {
+   "anyOf": [
+    {
+     "type": "null"
+    },
+    {
+     "type": "object"
+    }
+   ]
+  },
+  "adjustments": {
+   "type": "array",
+   "items": {
+    "type": "object",
+    "properties": {
+     "label": {
+      "type": "string"
+     },
+     "amount": {
+      "type": "string",
+      "pattern": "^-?\\d+(\\.\\d+)?$"
+     }
+    },
+    "required": [
+     "label",
+     "amount"
+    ],
+    "additionalProperties": false
+   }
+  },
+  "tax_included": {
+   "anyOf": [
+    {
+     "type": "null"
+    },
+    {
+     "type": "boolean"
+    }
+   ]
+  },
+  "currency": {
+   "anyOf": [
+    {
+     "type": "null"
+    },
+    {
+     "type": "string"
+    }
+   ]
+  },
+  "line_items_status": {
+   "enum": [
+    "verified",
+    "unverified",
+    "absent"
+   ]
+  },
+  "item_reread": {
+   "anyOf": [
+    {
+     "type": "null"
+    },
+    {
+     "type": "object"
+    }
+   ]
+  },
+  "line_items": {
+   "type": "array",
+   "items": {
+    "type": "object",
+    "properties": {
+     "line": {
+      "type": "integer",
+      "minimum": 0
+     },
+     "description": {
+      "type": "string"
+     },
+     "quantity": {
+      "anyOf": [
+       {
+        "type": "null"
+       },
+       {
+        "type": "string",
+        "pattern": "^-?\\d+(\\.\\d+)?$"
+       }
+      ]
+     },
+     "unit_price": {
+      "anyOf": [
+       {
+        "type": "null"
+       },
+       {
+        "type": "string",
+        "pattern": "^-?\\d+(\\.\\d+)?$"
+       }
+      ]
+     },
+     "amount": {
+      "anyOf": [
+       {
+        "type": "null"
+       },
+       {
+        "type": "string",
+        "pattern": "^-?\\d+(\\.\\d+)?$"
+       }
+      ]
+     },
+     "quantity_inferred": {
+      "type": "boolean"
+     },
+     "notes": {
+      "type": "array",
+      "items": {
+       "type": "string"
+      }
+     },
+     "evidence": {
+      "type": "array",
+      "items": {
+       "$ref": "#/$defs/evidence"
+      }
+     }
+    },
+    "required": [
+     "line",
+     "description",
+     "quantity",
+     "unit_price",
+     "amount",
+     "quantity_inferred",
+     "notes",
+     "evidence"
+    ],
+    "additionalProperties": false
+   }
+  },
+  "validation": {
+   "type": "array",
+   "items": {
+    "type": "object",
+    "properties": {
+     "rule": {
+      "type": "string",
+      "pattern": "^R-[A-Z]+-\\d{3}$"
+     },
+     "outcome": {
+      "enum": [
+       "pass",
+       "fail",
+       "unable_to_evaluate",
+       "not_applicable"
+      ]
+     },
+     "severity": {
+      "enum": [
+       "error",
+       "warning"
+      ]
+     },
+     "fields": {
+      "type": "array",
+      "items": {
+       "type": "string"
+      }
+     },
+     "message": {
+      "type": "string"
+     },
+     "observed": {
+      "anyOf": [
+       {
+        "type": "null"
+       },
+       {
+        "type": "string"
+       }
+      ]
+     },
+     "expected": {
+      "anyOf": [
+       {
+        "type": "null"
+       },
+       {
+        "type": "string"
+       }
+      ]
+     }
+    },
+    "required": [
+     "rule",
+     "outcome",
+     "severity",
+     "fields",
+     "message",
+     "observed",
+     "expected"
+    ],
+    "additionalProperties": false
+   }
+  },
+  "settings": {
+   "type": "object",
+   "properties": {
+    "date_order": {
+     "anyOf": [
+      {
+       "type": "null"
+      },
+      {
+       "enum": [
+        "DMY",
+        "MDY"
+       ]
+      }
+     ]
+    },
+    "tolerance": {
+     "type": "string",
+     "pattern": "^-?\\d+(\\.\\d+)?$"
+    }
+   },
+   "required": [
+    "date_order",
+    "tolerance"
+   ],
+   "additionalProperties": false
+  },
+  "source": {
+   "type": "object",
+   "properties": {
+    "file": {
+     "anyOf": [
+      {
+       "type": "null"
+      },
+      {
+       "type": "string"
+      }
+     ]
+    },
+    "sha256": {
+     "type": "string",
+     "pattern": "^[0-9a-f]{64}$"
+    },
+    "path": {
+     "enum": [
+      "text_layer",
+      "scan_ocr",
+      "photo",
+      "mixed"
+     ]
+    },
+    "pages": {
+     "type": "integer",
+     "minimum": 1
+    },
+    "pages_ignored": {
+     "type": "integer",
+     "minimum": 0
+    },
+    "ocr": {
+     "anyOf": [
+      {
+       "type": "null"
+      },
+      {
+       "type": "string"
+      }
+     ]
+    },
+    "text_layer_check": {
+     "anyOf": [
+      {
+       "type": "null"
+      },
+      {
+       "type": "object"
+      }
+     ]
+    },
+    "page_from": {
+     "type": "integer",
+     "minimum": 1
+    },
+    "page_to": {
+     "type": "integer",
+     "minimum": 1
+    },
+    "part": {
+     "type": "integer",
+     "minimum": 0
+    },
+    "parts": {
+     "type": "integer",
+     "minimum": 1
+    }
+   },
+   "required": [
+    "file",
+    "sha256",
+    "path",
+    "pages",
+    "pages_ignored",
+    "ocr",
+    "text_layer_check"
+   ],
+   "additionalProperties": false
+  },
+  "readability": {
+   "type": "object",
+   "properties": {
+    "action": {
+     "enum": [
+      "accept",
+      "human_review",
+      "retake_photo"
+     ]
+    },
+    "reasons": {
+     "type": "array",
+     "items": {
+      "type": "string"
+     }
+    },
+    "text_height_px": {
+     "anyOf": [
+      {
+       "type": "null"
+      },
+      {
+       "type": "number"
+      }
+     ]
+    },
+    "uncertain_examples": {
+     "type": "array"
+    }
+   },
+   "required": [
+    "action",
+    "reasons",
+    "text_height_px",
+    "uncertain_examples"
+   ],
+   "additionalProperties": false
+  },
+  "words": {
+   "type": "array",
+   "items": {
+    "type": "object",
+    "properties": {
+     "text": {
+      "type": "string"
+     },
+     "bbox": {
+      "$ref": "#/$defs/box"
+     },
+     "ocr_agreement": {
+      "type": "number",
+      "minimum": 0,
+      "maximum": 1
+     },
+     "read_by": {
+      "type": "string"
+     }
+    },
+    "required": [
+     "text",
+     "bbox",
+     "ocr_agreement",
+     "read_by"
+    ],
+    "additionalProperties": false
+   }
+  }
+ },
+ "required": [
+  "schema_id",
+  "document_type",
+  "decision",
+  "fields",
+  "llm",
+  "tax_included",
+  "currency",
+  "line_items_status",
+  "item_reread",
+  "line_items",
+  "validation",
+  "settings",
+  "source",
+  "words"
+ ],
+ "additionalProperties": false,
+ "$defs": {
+  "box": {
+   "type": "object",
+   "properties": {
+    "x0": {
+     "type": "number"
+    },
+    "y0": {
+     "type": "number"
+    },
+    "x1": {
+     "type": "number"
+    },
+    "y1": {
+     "type": "number"
+    }
+   },
+   "required": [
+    "x0",
+    "y0",
+    "x1",
+    "y1"
+   ],
+   "additionalProperties": false
+  },
+  "evidence": {
+   "type": "object",
+   "properties": {
+    "role": {
+     "type": "string"
+    },
+    "text": {
+     "type": "string"
+    },
+    "bbox": {
+     "$ref": "#/$defs/box"
+    },
+    "ocr_agreement": {
+     "type": "number",
+     "minimum": 0,
+     "maximum": 1
+    },
+    "read_by": {
+     "type": "string"
+    }
+   },
+   "required": [
+    "role",
+    "text",
+    "bbox",
+    "ocr_agreement",
+    "read_by"
+   ],
+   "additionalProperties": false
+  },
+  "candidate": {
+   "type": "object",
+   "properties": {
+    "value": {},
+    "raw_text": {
+     "type": "string"
+    },
+    "label": {
+     "type": "string"
+    },
+    "rule": {
+     "type": "string"
+    },
+    "notes": {
+     "type": "array",
+     "items": {
+      "type": "string"
+     }
+    },
+    "readings": {
+     "type": "array"
+    },
+    "evidence": {
+     "type": "array",
+     "items": {
+      "$ref": "#/$defs/evidence"
+     }
+    }
+   },
+   "required": [
+    "value",
+    "raw_text",
+    "label",
+    "rule",
+    "notes",
+    "readings",
+    "evidence"
+   ],
+   "additionalProperties": false
+  },
+  "field_supplier_name": {
+   "type": "object",
+   "properties": {
+    "value": {
+     "anyOf": [
+      {
+       "type": "null"
+      },
+      {
+       "type": "string",
+       "minLength": 1
+      }
+     ]
+    },
+    "status": {
+     "enum": [
+      "extracted",
+      "inferred",
+      "missing",
+      "conflict"
+     ]
+    },
+    "raw_text": {
+     "anyOf": [
+      {
+       "type": "null"
+      },
+      {
+       "type": "string"
+      }
+     ]
+    },
+    "evidence": {
+     "type": "array",
+     "items": {
+      "$ref": "#/$defs/evidence"
+     }
+    },
+    "resolution": {
+     "anyOf": [
+      {
+       "type": "null"
+      },
+      {
+       "type": "string"
+      }
+     ]
+    },
+    "derived_from": {
+     "type": "array",
+     "items": {
+      "type": "string"
+     }
+    },
+    "rate": {
+     "anyOf": [
+      {
+       "type": "null"
+      },
+      {
+       "type": "string",
+       "pattern": "^-?\\d+(\\.\\d+)?$"
+      }
+     ]
+    },
+    "notes": {
+     "type": "array",
+     "items": {
+      "type": "string"
+     }
+    },
+    "candidates": {
+     "type": "array",
+     "items": {
+      "$ref": "#/$defs/candidate"
+     }
+    },
+    "confirmed_by": {
+     "type": "array",
+     "items": {
+      "type": "string"
+     }
+    },
+    "confidence": {
+     "anyOf": [
+      {
+       "type": "null"
+      },
+      {
+       "type": "number",
+       "minimum": 0,
+       "maximum": 1
+      }
+     ]
+    },
+    "review": {
+     "type": "object",
+     "properties": {
+      "required": {
+       "type": "boolean"
+      },
+      "reasons": {
+       "type": "array",
+       "items": {
+        "type": "string"
+       }
+      }
+     },
+     "required": [
+      "required",
+      "reasons"
+     ],
+     "additionalProperties": false
+    }
+   },
+   "required": [
+    "value",
+    "status",
+    "raw_text",
+    "evidence",
+    "resolution",
+    "derived_from",
+    "rate",
+    "notes",
+    "candidates",
+    "confirmed_by",
+    "confidence",
+    "review"
+   ],
+   "additionalProperties": false
+  },
+  "field_document_number": {
+   "type": "object",
+   "properties": {
+    "value": {
+     "anyOf": [
+      {
+       "type": "null"
+      },
+      {
+       "type": "string",
+       "minLength": 1
+      }
+     ]
+    },
+    "status": {
+     "enum": [
+      "extracted",
+      "inferred",
+      "missing",
+      "conflict"
+     ]
+    },
+    "raw_text": {
+     "anyOf": [
+      {
+       "type": "null"
+      },
+      {
+       "type": "string"
+      }
+     ]
+    },
+    "evidence": {
+     "type": "array",
+     "items": {
+      "$ref": "#/$defs/evidence"
+     }
+    },
+    "resolution": {
+     "anyOf": [
+      {
+       "type": "null"
+      },
+      {
+       "type": "string"
+      }
+     ]
+    },
+    "derived_from": {
+     "type": "array",
+     "items": {
+      "type": "string"
+     }
+    },
+    "rate": {
+     "anyOf": [
+      {
+       "type": "null"
+      },
+      {
+       "type": "string",
+       "pattern": "^-?\\d+(\\.\\d+)?$"
+      }
+     ]
+    },
+    "notes": {
+     "type": "array",
+     "items": {
+      "type": "string"
+     }
+    },
+    "candidates": {
+     "type": "array",
+     "items": {
+      "$ref": "#/$defs/candidate"
+     }
+    },
+    "confirmed_by": {
+     "type": "array",
+     "items": {
+      "type": "string"
+     }
+    },
+    "confidence": {
+     "anyOf": [
+      {
+       "type": "null"
+      },
+      {
+       "type": "number",
+       "minimum": 0,
+       "maximum": 1
+      }
+     ]
+    },
+    "review": {
+     "type": "object",
+     "properties": {
+      "required": {
+       "type": "boolean"
+      },
+      "reasons": {
+       "type": "array",
+       "items": {
+        "type": "string"
+       }
+      }
+     },
+     "required": [
+      "required",
+      "reasons"
+     ],
+     "additionalProperties": false
+    }
+   },
+   "required": [
+    "value",
+    "status",
+    "raw_text",
+    "evidence",
+    "resolution",
+    "derived_from",
+    "rate",
+    "notes",
+    "candidates",
+    "confirmed_by",
+    "confidence",
+    "review"
+   ],
+   "additionalProperties": false
+  },
+  "field_date": {
+   "type": "object",
+   "properties": {
+    "value": {
+     "anyOf": [
+      {
+       "type": "null"
+      },
+      {
+       "type": "string",
+       "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+      }
+     ]
+    },
+    "status": {
+     "enum": [
+      "extracted",
+      "inferred",
+      "missing",
+      "conflict"
+     ]
+    },
+    "raw_text": {
+     "anyOf": [
+      {
+       "type": "null"
+      },
+      {
+       "type": "string"
+      }
+     ]
+    },
+    "evidence": {
+     "type": "array",
+     "items": {
+      "$ref": "#/$defs/evidence"
+     }
+    },
+    "resolution": {
+     "anyOf": [
+      {
+       "type": "null"
+      },
+      {
+       "type": "string"
+      }
+     ]
+    },
+    "derived_from": {
+     "type": "array",
+     "items": {
+      "type": "string"
+     }
+    },
+    "rate": {
+     "anyOf": [
+      {
+       "type": "null"
+      },
+      {
+       "type": "string",
+       "pattern": "^-?\\d+(\\.\\d+)?$"
+      }
+     ]
+    },
+    "notes": {
+     "type": "array",
+     "items": {
+      "type": "string"
+     }
+    },
+    "candidates": {
+     "type": "array",
+     "items": {
+      "$ref": "#/$defs/candidate"
+     }
+    },
+    "confirmed_by": {
+     "type": "array",
+     "items": {
+      "type": "string"
+     }
+    },
+    "confidence": {
+     "anyOf": [
+      {
+       "type": "null"
+      },
+      {
+       "type": "number",
+       "minimum": 0,
+       "maximum": 1
+      }
+     ]
+    },
+    "review": {
+     "type": "object",
+     "properties": {
+      "required": {
+       "type": "boolean"
+      },
+      "reasons": {
+       "type": "array",
+       "items": {
+        "type": "string"
+       }
+      }
+     },
+     "required": [
+      "required",
+      "reasons"
+     ],
+     "additionalProperties": false
+    }
+   },
+   "required": [
+    "value",
+    "status",
+    "raw_text",
+    "evidence",
+    "resolution",
+    "derived_from",
+    "rate",
+    "notes",
+    "candidates",
+    "confirmed_by",
+    "confidence",
+    "review"
+   ],
+   "additionalProperties": false
+  },
+  "field_due_date": {
+   "type": "object",
+   "properties": {
+    "value": {
+     "anyOf": [
+      {
+       "type": "null"
+      },
+      {
+       "type": "string",
+       "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+      }
+     ]
+    },
+    "status": {
+     "enum": [
+      "extracted",
+      "inferred",
+      "missing",
+      "conflict"
+     ]
+    },
+    "raw_text": {
+     "anyOf": [
+      {
+       "type": "null"
+      },
+      {
+       "type": "string"
+      }
+     ]
+    },
+    "evidence": {
+     "type": "array",
+     "items": {
+      "$ref": "#/$defs/evidence"
+     }
+    },
+    "resolution": {
+     "anyOf": [
+      {
+       "type": "null"
+      },
+      {
+       "type": "string"
+      }
+     ]
+    },
+    "derived_from": {
+     "type": "array",
+     "items": {
+      "type": "string"
+     }
+    },
+    "rate": {
+     "anyOf": [
+      {
+       "type": "null"
+      },
+      {
+       "type": "string",
+       "pattern": "^-?\\d+(\\.\\d+)?$"
+      }
+     ]
+    },
+    "notes": {
+     "type": "array",
+     "items": {
+      "type": "string"
+     }
+    },
+    "candidates": {
+     "type": "array",
+     "items": {
+      "$ref": "#/$defs/candidate"
+     }
+    },
+    "confirmed_by": {
+     "type": "array",
+     "items": {
+      "type": "string"
+     }
+    },
+    "confidence": {
+     "anyOf": [
+      {
+       "type": "null"
+      },
+      {
+       "type": "number",
+       "minimum": 0,
+       "maximum": 1
+      }
+     ]
+    },
+    "review": {
+     "type": "object",
+     "properties": {
+      "required": {
+       "type": "boolean"
+      },
+      "reasons": {
+       "type": "array",
+       "items": {
+        "type": "string"
+       }
+      }
+     },
+     "required": [
+      "required",
+      "reasons"
+     ],
+     "additionalProperties": false
+    }
+   },
+   "required": [
+    "value",
+    "status",
+    "raw_text",
+    "evidence",
+    "resolution",
+    "derived_from",
+    "rate",
+    "notes",
+    "candidates",
+    "confirmed_by",
+    "confidence",
+    "review"
+   ],
+   "additionalProperties": false
+  },
+  "field_currency": {
+   "type": "object",
+   "properties": {
+    "value": {
+     "anyOf": [
+      {
+       "type": "null"
+      },
+      {
+       "type": "string",
+       "pattern": "^[A-Z]{3}$"
+      }
+     ]
+    },
+    "status": {
+     "enum": [
+      "extracted",
+      "inferred",
+      "missing",
+      "conflict"
+     ]
+    },
+    "raw_text": {
+     "anyOf": [
+      {
+       "type": "null"
+      },
+      {
+       "type": "string"
+      }
+     ]
+    },
+    "evidence": {
+     "type": "array",
+     "items": {
+      "$ref": "#/$defs/evidence"
+     }
+    },
+    "resolution": {
+     "anyOf": [
+      {
+       "type": "null"
+      },
+      {
+       "type": "string"
+      }
+     ]
+    },
+    "derived_from": {
+     "type": "array",
+     "items": {
+      "type": "string"
+     }
+    },
+    "rate": {
+     "anyOf": [
+      {
+       "type": "null"
+      },
+      {
+       "type": "string",
+       "pattern": "^-?\\d+(\\.\\d+)?$"
+      }
+     ]
+    },
+    "notes": {
+     "type": "array",
+     "items": {
+      "type": "string"
+     }
+    },
+    "candidates": {
+     "type": "array",
+     "items": {
+      "$ref": "#/$defs/candidate"
+     }
+    },
+    "confirmed_by": {
+     "type": "array",
+     "items": {
+      "type": "string"
+     }
+    },
+    "confidence": {
+     "anyOf": [
+      {
+       "type": "null"
+      },
+      {
+       "type": "number",
+       "minimum": 0,
+       "maximum": 1
+      }
+     ]
+    },
+    "review": {
+     "type": "object",
+     "properties": {
+      "required": {
+       "type": "boolean"
+      },
+      "reasons": {
+       "type": "array",
+       "items": {
+        "type": "string"
+       }
+      }
+     },
+     "required": [
+      "required",
+      "reasons"
+     ],
+     "additionalProperties": false
+    }
+   },
+   "required": [
+    "value",
+    "status",
+    "raw_text",
+    "evidence",
+    "resolution",
+    "derived_from",
+    "rate",
+    "notes",
+    "candidates",
+    "confirmed_by",
+    "confidence",
+    "review"
+   ],
+   "additionalProperties": false
+  },
+  "field_subtotal": {
+   "type": "object",
+   "properties": {
+    "value": {
+     "anyOf": [
+      {
+       "type": "null"
+      },
+      {
+       "type": "string",
+       "pattern": "^-?\\d+(\\.\\d+)?$"
+      }
+     ]
+    },
+    "status": {
+     "enum": [
+      "extracted",
+      "inferred",
+      "missing",
+      "conflict"
+     ]
+    },
+    "raw_text": {
+     "anyOf": [
+      {
+       "type": "null"
+      },
+      {
+       "type": "string"
+      }
+     ]
+    },
+    "evidence": {
+     "type": "array",
+     "items": {
+      "$ref": "#/$defs/evidence"
+     }
+    },
+    "resolution": {
+     "anyOf": [
+      {
+       "type": "null"
+      },
+      {
+       "type": "string"
+      }
+     ]
+    },
+    "derived_from": {
+     "type": "array",
+     "items": {
+      "type": "string"
+     }
+    },
+    "rate": {
+     "anyOf": [
+      {
+       "type": "null"
+      },
+      {
+       "type": "string",
+       "pattern": "^-?\\d+(\\.\\d+)?$"
+      }
+     ]
+    },
+    "notes": {
+     "type": "array",
+     "items": {
+      "type": "string"
+     }
+    },
+    "candidates": {
+     "type": "array",
+     "items": {
+      "$ref": "#/$defs/candidate"
+     }
+    },
+    "confirmed_by": {
+     "type": "array",
+     "items": {
+      "type": "string"
+     }
+    },
+    "confidence": {
+     "anyOf": [
+      {
+       "type": "null"
+      },
+      {
+       "type": "number",
+       "minimum": 0,
+       "maximum": 1
+      }
+     ]
+    },
+    "review": {
+     "type": "object",
+     "properties": {
+      "required": {
+       "type": "boolean"
+      },
+      "reasons": {
+       "type": "array",
+       "items": {
+        "type": "string"
+       }
+      }
+     },
+     "required": [
+      "required",
+      "reasons"
+     ],
+     "additionalProperties": false
+    }
+   },
+   "required": [
+    "value",
+    "status",
+    "raw_text",
+    "evidence",
+    "resolution",
+    "derived_from",
+    "rate",
+    "notes",
+    "candidates",
+    "confirmed_by",
+    "confidence",
+    "review"
+   ],
+   "additionalProperties": false
+  },
+  "field_tax": {
+   "type": "object",
+   "properties": {
+    "value": {
+     "anyOf": [
+      {
+       "type": "null"
+      },
+      {
+       "type": "string",
+       "pattern": "^-?\\d+(\\.\\d+)?$"
+      }
+     ]
+    },
+    "status": {
+     "enum": [
+      "extracted",
+      "inferred",
+      "missing",
+      "conflict"
+     ]
+    },
+    "raw_text": {
+     "anyOf": [
+      {
+       "type": "null"
+      },
+      {
+       "type": "string"
+      }
+     ]
+    },
+    "evidence": {
+     "type": "array",
+     "items": {
+      "$ref": "#/$defs/evidence"
+     }
+    },
+    "resolution": {
+     "anyOf": [
+      {
+       "type": "null"
+      },
+      {
+       "type": "string"
+      }
+     ]
+    },
+    "derived_from": {
+     "type": "array",
+     "items": {
+      "type": "string"
+     }
+    },
+    "rate": {
+     "anyOf": [
+      {
+       "type": "null"
+      },
+      {
+       "type": "string",
+       "pattern": "^-?\\d+(\\.\\d+)?$"
+      }
+     ]
+    },
+    "notes": {
+     "type": "array",
+     "items": {
+      "type": "string"
+     }
+    },
+    "candidates": {
+     "type": "array",
+     "items": {
+      "$ref": "#/$defs/candidate"
+     }
+    },
+    "confirmed_by": {
+     "type": "array",
+     "items": {
+      "type": "string"
+     }
+    },
+    "confidence": {
+     "anyOf": [
+      {
+       "type": "null"
+      },
+      {
+       "type": "number",
+       "minimum": 0,
+       "maximum": 1
+      }
+     ]
+    },
+    "review": {
+     "type": "object",
+     "properties": {
+      "required": {
+       "type": "boolean"
+      },
+      "reasons": {
+       "type": "array",
+       "items": {
+        "type": "string"
+       }
+      }
+     },
+     "required": [
+      "required",
+      "reasons"
+     ],
+     "additionalProperties": false
+    }
+   },
+   "required": [
+    "value",
+    "status",
+    "raw_text",
+    "evidence",
+    "resolution",
+    "derived_from",
+    "rate",
+    "notes",
+    "candidates",
+    "confirmed_by",
+    "confidence",
+    "review"
+   ],
+   "additionalProperties": false
+  },
+  "field_total": {
+   "type": "object",
+   "properties": {
+    "value": {
+     "anyOf": [
+      {
+       "type": "null"
+      },
+      {
+       "type": "string",
+       "pattern": "^-?\\d+(\\.\\d+)?$"
+      }
+     ]
+    },
+    "status": {
+     "enum": [
+      "extracted",
+      "inferred",
+      "missing",
+      "conflict"
+     ]
+    },
+    "raw_text": {
+     "anyOf": [
+      {
+       "type": "null"
+      },
+      {
+       "type": "string"
+      }
+     ]
+    },
+    "evidence": {
+     "type": "array",
+     "items": {
+      "$ref": "#/$defs/evidence"
+     }
+    },
+    "resolution": {
+     "anyOf": [
+      {
+       "type": "null"
+      },
+      {
+       "type": "string"
+      }
+     ]
+    },
+    "derived_from": {
+     "type": "array",
+     "items": {
+      "type": "string"
+     }
+    },
+    "rate": {
+     "anyOf": [
+      {
+       "type": "null"
+      },
+      {
+       "type": "string",
+       "pattern": "^-?\\d+(\\.\\d+)?$"
+      }
+     ]
+    },
+    "notes": {
+     "type": "array",
+     "items": {
+      "type": "string"
+     }
+    },
+    "candidates": {
+     "type": "array",
+     "items": {
+      "$ref": "#/$defs/candidate"
+     }
+    },
+    "confirmed_by": {
+     "type": "array",
+     "items": {
+      "type": "string"
+     }
+    },
+    "confidence": {
+     "anyOf": [
+      {
+       "type": "null"
+      },
+      {
+       "type": "number",
+       "minimum": 0,
+       "maximum": 1
+      }
+     ]
+    },
+    "review": {
+     "type": "object",
+     "properties": {
+      "required": {
+       "type": "boolean"
+      },
+      "reasons": {
+       "type": "array",
+       "items": {
+        "type": "string"
+       }
+      }
+     },
+     "required": [
+      "required",
+      "reasons"
+     ],
+     "additionalProperties": false
+    }
+   },
+   "required": [
+    "value",
+    "status",
+    "raw_text",
+    "evidence",
+    "resolution",
+    "derived_from",
+    "rate",
+    "notes",
+    "candidates",
+    "confirmed_by",
+    "confidence",
+    "review"
+   ],
+   "additionalProperties": false
+  },
+  "field_amount_paid": {
+   "type": "object",
+   "properties": {
+    "value": {
+     "anyOf": [
+      {
+       "type": "null"
+      },
+      {
+       "type": "string",
+       "pattern": "^-?\\d+(\\.\\d+)?$"
+      }
+     ]
+    },
+    "status": {
+     "enum": [
+      "extracted",
+      "inferred",
+      "missing",
+      "conflict"
+     ]
+    },
+    "raw_text": {
+     "anyOf": [
+      {
+       "type": "null"
+      },
+      {
+       "type": "string"
+      }
+     ]
+    },
+    "evidence": {
+     "type": "array",
+     "items": {
+      "$ref": "#/$defs/evidence"
+     }
+    },
+    "resolution": {
+     "anyOf": [
+      {
+       "type": "null"
+      },
+      {
+       "type": "string"
+      }
+     ]
+    },
+    "derived_from": {
+     "type": "array",
+     "items": {
+      "type": "string"
+     }
+    },
+    "rate": {
+     "anyOf": [
+      {
+       "type": "null"
+      },
+      {
+       "type": "string",
+       "pattern": "^-?\\d+(\\.\\d+)?$"
+      }
+     ]
+    },
+    "notes": {
+     "type": "array",
+     "items": {
+      "type": "string"
+     }
+    },
+    "candidates": {
+     "type": "array",
+     "items": {
+      "$ref": "#/$defs/candidate"
+     }
+    },
+    "confirmed_by": {
+     "type": "array",
+     "items": {
+      "type": "string"
+     }
+    },
+    "confidence": {
+     "anyOf": [
+      {
+       "type": "null"
+      },
+      {
+       "type": "number",
+       "minimum": 0,
+       "maximum": 1
+      }
+     ]
+    },
+    "review": {
+     "type": "object",
+     "properties": {
+      "required": {
+       "type": "boolean"
+      },
+      "reasons": {
+       "type": "array",
+       "items": {
+        "type": "string"
+       }
+      }
+     },
+     "required": [
+      "required",
+      "reasons"
+     ],
+     "additionalProperties": false
+    }
+   },
+   "required": [
+    "value",
+    "status",
+    "raw_text",
+    "evidence",
+    "resolution",
+    "derived_from",
+    "rate",
+    "notes",
+    "candidates",
+    "confirmed_by",
+    "confidence",
+    "review"
+   ],
+   "additionalProperties": false
+  }
+ },
+ "if": {
+  "properties": {
+   "decision": {
+    "properties": {
+     "action": {
+      "const": "accept"
+     }
+    }
+   }
+  }
+ },
+ "then": {
+  "properties": {
+   "fields": {
+    "properties": {
+     "supplier_name": {
+      "properties": {
+       "value": {},
+       "review": {
+        "properties": {
+         "reasons": {
+          "maxItems": 0
+         }
+        }
+       }
+      }
+     },
+     "document_number": {
+      "properties": {
+       "value": {
+        "not": {
+         "type": "null"
+        }
+       },
+       "review": {
+        "properties": {
+         "reasons": {
+          "maxItems": 0
+         }
+        }
+       }
+      }
+     },
+     "date": {
+      "properties": {
+       "value": {
+        "not": {
+         "type": "null"
+        }
+       },
+       "review": {
+        "properties": {
+         "reasons": {
+          "maxItems": 0
+         }
+        }
+       }
+      }
+     },
+     "due_date": {
+      "properties": {
+       "value": {},
+       "review": {
+        "properties": {
+         "reasons": {
+          "maxItems": 0
+         }
+        }
+       }
+      }
+     },
+     "currency": {
+      "properties": {
+       "value": {},
+       "review": {
+        "properties": {
+         "reasons": {
+          "maxItems": 0
+         }
+        }
+       }
+      }
+     },
+     "subtotal": {
+      "properties": {
+       "value": {},
+       "review": {
+        "properties": {
+         "reasons": {
+          "maxItems": 0
+         }
+        }
+       }
+      }
+     },
+     "tax": {
+      "properties": {
+       "value": {},
+       "review": {
+        "properties": {
+         "reasons": {
+          "maxItems": 0
+         }
+        }
+       }
+      }
+     },
+     "total": {
+      "properties": {
+       "value": {
+        "not": {
+         "type": "null"
+        }
+       },
+       "review": {
+        "properties": {
+         "reasons": {
+          "maxItems": 0
+         }
+        }
+       }
+      }
+     },
+     "amount_paid": {
+      "properties": {
+       "value": {},
+       "review": {
+        "properties": {
+         "reasons": {
+          "maxItems": 0
+         }
+        }
+       }
+      }
+     }
+    }
+   }
+  }
+ }
+}

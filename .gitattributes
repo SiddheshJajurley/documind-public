@@ -1,0 +1,8 @@
+# Files whose bytes matter on Linux or to a hash keep LF line endings in every checkout
+# (sprint 1, S2; ADR-0071). Windows checkouts default to CRLF (core.autocrlf=true): a shell
+# script mounted into a Linux container with CRLF breaks sh, and a manifest's hash would differ
+# between platforms.
+*.sh text eol=lf
+eval/manifests/*.jsonl text eol=lf
+eval/manifests/FROZEN text eol=lf
+docker/prod/Caddyfile text eol=lf

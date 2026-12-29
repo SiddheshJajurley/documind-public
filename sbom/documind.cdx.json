@@ -1,0 +1,2870 @@
+{
+ "components": [
+  {
+   "bom-ref": "Mako==1.4.3",
+   "description": "A super-fast templating language that borrows the best ideas from the existing templating languages.",
+   "externalReferences": [
+    {
+     "comment": "from packaging metadata Project-URL: Documentation",
+     "type": "documentation",
+     "url": "https://docs.makotemplates.org"
+    },
+    {
+     "comment": "from packaging metadata Project-URL: Issue Tracker",
+     "type": "issue-tracker",
+     "url": "https://github.com/sqlalchemy/mako"
+    },
+    {
+     "comment": "from packaging metadata Project-URL: Homepage",
+     "type": "website",
+     "url": "https://www.makotemplates.org/"
+    }
+   ],
+   "licenses": [
+    {
+     "license": {
+      "acknowledgement": "declared",
+      "id": "MIT"
+     }
+    }
+   ],
+   "name": "Mako",
+   "purl": "pkg:pypi/mako@1.4.3",
+   "type": "library",
+   "version": "1.4.3"
+  },
+  {
+   "bom-ref": "MarkupSafe==3.0.4",
+   "description": "Safely add untrusted strings to HTML/XML markup.",
+   "externalReferences": [
+    {
+     "comment": "from packaging metadata Project-URL: Chat",
+     "type": "chat",
+     "url": "https://discord.gg/pallets"
+    },
+    {
+     "comment": "from packaging metadata Project-URL: Documentation",
+     "type": "documentation",
+     "url": "https://markupsafe.palletsprojects.com/"
+    },
+    {
+     "comment": "from packaging metadata Project-URL: Source",
+     "type": "other",
+     "url": "https://github.com/pallets/markupsafe/"
+    },
+    {
+     "comment": "from packaging metadata Project-URL: Donate",
+     "type": "other",
+     "url": "https://palletsprojects.com/donate"
+    },
+    {
+     "comment": "from packaging metadata Project-URL: Changes",
+     "type": "release-notes",
+     "url": "https://markupsafe.palletsprojects.com/page/changes/"
+    }
+   ],
+   "licenses": [
+    {
+     "license": {
+      "acknowledgement": "declared",
+      "id": "BSD-3-Clause"
+     }
+    }
+   ],
+   "name": "MarkupSafe",
+   "purl": "pkg:pypi/markupsafe@3.0.4",
+   "type": "library",
+   "version": "3.0.4"
+  },
+  {
+   "bom-ref": "PyYAML==6.0.3",
+   "description": "YAML parser and emitter for Python",
+   "externalReferences": [
+    {
+     "comment": "from packaging metadata: Download-URL",
+     "type": "distribution",
+     "url": "https://pypi.org/project/PyYAML/"
+    },
+    {
+     "comment": "from packaging metadata Project-URL: Documentation",
+     "type": "documentation",
+     "url": "https://pyyaml.org/wiki/PyYAMLDocumentation"
+    },
+    {
+     "comment": "from packaging metadata Project-URL: Bug Tracker",
+     "type": "issue-tracker",
+     "url": "https://github.com/yaml/pyyaml/issues"
+    },
+    {
+     "comment": "from packaging metadata Project-URL: Mailing lists",
+     "type": "other",
+     "url": "http://lists.sourceforge.net/lists/listinfo/yaml-core"
+    },
+    {
+     "comment": "from packaging metadata Project-URL: Source Code",
+     "type": "other",
+     "url": "https://github.com/yaml/pyyaml"
+    },
+    {
+     "comment": "from packaging metadata Project-URL: CI",
+     "type": "other",
+     "url": "https://github.com/yaml/pyyaml/actions"
+    },
+    {
+     "comment": "from packaging metadata: Home-page",
+     "type": "website",
+     "url": "https://pyyaml.org/"
+    }
+   ],
+   "licenses": [
+    {
+     "license": {
+      "acknowledgement": "declared",
+      "id": "MIT"
+     }
+    }
+   ],
+   "name": "PyYAML",
+   "purl": "pkg:pypi/pyyaml@6.0.3",
+   "type": "library",
+   "version": "6.0.3"
+  },
+  {
+   "bom-ref": "SQLAlchemy==2.1.6",
+   "description": "Database Abstraction Library",
+   "externalReferences": [
+    {
+     "comment": "from packaging metadata Project-URL: Documentation",
+     "type": "documentation",
+     "url": "https://docs.sqlalchemy.org"
+    },
+    {
+     "comment": "from packaging metadata Project-URL: Issue Tracker",
+     "type": "issue-tracker",
+     "url": "https://github.com/sqlalchemy/sqlalchemy/issues"
+    },
+    {
+     "comment": "from packaging metadata Project-URL: Source Code",
+     "type": "other",
+     "url": "https://github.com/sqlalchemy/sqlalchemy"
+    },
+    {
+     "comment": "from packaging metadata Project-URL: Discussions",
+     "type": "other",
+     "url": "https://github.com/sqlalchemy/sqlalchemy/discussions"
+    },
+    {
+     "comment": "from packaging metadata Project-URL: Changelog",
+     "type": "release-notes",
+     "url": "https://docs.sqlalchemy.org/latest/changelog/index.html"
+    },
+    {
+     "comment": "from packaging metadata Project-URL: Homepage",
+     "type": "website",
+     "url": "https://www.sqlalchemy.org"
+    }
+   ],
+   "licenses": [
+    {
+     "license": {
+      "acknowledgement": "declared",
+      "id": "MIT"
+     }
+    }
+   ],
+   "name": "SQLAlchemy",
+   "purl": "pkg:pypi/sqlalchemy@2.1.6",
+   "type": "library",
+   "version": "2.1.6"
+  },
+  {
+   "bom-ref": "alembic==1.20.1",
+   "description": "A database migration tool for SQLAlchemy.",
+   "externalReferences": [
+    {
+     "comment": "from packaging metadata Project-URL: Documentation",
+     "type": "documentation",
+     "url": "https://alembic.sqlalchemy.org/en/latest/"
+    },
+    {
+     "comment": "from packaging metadata Project-URL: Issue Tracker",
+     "type": "issue-tracker",
+     "url": "https://github.com/sqlalchemy/alembic/issues/"
+    },
+    {
+     "comment": "from packaging metadata Project-URL: Source",
+     "type": "other",
+     "url": "https://github.com/sqlalchemy/alembic/"
+    },
+    {
+     "comment": "from packaging metadata Project-URL: Changelog",
+     "type": "release-notes",
+     "url": "https://alembic.sqlalchemy.org/en/latest/changelog.html"
+    },
+    {
+     "comment": "from packaging metadata Project-URL: Homepage",
+     "type": "website",
+     "url": "https://alembic.sqlalchemy.org"
+    }
+   ],
+   "licenses": [
+    {
+     "license": {
+      "acknowledgement": "declared",
+      "id": "MIT"
+     }
+    }
+   ],
+   "name": "alembic",
+   "purl": "pkg:pypi/alembic@1.20.1",
+   "type": "library",
+   "version": "1.20.1"
+  },
+  {
+   "bom-ref": "annotated-doc==0.0.5",
+   "description": "Document parameters, class attributes, return types, and variables inline, with Annotated.",
+   "externalReferences": [
+    {
+     "comment": "from packaging metadata Project-URL: Documentation",
+     "type": "documentation",
+     "url": "https://github.com/fastapi/annotated-doc"
+    },
+    {
+     "comment": "from packaging metadata Project-URL: Issues",
+     "type": "issue-tracker",
+     "url": "https://github.com/fastapi/annotated-doc/issues"
+    },
+    {
+     "comment": "from packaging metadata Project-URL: Changelog",
+     "type": "release-notes",
+     "url": "https://github.com/fastapi/annotated-doc/release-notes.md"
+    },
+    {
+     "comment": "from packaging metadata Project-URL: Repository",
+     "type": "vcs",
+     "url": "https://github.com/fastapi/annotated-doc"
+    },
+    {
+     "comment": "from packaging metadata Project-URL: Homepage",
+     "type": "website",
+     "url": "https://github.com/fastapi/annotated-doc"
+    }
+   ],
+   "licenses": [
+    {
+     "license": {
+      "acknowledgement": "declared",
+      "id": "MIT"
+     }
+    }
+   ],
+   "name": "annotated-doc",
+   "purl": "pkg:pypi/annotated-doc@0.0.5",
+   "type": "library",
+   "version": "0.0.5"
+  },
+  {
+   "bom-ref": "annotated-types==0.8.0",
+   "description": "Reusable constraint types to use with typing.Annotated",
+   "externalReferences": [
+    {
+     "comment": "from packaging metadata Project-URL: Source",
+     "type": "other",
+     "url": "https://github.com/annotated-types/annotated-types"
+    },
+    {
+     "comment": "from packaging metadata Project-URL: Changelog",
+     "type": "release-notes",
+     "url": "https://github.com/annotated-types/annotated-types/releases"
+    },
+    {
+     "comment": "from packaging metadata Project-URL: Homepage",
+     "type": "website",
+     "url": "https://github.com/annotated-types/annotated-types"
+    }
+   ],
+   "licenses": [
+    {
+     "license": {
+      "acknowledgement": "declared",
+      "id": "MIT"
+     }
+    }
+   ],
+   "name": "annotated-types",
+   "purl": "pkg:pypi/annotated-types@0.8.0",
+   "type": "library",
+   "version": "0.8.0"
+  },
+  {
+   "bom-ref": "anyio==4.15.1",
+   "description": "High-level concurrency and networking framework on top of asyncio or Trio",
+   "externalReferences": [
+    {
+     "comment": "from packaging metadata Project-URL: Documentation",
+     "type": "documentation",
+     "url": "https://anyio.readthedocs.io/en/latest/"
+    },
+    {
+     "comment": "from packaging metadata Project-URL: Issue tracker",
+     "type": "issue-tracker",
+     "url": "https://github.com/agronholm/anyio/issues"
+    },
+    {
+     "comment": "from packaging metadata Project-URL: Source code",
+     "type": "other",
+     "url": "https://github.com/agronholm/anyio"
+    },
+    {
+     "comment": "from packaging metadata Project-URL: Changelog",
+     "type": "release-notes",
+     "url": "https://anyio.readthedocs.io/en/stable/versionhistory.html"
+    }
+   ],
+   "licenses": [
+    {
+     "license": {
+      "acknowledgement": "declared",
+      "id": "MIT"
+     }
+    }
+   ],
+   "name": "anyio",
+   "purl": "pkg:pypi/anyio@4.15.1",
+   "type": "library",
+   "version": "4.15.1"
+  },
+  {
+   "bom-ref": "argon2-cffi==25.1.0",
+   "description": "Argon2 for Python",
+   "externalReferences": [
+    {
+     "comment": "from packaging metadata Project-URL: Documentation",
+     "type": "documentation",
+     "url": "https://argon2-cffi.readthedocs.io/"
+    },
+    {
+     "comment": "from packaging metadata Project-URL: Funding",
+     "type": "other",
+     "url": "https://github.com/sponsors/hynek"
+    },
+    {
+     "comment": "from packaging metadata Project-URL: Tidelift",
+     "type": "other",
+     "url": "https://tidelift.com/?utm_source=lifter&utm_medium=referral&utm_campaign=hynek"
+    },
+    {
+     "comment": "from packaging metadata Project-URL: Changelog",
+     "type": "release-notes",
+     "url": "https://github.com/hynek/argon2-cffi/blob/main/CHANGELOG.md"
+    },
+    {
+     "comment": "from packaging metadata Project-URL: GitHub",
+     "type": "vcs",
+     "url": "https://github.com/hynek/argon2-cffi"
+    }
+   ],
+   "licenses": [
+    {
+     "license": {
+      "acknowledgement": "declared",
+      "id": "MIT"
+     }
+    }
+   ],
+   "name": "argon2-cffi",
+   "purl": "pkg:pypi/argon2-cffi@25.1.0",
+   "type": "library",
+   "version": "25.1.0"
+  },
+  {
+   "bom-ref": "argon2-cffi-bindings==26.1.0",
+   "description": "Low-level CFFI bindings for Argon2",
+   "externalReferences": [
+    {
+     "comment": "from packaging metadata Project-URL: Funding",
+     "type": "other",
+     "url": "https://github.com/sponsors/hynek"
+    },
+    {
+     "comment": "from packaging metadata Project-URL: Tidelift",
+     "type": "other",
+     "url": "https://tidelift.com/?utm_source=lifter&utm_medium=referral&utm_campaign=hynek"
+    },
+    {
+     "comment": "from packaging metadata Project-URL: Changelog",
+     "type": "release-notes",
+     "url": "https://github.com/hynek/argon2-cffi-bindings/blob/main/CHANGELOG.md"
+    },
+    {
+     "comment": "from packaging metadata Project-URL: GitHub",
+     "type": "vcs",
+     "url": "https://github.com/hynek/argon2-cffi-bindings"
+    }
+   ],
+   "licenses": [
+    {
+     "license": {
+      "acknowledgement": "declared",
+      "id": "MIT"
+     }
+    }
+   ],
+   "name": "argon2-cffi-bindings",
+   "purl": "pkg:pypi/argon2-cffi-bindings@26.1.0",
+   "type": "library",
+   "version": "26.1.0"
+  },
+  {
+   "bom-ref": "asgiref==3.12.1",
+   "description": "ASGI specs, helper code, and adapters",
+   "externalReferences": [
+    {
+     "comment": "from packaging metadata Project-URL: Documentation",
+     "type": "documentation",
+     "url": "https://asgi.readthedocs.io/"
+    },
+    {
+     "comment": "from packaging metadata Project-URL: Further Documentation",
+     "type": "other",
+     "url": "https://docs.djangoproject.com/en/stable/topics/async/#async-adapter-functions"
+    },
+    {
+     "comment": "from packaging metadata Project-URL: Changelog",
+     "type": "release-notes",
+     "url": "https://github.com/django/asgiref/blob/master/CHANGELOG.txt"
+    },
+    {
+     "comment": "from packaging metadata: Home-page",
+     "type": "website",
+     "url": "https://github.com/django/asgiref/"
+    }
+   ],
+   "licenses": [
+    {
+     "license": {
+      "acknowledgement": "declared",
+      "id": "BSD-3-Clause"
+     }
+    },
+    {
+     "license": {
+      "acknowledgement": "declared",
+      "name": "License :: OSI Approved :: BSD License"
+     }
+    }
+   ],
+   "name": "asgiref",
+   "purl": "pkg:pypi/asgiref@3.12.1",
+   "type": "library",
+   "version": "3.12.1"
+  },
+  {
+   "bom-ref": "attrs==26.1.0",
+   "description": "Classes Without Boilerplate",
+   "externalReferences": [
+    {
+     "comment": "from packaging metadata Project-URL: Documentation",
+     "type": "documentation",
+     "url": "https://www.attrs.org/"
+    },
+    {
+     "comment": "from packaging metadata Project-URL: Funding",
+     "type": "other",
+     "url": "https://github.com/sponsors/hynek"
+    },
+    {
+     "comment": "from packaging metadata Project-URL: Tidelift",
+     "type": "other",
+     "url": "https://tidelift.com/subscription/pkg/pypi-attrs?utm_source=pypi-attrs&utm_medium=pypi"
+    },
+    {
+     "comment": "from packaging metadata Project-URL: Changelog",
+     "type": "release-notes",
+     "url": "https://www.attrs.org/en/stable/changelog.html"
+    },
+    {
+     "comment": "from packaging metadata Project-URL: GitHub",
+     "type": "vcs",
+     "url": "https://github.com/python-attrs/attrs"
+    }
+   ],
+   "licenses": [
+    {
+     "license": {
+      "acknowledgement": "declared",
+      "id": "MIT"
+     }
+    }
+   ],
+   "name": "attrs",
+   "purl": "pkg:pypi/attrs@26.1.0",
+   "type": "library",
+   "version": "26.1.0"
+  },
+  {
+   "bom-ref": "certifi==2026.10.19",
+   "description": "Python package for providing Mozilla's CA Bundle.",
+   "externalReferences": [
+    {
+     "comment": "from packaging metadata Project-URL: Source",
+     "type": "other",
+     "url": "https://github.com/certifi/python-certifi"
+    },
+    {
+     "comment": "from packaging metadata: Home-page",
+     "type": "website",
+     "url": "https://github.com/certifi/python-certifi"
+    }
+   ],
+   "licenses": [
+    {
+     "license": {
+      "acknowledgement": "declared",
+      "id": "MPL-2.0"
+     }
+    },
+    {
+     "license": {
+      "acknowledgement": "declared",
+      "name": "License :: OSI Approved :: Mozilla Public License 2.0 (MPL 2.0)"
+     }
+    }
+   ],
+   "name": "certifi",
+   "purl": "pkg:pypi/certifi@2026.10.19",
+   "type": "library",
+   "version": "2026.10.19"
+  },
+  {
+   "bom-ref": "cffi==2.1.1",
+   "description": "Foreign Function Interface for Python calling C code.",
+   "externalReferences": [
+    {
+     "comment": "from packaging metadata Project-URL: Download",
+     "type": "distribution",
+     "url": "https://github.com/python-cffi/cffi/releases"
+    },
+    {
+     "comment": "from packaging metadata Project-URL: Documentation",
+     "type": "documentation",
+     "url": "https://cffi.readthedocs.io/"
+    },
+    {
+     "comment": "from packaging metadata Project-URL: Issue Tracker",
+     "type": "issue-tracker",
+     "url": "https://github.com/python-cffi/cffi/issues"
+    },
+    {
+     "comment": "from packaging metadata Project-URL: Source Code",
+     "type": "other",
+     "url": "https://github.com/python-cffi/cffi"
+    },
+    {
+     "comment": "from packaging metadata Project-URL: Contact",
+     "type": "other",
+     "url": "https://groups.google.com/forum/#!forum/python-cffi"
+    },
+    {
+     "comment": "from packaging metadata Project-URL: Changelog",
+     "type": "release-notes",
+     "url": "https://cffi.readthedocs.io/en/latest/whatsnew.html"
+    }
+   ],
+   "licenses": [
+    {
+     "license": {
+      "acknowledgement": "declared",
+      "id": "MIT-0"
+     }
+    }
+   ],
+   "name": "cffi",
+   "purl": "pkg:pypi/cffi@2.1.1",
+   "type": "library",
+   "version": "2.1.1"
+  },
+  {
+   "bom-ref": "charset-normalizer==3.5.2",
+   "description": "The Real First Universal Charset Detector. Open, modern and actively maintained alternative to Chardet.",
+   "externalReferences": [
+    {
+     "comment": "from packaging metadata Project-URL: Documentation",
+     "type": "documentation",
+     "url": "https://charset-normalizer.readthedocs.io/"
+    },
+    {
+     "comment": "from packaging metadata Project-URL: Issue tracker",
+     "type": "issue-tracker",
+     "url": "https://github.com/jawah/charset_normalizer/issues"
+    },
+    {
+     "comment": "from packaging metadata Project-URL: Code",
+     "type": "other",
+     "url": "https://github.com/jawah/charset_normalizer"
+    },
+    {
+     "comment": "from packaging metadata Project-URL: Changelog",
+     "type": "release-notes",
+     "url": "https://github.com/jawah/charset_normalizer/blob/master/CHANGELOG.md"
+    }
+   ],
+   "licenses": [
+    {
+     "license": {
+      "acknowledgement": "declared",
+      "id": "MIT"
+     }
+    }
+   ],
+   "name": "charset-normalizer",
+   "purl": "pkg:pypi/charset-normalizer@3.5.2",
+   "type": "library",
+   "version": "3.5.2"
+  },
+  {
+   "bom-ref": "click==8.5.0",
+   "description": "Composable command line interface toolkit",
+   "externalReferences": [
+    {
+     "comment": "from packaging metadata Project-URL: Chat",
+     "type": "chat",
+     "url": "https://discord.gg/pallets"
+    },
+    {
+     "comment": "from packaging metadata Project-URL: Documentation",
+     "type": "documentation",
+     "url": "https://click.palletsprojects.com/"
+    },
+    {
+     "comment": "from packaging metadata Project-URL: Source",
+     "type": "other",
+     "url": "https://github.com/pallets/click/"
+    },
+    {
+     "comment": "from packaging metadata Project-URL: Donate",
+     "type": "other",
+     "url": "https://palletsprojects.com/donate"
+    },
+    {
+     "comment": "from packaging metadata Project-URL: Changes",
+     "type": "release-notes",
+     "url": "https://click.palletsprojects.com/page/changes/"
+    }
+   ],
+   "licenses": [
+    {
+     "license": {
+      "acknowledgement": "declared",
+      "id": "BSD-3-Clause"
+     }
+    }
+   ],
+   "name": "click",
+   "purl": "pkg:pypi/click@8.5.0",
+   "type": "library",
+   "version": "8.5.0"
+  },
+  {
+   "bom-ref": "colorama==0.4.6",
+   "description": "Cross-platform colored terminal text.",
+   "externalReferences": [
+    {
+     "comment": "from packaging metadata Project-URL: Homepage",
+     "type": "website",
+     "url": "https://github.com/tartley/colorama"
+    }
+   ],
+   "licenses": [
+    {
+     "license": {
+      "acknowledgement": "declared",
+      "name": "License :: OSI Approved :: BSD License"
+     }
+    }
+   ],
+   "name": "colorama",
+   "purl": "pkg:pypi/colorama@0.4.6",
+   "type": "library",
+   "version": "0.4.6"
+  },
+  {
+   "bom-ref": "colorlog==6.12.0",
+   "description": "Add colours to the output of Python's logging module.",
+   "externalReferences": [
+    {
+     "comment": "from packaging metadata: Home-page",
+     "type": "website",
+     "url": "https://github.com/borntyping/python-colorlog"
+    }
+   ],
+   "licenses": [
+    {
+     "license": {
+      "acknowledgement": "declared",
+      "id": "MIT"
+     }
+    }
+   ],
+   "name": "colorlog",
+   "purl": "pkg:pypi/colorlog@6.12.0",
+   "type": "library",
+   "version": "6.12.0"
+  },
+  {
+   "bom-ref": "croniter==6.2.4",
+   "description": "croniter provides iteration for datetime object with cron like format",
+   "externalReferences": [
+    {
+     "comment": "from packaging metadata Project-URL: Homepage",
+     "type": "website",
+     "url": "https://github.com/pallets-eco/croniter"
+    }
+   ],
+   "licenses": [
+    {
+     "license": {
+      "acknowledgement": "declared",
+      "id": "MIT"
+     }
+    }
+   ],
+   "name": "croniter",
+   "purl": "pkg:pypi/croniter@6.2.4",
+   "type": "library",
+   "version": "6.2.4"
+  },
+  {
+   "bom-ref": "fastapi==0.159.1",
+   "description": "FastAPI framework, high performance, easy to learn, fast to code, ready for production",
+   "externalReferences": [
+    {
+     "comment": "from packaging metadata Project-URL: Documentation",
+     "type": "documentation",
+     "url": "https://fastapi.tiangolo.com/"
+    },
+    {
+     "comment": "from packaging metadata Project-URL: Issues",
+     "type": "issue-tracker",
+     "url": "https://github.com/fastapi/fastapi/issues"
+    },
+    {
+     "comment": "from packaging metadata Project-URL: Changelog",
+     "type": "release-notes",
+     "url": "https://fastapi.tiangolo.com/release-notes/"
+    },
+    {
+     "comment": "from packaging metadata Project-URL: Repository",
+     "type": "vcs",
+     "url": "https://github.com/fastapi/fastapi"
+    },
+    {
+     "comment": "from packaging metadata Project-URL: Homepage",
+     "type": "website",
+     "url": "https://github.com/fastapi/fastapi"
+    }
+   ],
+   "licenses": [
+    {
+     "license": {
+      "acknowledgement": "declared",
+      "id": "MIT"
+     }
+    }
+   ],
+   "name": "fastapi",
+   "purl": "pkg:pypi/fastapi@0.159.1",
+   "type": "library",
+   "version": "0.159.1"
+  },
+  {
+   "bom-ref": "filelock==4.2.4",
+   "description": "A platform independent file lock.",
+   "externalReferences": [
+    {
+     "comment": "from packaging metadata Project-URL: Documentation",
+     "type": "documentation",
+     "url": "https://py-filelock.readthedocs.io"
+    },
+    {
+     "comment": "from packaging metadata Project-URL: Tracker",
+     "type": "issue-tracker",
+     "url": "https://github.com/tox-dev/py-filelock/issues"
+    },
+    {
+     "comment": "from packaging metadata Project-URL: Source",
+     "type": "other",
+     "url": "https://github.com/tox-dev/py-filelock"
+    },
+    {
+     "comment": "from packaging metadata Project-URL: Homepage",
+     "type": "website",
+     "url": "https://github.com/tox-dev/py-filelock"
+    }
+   ],
+   "licenses": [
+    {
+     "license": {
+      "acknowledgement": "declared",
+      "id": "MIT"
+     }
+    }
+   ],
+   "name": "filelock",
+   "purl": "pkg:pypi/filelock@4.2.4",
+   "type": "library",
+   "version": "4.2.4"
+  },
+  {
+   "bom-ref": "flatbuffers==25.12.19",
+   "description": "The FlatBuffers serialization format for Python",
+   "externalReferences": [
+    {
+     "comment": "from packaging metadata Project-URL: Documentation",
+     "type": "documentation",
+     "url": "https://google.github.io/flatbuffers/"
+    },
+    {
+     "comment": "from packaging metadata Project-URL: Source",
+     "type": "other",
+     "url": "https://github.com/google/flatbuffers"
+    },
+    {
+     "comment": "from packaging metadata: Home-page",
+     "type": "website",
+     "url": "https://google.github.io/flatbuffers/"
+    }
+   ],
+   "licenses": [
+    {
+     "license": {
+      "acknowledgement": "declared",
+      "name": "License :: OSI Approved :: Apache Software License"
+     }
+    }
+   ],
+   "name": "flatbuffers",
+   "purl": "pkg:pypi/flatbuffers@25.12.19",
+   "type": "library",
+   "version": "25.12.19"
+  },
+  {
+   "bom-ref": "fsspec==2026.9.0",
+   "description": "File-system specification",
+   "externalReferences": [
+    {
+     "comment": "from packaging metadata Project-URL: Documentation",
+     "type": "documentation",
+     "url": "https://filesystem-spec.readthedocs.io/en/latest/"
+    },
+    {
+     "comment": "from packaging metadata Project-URL: Changelog",
+     "type": "release-notes",
+     "url": "https://filesystem-spec.readthedocs.io/en/latest/changelog.html"
+    },
+    {
+     "comment": "from packaging metadata Project-URL: Homepage",
+     "type": "website",
+     "url": "https://github.com/fsspec/filesystem_spec"
+    }
+   ],
+   "licenses": [
+    {
+     "license": {
+      "acknowledgement": "declared",
+      "id": "BSD-3-Clause"
+     }
+    }
+   ],
+   "name": "fsspec",
+   "purl": "pkg:pypi/fsspec@2026.9.0",
+   "type": "library",
+   "version": "2026.9.0"
+  },
+  {
+   "bom-ref": "h11==0.16.0",
+   "description": "A pure-Python, bring-your-own-I/O implementation of HTTP/1.1",
+   "externalReferences": [
+    {
+     "comment": "from packaging metadata: Home-page",
+     "type": "website",
+     "url": "https://github.com/python-hyper/h11"
+    }
+   ],
+   "licenses": [
+    {
+     "license": {
+      "acknowledgement": "declared",
+      "id": "MIT"
+     }
+    }
+   ],
+   "name": "h11",
+   "purl": "pkg:pypi/h11@0.16.0",
+   "type": "library",
+   "version": "0.16.0"
+  },
+  {
+   "bom-ref": "hf-xet==1.8.0",
+   "description": "Fast transfer of large files with the Hugging Face Hub.",
+   "externalReferences": [
+    {
+     "comment": "from packaging metadata Project-URL: Documentation",
+     "type": "documentation",
+     "url": "https://huggingface.co/docs/hub/xet/index"
+    },
+    {
+     "comment": "from packaging metadata Project-URL: Issues",
+     "type": "issue-tracker",
+     "url": "https://github.com/huggingface/xet-core/issues"
+    },
+    {
+     "comment": "from packaging metadata Project-URL: Repository",
+     "type": "vcs",
+     "url": "https://github.com/huggingface/xet-core.git"
+    },
+    {
+     "comment": "from packaging metadata Project-URL: Homepage",
+     "type": "website",
+     "url": "https://github.com/huggingface/xet-core"
+    }
+   ],
+   "licenses": [
+    {
+     "license": {
+      "acknowledgement": "declared",
+      "id": "Apache-2.0"
+     }
+    }
+   ],
+   "name": "hf-xet",
+   "purl": "pkg:pypi/hf-xet@1.8.0",
+   "type": "library",
+   "version": "1.8.0"
+  },
+  {
+   "bom-ref": "httpcore2==2.16.0",
+   "description": "A minimal low-level HTTP client.",
+   "externalReferences": [
+    {
+     "comment": "from packaging metadata Project-URL: Source",
+     "type": "other",
+     "url": "https://github.com/pydantic/httpx2/blob/main/src/httpcore2"
+    },
+    {
+     "comment": "from packaging metadata Project-URL: Changelog",
+     "type": "release-notes",
+     "url": "https://github.com/pydantic/httpx2/blob/main/src/httpcore2/CHANGELOG.md"
+    },
+    {
+     "comment": "from packaging metadata Project-URL: Homepage",
+     "type": "website",
+     "url": "https://github.com/pydantic/httpx2"
+    }
+   ],
+   "licenses": [
+    {
+     "license": {
+      "acknowledgement": "declared",
+      "id": "BSD-3-Clause"
+     }
+    }
+   ],
+   "name": "httpcore2",
+   "purl": "pkg:pypi/httpcore2@2.16.0",
+   "type": "library",
+   "version": "2.16.0"
+  },
+  {
+   "bom-ref": "httpx2==2.16.0",
+   "description": "The next generation HTTP client.",
+   "externalReferences": [
+    {
+     "comment": "from packaging metadata Project-URL: Source",
+     "type": "other",
+     "url": "https://github.com/pydantic/httpx2"
+    },
+    {
+     "comment": "from packaging metadata Project-URL: Changelog",
+     "type": "release-notes",
+     "url": "https://github.com/pydantic/httpx2/blob/main/src/httpx2/CHANGELOG.md"
+    },
+    {
+     "comment": "from packaging metadata Project-URL: Homepage",
+     "type": "website",
+     "url": "https://github.com/pydantic/httpx2"
+    }
+   ],
+   "licenses": [
+    {
+     "license": {
+      "acknowledgement": "declared",
+      "id": "BSD-3-Clause"
+     }
+    }
+   ],
+   "name": "httpx2",
+   "purl": "pkg:pypi/httpx2@2.16.0",
+   "type": "library",
+   "version": "2.16.0"
+  },
+  {
+   "bom-ref": "huggingface_hub==2.4.0",
+   "description": "Client library to download and publish models, datasets and other repos on the huggingface.co hub",
+   "externalReferences": [
+    {
+     "comment": "from packaging metadata: Home-page",
+     "type": "website",
+     "url": "https://github.com/huggingface/huggingface_hub"
+    }
+   ],
+   "licenses": [
+    {
+     "license": {
+      "acknowledgement": "declared",
+      "id": "Apache-2.0"
+     }
+    },
+    {
+     "license": {
+      "acknowledgement": "declared",
+      "name": "License :: OSI Approved :: Apache Software License"
+     }
+    }
+   ],
+   "name": "huggingface_hub",
+   "purl": "pkg:pypi/huggingface-hub@2.4.0",
+   "type": "library",
+   "version": "2.4.0"
+  },
+  {
+   "bom-ref": "idna==3.20",
+   "description": "Internationalized Domain Names in Applications (IDNA)",
+   "externalReferences": [
+    {
+     "comment": "from packaging metadata Project-URL: Issue tracker",
+     "type": "issue-tracker",
+     "url": "https://github.com/kjd/idna/issues"
+    },
+    {
+     "comment": "from packaging metadata Project-URL: Source",
+     "type": "other",
+     "url": "https://github.com/kjd/idna"
+    },
+    {
+     "comment": "from packaging metadata Project-URL: Changelog",
+     "type": "release-notes",
+     "url": "https://github.com/kjd/idna/blob/master/HISTORY.md"
+    }
+   ],
+   "licenses": [
+    {
+     "license": {
+      "acknowledgement": "declared",
+      "id": "BSD-3-Clause"
+     }
+    }
+   ],
+   "name": "idna",
+   "purl": "pkg:pypi/idna@3.20",
+   "type": "library",
+   "version": "3.20"
+  },
+  {
+   "bom-ref": "numpy==2.5.4",
+   "description": "Fundamental package for array computing in Python",
+   "externalReferences": [
+    {
+     "comment": "from packaging metadata Project-URL: download",
+     "type": "distribution",
+     "url": "https://pypi.org/project/numpy/#files"
+    },
+    {
+     "comment": "from packaging metadata Project-URL: documentation",
+     "type": "documentation",
+     "url": "https://numpy.org/doc/"
+    },
+    {
+     "comment": "from packaging metadata Project-URL: tracker",
+     "type": "issue-tracker",
+     "url": "https://github.com/numpy/numpy/issues"
+    },
+    {
+     "comment": "from packaging metadata Project-URL: source",
+     "type": "other",
+     "url": "https://github.com/numpy/numpy"
+    },
+    {
+     "comment": "from packaging metadata Project-URL: release notes",
+     "type": "other",
+     "url": "https://numpy.org/doc/stable/release"
+    },
+    {
+     "comment": "from packaging metadata Project-URL: homepage",
+     "type": "website",
+     "url": "https://numpy.org"
+    }
+   ],
+   "licenses": [
+    {
+     "acknowledgement": "declared",
+     "expression": "BSD-3-Clause AND 0BSD AND MIT AND Zlib AND CC0-1.0"
+    }
+   ],
+   "name": "numpy",
+   "purl": "pkg:pypi/numpy@2.5.4",
+   "type": "library",
+   "version": "2.5.4"
+  },
+  {
+   "bom-ref": "omegaconf==2.4.0",
+   "description": "A flexible configuration library",
+   "externalReferences": [
+    {
+     "comment": "from packaging metadata: Home-page",
+     "type": "website",
+     "url": "https://github.com/hydra-ecosystem/omegaconf"
+    }
+   ],
+   "licenses": [
+    {
+     "license": {
+      "acknowledgement": "declared",
+      "name": "License :: OSI Approved :: BSD License"
+     }
+    }
+   ],
+   "name": "omegaconf",
+   "purl": "pkg:pypi/omegaconf@2.4.0",
+   "type": "library",
+   "version": "2.4.0"
+  },
+  {
+   "bom-ref": "onnxruntime==1.31.0",
+   "description": "ONNX Runtime is a runtime accelerator for Machine Learning models",
+   "externalReferences": [
+    {
+     "comment": "from packaging metadata: Download-URL",
+     "type": "distribution",
+     "url": "https://github.com/microsoft/onnxruntime/tags"
+    },
+    {
+     "comment": "from packaging metadata: Home-page",
+     "type": "website",
+     "url": "https://onnxruntime.ai"
+    }
+   ],
+   "licenses": [
+    {
+     "license": {
+      "acknowledgement": "declared",
+      "id": "MIT"
+     }
+    }
+   ],
+   "name": "onnxruntime",
+   "purl": "pkg:pypi/onnxruntime@1.31.0",
+   "type": "library",
+   "version": "1.31.0"
+  },
+  {
+   "bom-ref": "opencv-python-headless==5.0.0.93",
+   "description": "Wrapper package for OpenCV python bindings.",
+   "externalReferences": [
+    {
+     "comment": "from packaging metadata: Home-page",
+     "type": "website",
+     "url": "https://github.com/opencv/opencv-python"
+    }
+   ],
+   "licenses": [
+    {
+     "license": {
+      "acknowledgement": "declared",
+      "name": "License :: OSI Approved :: Apache Software License"
+     }
+    }
+   ],
+   "name": "opencv-python-headless",
+   "purl": "pkg:pypi/opencv-python-headless@5.0.0.93",
+   "type": "library",
+   "version": "5.0.0.93"
+  },
+  {
+   "bom-ref": "opentelemetry-api==1.45.1",
+   "description": "OpenTelemetry Python API",
+   "externalReferences": [
+    {
+     "comment": "from packaging metadata Project-URL: Repository",
+     "type": "vcs",
+     "url": "https://github.com/open-telemetry/opentelemetry-python"
+    },
+    {
+     "comment": "from packaging metadata Project-URL: Homepage",
+     "type": "website",
+     "url": "https://github.com/open-telemetry/opentelemetry-python/tree/main/opentelemetry-api"
+    }
+   ],
+   "licenses": [
+    {
+     "license": {
+      "acknowledgement": "declared",
+      "id": "Apache-2.0"
+     }
+    }
+   ],
+   "name": "opentelemetry-api",
+   "purl": "pkg:pypi/opentelemetry-api@1.45.1",
+   "type": "library",
+   "version": "1.45.1"
+  },
+  {
+   "bom-ref": "packaging==26.3",
+   "description": "Core utilities for Python packages",
+   "externalReferences": [
+    {
+     "comment": "from packaging metadata Project-URL: Documentation",
+     "type": "documentation",
+     "url": "https://packaging.pypa.io/"
+    },
+    {
+     "comment": "from packaging metadata Project-URL: Source",
+     "type": "other",
+     "url": "https://github.com/pypa/packaging"
+    }
+   ],
+   "licenses": [
+    {
+     "acknowledgement": "declared",
+     "expression": "Apache-2.0 OR BSD-2-Clause"
+    }
+   ],
+   "name": "packaging",
+   "purl": "pkg:pypi/packaging@26.3",
+   "type": "library",
+   "version": "26.3"
+  },
+  {
+   "bom-ref": "pillow==13.0.0",
+   "description": "Python Imaging Library (fork)",
+   "externalReferences": [
+    {
+     "comment": "from packaging metadata Project-URL: Documentation",
+     "type": "documentation",
+     "url": "https://pillow.readthedocs.io"
+    },
+    {
+     "comment": "from packaging metadata Project-URL: Mastodon",
+     "type": "other",
+     "url": "https://fosstodon.org/@pillow"
+    },
+    {
+     "comment": "from packaging metadata Project-URL: Source",
+     "type": "other",
+     "url": "https://github.com/python-pillow/Pillow"
+    },
+    {
+     "comment": "from packaging metadata Project-URL: Security",
+     "type": "other",
+     "url": "https://pillow.readthedocs.io/en/stable/handbook/security.html"
+    },
+    {
+     "comment": "from packaging metadata Project-URL: Release notes",
+     "type": "other",
+     "url": "https://pillow.readthedocs.io/en/stable/releasenotes/index.html"
+    },
+    {
+     "comment": "from packaging metadata Project-URL: Funding",
+     "type": "other",
+     "url": "https://tidelift.com/lifter/search/pypi/pillow"
+    },
+    {
+     "comment": "from packaging metadata Project-URL: Changelog",
+     "type": "release-notes",
+     "url": "https://github.com/python-pillow/Pillow/releases"
+    },
+    {
+     "comment": "from packaging metadata Project-URL: Homepage",
+     "type": "website",
+     "url": "https://python-pillow.org"
+    }
+   ],
+   "licenses": [
+    {
+     "license": {
+      "acknowledgement": "declared",
+      "id": "MIT-CMU"
+     }
+    }
+   ],
+   "name": "pillow",
+   "purl": "pkg:pypi/pillow@13.0.0",
+   "type": "library",
+   "version": "13.0.0"
+  },
+  {
+   "bom-ref": "procrastinate==3.10.0",
+   "description": "Postgres-based distributed task processing library",
+   "externalReferences": [
+    {
+     "comment": "from packaging metadata Project-URL: documentation",
+     "type": "documentation",
+     "url": "https://procrastinate.readthedocs.io/"
+    },
+    {
+     "comment": "from packaging metadata Project-URL: issues",
+     "type": "issue-tracker",
+     "url": "https://github.com/procrastinate-org/procrastinate/issues"
+    },
+    {
+     "comment": "from packaging metadata Project-URL: source",
+     "type": "other",
+     "url": "https://github.com/procrastinate-org/procrastinate/"
+    },
+    {
+     "comment": "from packaging metadata Project-URL: changelog",
+     "type": "release-notes",
+     "url": "https://github.com/procrastinate-org/procrastinate/releases"
+    },
+    {
+     "comment": "from packaging metadata Project-URL: homepage",
+     "type": "website",
+     "url": "https://procrastinate.readthedocs.io/"
+    }
+   ],
+   "licenses": [
+    {
+     "license": {
+      "acknowledgement": "declared",
+      "id": "MIT"
+     }
+    }
+   ],
+   "name": "procrastinate",
+   "purl": "pkg:pypi/procrastinate@3.10.0",
+   "type": "library",
+   "version": "3.10.0"
+  },
+  {
+   "bom-ref": "protobuf==7.36.2",
+   "externalReferences": [
+    {
+     "comment": "from packaging metadata: Home-page",
+     "type": "website",
+     "url": "https://developers.google.com/protocol-buffers/"
+    }
+   ],
+   "name": "protobuf",
+   "purl": "pkg:pypi/protobuf@7.36.2",
+   "type": "library",
+   "version": "7.36.2"
+  },
+  {
+   "bom-ref": "psycopg==3.3.6",
+   "description": "PostgreSQL database adapter for Python",
+   "externalReferences": [
+    {
+     "comment": "from packaging metadata Project-URL: Documentation",
+     "type": "documentation",
+     "url": "https://psycopg.org/psycopg3/docs/"
+    },
+    {
+     "comment": "from packaging metadata Project-URL: Issue Tracker",
+     "type": "issue-tracker",
+     "url": "https://github.com/psycopg/psycopg/issues"
+    },
+    {
+     "comment": "from packaging metadata Project-URL: Code",
+     "type": "other",
+     "url": "https://github.com/psycopg/psycopg"
+    },
+    {
+     "comment": "from packaging metadata Project-URL: Funding",
+     "type": "other",
+     "url": "https://github.com/sponsors/dvarrazzo"
+    },
+    {
+     "comment": "from packaging metadata Project-URL: Changes",
+     "type": "release-notes",
+     "url": "https://psycopg.org/psycopg3/docs/news.html"
+    },
+    {
+     "comment": "from packaging metadata Project-URL: Homepage",
+     "type": "website",
+     "url": "https://psycopg.org/"
+    }
+   ],
+   "licenses": [
+    {
+     "license": {
+      "acknowledgement": "declared",
+      "id": "LGPL-3.0-only"
+     }
+    }
+   ],
+   "name": "psycopg",
+   "properties": [
+    {
+     "name": "cdx:python:package:required-extra",
+     "value": "binary"
+    },
+    {
+     "name": "cdx:python:package:required-extra",
+     "value": "pool"
+    }
+   ],
+   "purl": "pkg:pypi/psycopg@3.3.6",
+   "type": "library",
+   "version": "3.3.6"
+  },
+  {
+   "bom-ref": "psycopg-binary==3.3.6",
+   "description": "PostgreSQL database adapter for Python -- C optimisation distribution",
+   "externalReferences": [
+    {
+     "comment": "from packaging metadata Project-URL: Documentation",
+     "type": "documentation",
+     "url": "https://psycopg.org/psycopg3/docs/"
+    },
+    {
+     "comment": "from packaging metadata Project-URL: Issue Tracker",
+     "type": "issue-tracker",
+     "url": "https://github.com/psycopg/psycopg/issues"
+    },
+    {
+     "comment": "from packaging metadata Project-URL: Code",
+     "type": "other",
+     "url": "https://github.com/psycopg/psycopg"
+    },
+    {
+     "comment": "from packaging metadata Project-URL: Funding",
+     "type": "other",
+     "url": "https://github.com/sponsors/dvarrazzo"
+    },
+    {
+     "comment": "from packaging metadata Project-URL: Changes",
+     "type": "release-notes",
+     "url": "https://psycopg.org/psycopg3/docs/news.html"
+    },
+    {
+     "comment": "from packaging metadata Project-URL: Homepage",
+     "type": "website",
+     "url": "https://psycopg.org/"
+    }
+   ],
+   "licenses": [
+    {
+     "license": {
+      "acknowledgement": "declared",
+      "id": "LGPL-3.0-only"
+     }
+    }
+   ],
+   "name": "psycopg-binary",
+   "purl": "pkg:pypi/psycopg-binary@3.3.6",
+   "type": "library",
+   "version": "3.3.6"
+  },
+  {
+   "bom-ref": "psycopg-pool==3.3.3",
+   "description": "Connection Pool for Psycopg",
+   "externalReferences": [
+    {
+     "comment": "from packaging metadata Project-URL: Documentation",
+     "type": "documentation",
+     "url": "https://www.psycopg.org/psycopg3/docs/advanced/pool.html"
+    },
+    {
+     "comment": "from packaging metadata Project-URL: Issue Tracker",
+     "type": "issue-tracker",
+     "url": "https://github.com/psycopg/psycopg/issues"
+    },
+    {
+     "comment": "from packaging metadata Project-URL: Code",
+     "type": "other",
+     "url": "https://github.com/psycopg/psycopg"
+    },
+    {
+     "comment": "from packaging metadata Project-URL: Funding",
+     "type": "other",
+     "url": "https://github.com/sponsors/dvarrazzo"
+    },
+    {
+     "comment": "from packaging metadata Project-URL: Changes",
+     "type": "release-notes",
+     "url": "https://psycopg.org/psycopg3/docs/news_pool.html"
+    },
+    {
+     "comment": "from packaging metadata Project-URL: Homepage",
+     "type": "website",
+     "url": "https://psycopg.org/"
+    }
+   ],
+   "licenses": [
+    {
+     "license": {
+      "acknowledgement": "declared",
+      "id": "LGPL-3.0-only"
+     }
+    }
+   ],
+   "name": "psycopg-pool",
+   "purl": "pkg:pypi/psycopg-pool@3.3.3",
+   "type": "library",
+   "version": "3.3.3"
+  },
+  {
+   "bom-ref": "pyclipper==1.4.0",
+   "description": "Cython wrapper for the C++ translation of the Angus Johnson's Clipper library (ver. 6.4.2)",
+   "externalReferences": [
+    {
+     "comment": "from packaging metadata: Home-page",
+     "type": "website",
+     "url": "https://github.com/fonttools/pyclipper"
+    }
+   ],
+   "licenses": [
+    {
+     "license": {
+      "acknowledgement": "declared",
+      "id": "MIT"
+     }
+    },
+    {
+     "license": {
+      "acknowledgement": "declared",
+      "name": "License :: OSI Approved"
+     }
+    }
+   ],
+   "name": "pyclipper",
+   "purl": "pkg:pypi/pyclipper@1.4.0",
+   "type": "library",
+   "version": "1.4.0"
+  },
+  {
+   "bom-ref": "pycparser==3.12",
+   "description": "C parser in Python",
+   "externalReferences": [
+    {
+     "comment": "from packaging metadata Project-URL: Homepage",
+     "type": "website",
+     "url": "https://github.com/eliben/pycparser"
+    }
+   ],
+   "licenses": [
+    {
+     "license": {
+      "acknowledgement": "declared",
+      "id": "BSD-3-Clause"
+     }
+    }
+   ],
+   "name": "pycparser",
+   "purl": "pkg:pypi/pycparser@3.12",
+   "type": "library",
+   "version": "3.12"
+  },
+  {
+   "bom-ref": "pydantic==2.14.1",
+   "description": "Data validation using Python type hints",
+   "externalReferences": [
+    {
+     "comment": "from packaging metadata Project-URL: Documentation",
+     "type": "documentation",
+     "url": "https://pydantic.dev/docs/validation/latest/get-started/"
+    },
+    {
+     "comment": "from packaging metadata Project-URL: Source",
+     "type": "other",
+     "url": "https://github.com/pydantic/pydantic"
+    },
+    {
+     "comment": "from packaging metadata Project-URL: Funding",
+     "type": "other",
+     "url": "https://github.com/sponsors/samuelcolvin"
+    },
+    {
+     "comment": "from packaging metadata Project-URL: Changelog",
+     "type": "release-notes",
+     "url": "https://pydantic.dev/docs/validation/latest/get-started/changelog/"
+    },
+    {
+     "comment": "from packaging metadata Project-URL: Homepage",
+     "type": "website",
+     "url": "https://github.com/pydantic/pydantic"
+    }
+   ],
+   "licenses": [
+    {
+     "license": {
+      "acknowledgement": "declared",
+      "id": "MIT"
+     }
+    }
+   ],
+   "name": "pydantic",
+   "purl": "pkg:pypi/pydantic@2.14.1",
+   "type": "library",
+   "version": "2.14.1"
+  },
+  {
+   "bom-ref": "pydantic_core==2.50.1",
+   "description": "Core functionality for Pydantic validation and serialization",
+   "externalReferences": [
+    {
+     "comment": "from packaging metadata Project-URL: Source",
+     "type": "other",
+     "url": "https://github.com/pydantic/pydantic/tree/main/pydantic-core"
+    },
+    {
+     "comment": "from packaging metadata Project-URL: Funding",
+     "type": "other",
+     "url": "https://github.com/sponsors/samuelcolvin"
+    },
+    {
+     "comment": "from packaging metadata Project-URL: Homepage",
+     "type": "website",
+     "url": "https://github.com/pydantic"
+    },
+    {
+     "comment": "from packaging metadata: Home-page",
+     "type": "website",
+     "url": "https://github.com/pydantic/pydantic"
+    }
+   ],
+   "licenses": [
+    {
+     "license": {
+      "acknowledgement": "declared",
+      "id": "MIT"
+     }
+    }
+   ],
+   "name": "pydantic_core",
+   "purl": "pkg:pypi/pydantic-core@2.50.1",
+   "type": "library",
+   "version": "2.50.1"
+  },
+  {
+   "bom-ref": "pypdfium2==5.14.0",
+   "description": "Python bindings to PDFium",
+   "externalReferences": [
+    {
+     "comment": "from packaging metadata Project-URL: Documentation",
+     "type": "documentation",
+     "url": "https://pypdfium2.readthedocs.io"
+    },
+    {
+     "comment": "from packaging metadata Project-URL: Tracker",
+     "type": "issue-tracker",
+     "url": "https://github.com/pypdfium2-team/pypdfium2/issues"
+    },
+    {
+     "comment": "from packaging metadata Project-URL: Source",
+     "type": "other",
+     "url": "https://github.com/pypdfium2-team/pypdfium2"
+    },
+    {
+     "comment": "from packaging metadata Project-URL: Changelog",
+     "type": "release-notes",
+     "url": "https://pypdfium2.readthedocs.io/en/stable/changelog.html"
+    },
+    {
+     "comment": "from packaging metadata: Home-page",
+     "type": "website",
+     "url": "https://github.com/pypdfium2-team/pypdfium2"
+    }
+   ],
+   "name": "pypdfium2",
+   "purl": "pkg:pypi/pypdfium2@5.14.0",
+   "type": "library",
+   "version": "5.14.0"
+  },
+  {
+   "bom-ref": "python-dateutil==3.0.0",
+   "description": "Extensions to the standard Python datetime module",
+   "externalReferences": [
+    {
+     "comment": "from packaging metadata Project-URL: Documentation",
+     "type": "documentation",
+     "url": "https://dateutil.readthedocs.io/en/stable/"
+    },
+    {
+     "comment": "from packaging metadata Project-URL: Source",
+     "type": "other",
+     "url": "https://github.com/dateutil/dateutil"
+    },
+    {
+     "comment": "from packaging metadata: Home-page",
+     "type": "website",
+     "url": "https://github.com/dateutil/dateutil"
+    }
+   ],
+   "licenses": [
+    {
+     "license": {
+      "acknowledgement": "declared",
+      "name": "License :: OSI Approved :: Apache Software License"
+     }
+    },
+    {
+     "license": {
+      "acknowledgement": "declared",
+      "name": "License :: OSI Approved :: BSD License"
+     }
+    }
+   ],
+   "name": "python-dateutil",
+   "purl": "pkg:pypi/python-dateutil@3.0.0",
+   "type": "library",
+   "version": "3.0.0"
+  },
+  {
+   "bom-ref": "python-multipart==0.0.32",
+   "description": "A streaming multipart parser for Python",
+   "externalReferences": [
+    {
+     "comment": "from packaging metadata Project-URL: Documentation",
+     "type": "documentation",
+     "url": "https://kludex.github.io/python-multipart/"
+    },
+    {
+     "comment": "from packaging metadata Project-URL: Source",
+     "type": "other",
+     "url": "https://github.com/Kludex/python-multipart"
+    },
+    {
+     "comment": "from packaging metadata Project-URL: Changelog",
+     "type": "release-notes",
+     "url": "https://github.com/Kludex/python-multipart/blob/master/CHANGELOG.md"
+    },
+    {
+     "comment": "from packaging metadata Project-URL: Homepage",
+     "type": "website",
+     "url": "https://github.com/Kludex/python-multipart"
+    }
+   ],
+   "licenses": [
+    {
+     "license": {
+      "acknowledgement": "declared",
+      "id": "Apache-2.0"
+     }
+    }
+   ],
+   "name": "python-multipart",
+   "purl": "pkg:pypi/python-multipart@0.0.32",
+   "type": "library",
+   "version": "0.0.32"
+  },
+  {
+   "bom-ref": "rapidocr==3.10.0",
+   "description": "Awesome OCR Library",
+   "externalReferences": [
+    {
+     "comment": "from packaging metadata Project-URL: Documentation",
+     "type": "documentation",
+     "url": "https://rapidai.github.io/RapidOCRDocs"
+    },
+    {
+     "comment": "from packaging metadata Project-URL: Changelog",
+     "type": "release-notes",
+     "url": "https://github.com/RapidAI/RapidOCR/releases"
+    }
+   ],
+   "licenses": [
+    {
+     "license": {
+      "acknowledgement": "declared",
+      "id": "Apache-2.0"
+     }
+    }
+   ],
+   "name": "rapidocr",
+   "purl": "pkg:pypi/rapidocr@3.10.0",
+   "type": "library",
+   "version": "3.10.0"
+  },
+  {
+   "bom-ref": "requests==2.34.2",
+   "description": "Python HTTP for Humans.",
+   "externalReferences": [
+    {
+     "comment": "from packaging metadata Project-URL: Documentation",
+     "type": "documentation",
+     "url": "https://requests.readthedocs.io"
+    },
+    {
+     "comment": "from packaging metadata Project-URL: Source",
+     "type": "other",
+     "url": "https://github.com/psf/requests"
+    }
+   ],
+   "licenses": [
+    {
+     "license": {
+      "acknowledgement": "declared",
+      "id": "Apache-2.0"
+     }
+    },
+    {
+     "license": {
+      "acknowledgement": "declared",
+      "name": "License :: OSI Approved :: Apache Software License"
+     }
+    }
+   ],
+   "name": "requests",
+   "purl": "pkg:pypi/requests@2.34.2",
+   "type": "library",
+   "version": "2.34.2"
+  },
+  {
+   "bom-ref": "shapely==2.2.0",
+   "description": "Manipulation and analysis of geometric objects",
+   "externalReferences": [
+    {
+     "comment": "from packaging metadata Project-URL: Documentation",
+     "type": "documentation",
+     "url": "https://shapely.readthedocs.io/"
+    },
+    {
+     "comment": "from packaging metadata Project-URL: Repository",
+     "type": "vcs",
+     "url": "https://github.com/shapely/shapely"
+    }
+   ],
+   "licenses": [
+    {
+     "license": {
+      "acknowledgement": "declared",
+      "id": "BSD-3-Clause"
+     }
+    }
+   ],
+   "name": "shapely",
+   "purl": "pkg:pypi/shapely@2.2.0",
+   "type": "library",
+   "version": "2.2.0"
+  },
+  {
+   "bom-ref": "six==1.17.0",
+   "description": "Python 2 and 3 compatibility utilities",
+   "externalReferences": [
+    {
+     "comment": "from packaging metadata: Home-page",
+     "type": "website",
+     "url": "https://github.com/benjaminp/six"
+    }
+   ],
+   "licenses": [
+    {
+     "license": {
+      "acknowledgement": "declared",
+      "id": "MIT"
+     }
+    }
+   ],
+   "name": "six",
+   "purl": "pkg:pypi/six@1.17.0",
+   "type": "library",
+   "version": "1.17.0"
+  },
+  {
+   "bom-ref": "starlette==1.9.0",
+   "description": "The little ASGI library that shines.",
+   "externalReferences": [
+    {
+     "comment": "from packaging metadata Project-URL: Documentation",
+     "type": "documentation",
+     "url": "https://starlette.dev/"
+    },
+    {
+     "comment": "from packaging metadata Project-URL: Source",
+     "type": "other",
+     "url": "https://github.com/Kludex/starlette"
+    },
+    {
+     "comment": "from packaging metadata Project-URL: Funding",
+     "type": "other",
+     "url": "https://github.com/sponsors/Kludex"
+    },
+    {
+     "comment": "from packaging metadata Project-URL: Changelog",
+     "type": "release-notes",
+     "url": "https://starlette.dev/release-notes/"
+    },
+    {
+     "comment": "from packaging metadata Project-URL: Homepage",
+     "type": "website",
+     "url": "https://github.com/Kludex/starlette"
+    }
+   ],
+   "licenses": [
+    {
+     "license": {
+      "acknowledgement": "declared",
+      "id": "BSD-3-Clause"
+     }
+    }
+   ],
+   "name": "starlette",
+   "purl": "pkg:pypi/starlette@1.9.0",
+   "type": "library",
+   "version": "1.9.0"
+  },
+  {
+   "bom-ref": "tokenizers==0.23.3",
+   "externalReferences": [
+    {
+     "comment": "from packaging metadata Project-URL: Source",
+     "type": "other",
+     "url": "https://github.com/huggingface/tokenizers"
+    },
+    {
+     "comment": "from packaging metadata Project-URL: Homepage",
+     "type": "website",
+     "url": "https://github.com/huggingface/tokenizers"
+    }
+   ],
+   "licenses": [
+    {
+     "license": {
+      "acknowledgement": "declared",
+      "name": "License :: OSI Approved :: Apache Software License"
+     }
+    }
+   ],
+   "name": "tokenizers",
+   "purl": "pkg:pypi/tokenizers@0.23.3",
+   "type": "library",
+   "version": "0.23.3"
+  },
+  {
+   "bom-ref": "tqdm==4.70.1",
+   "description": "Fast, Extensible Progress Meter",
+   "externalReferences": [
+    {
+     "comment": "from packaging metadata Project-URL: wiki",
+     "type": "other",
+     "url": "https://github.com/tqdm/tqdm/wiki"
+    },
+    {
+     "comment": "from packaging metadata Project-URL: changelog",
+     "type": "release-notes",
+     "url": "https://tqdm.github.io/releases"
+    },
+    {
+     "comment": "from packaging metadata Project-URL: repository",
+     "type": "vcs",
+     "url": "https://github.com/tqdm/tqdm"
+    },
+    {
+     "comment": "from packaging metadata Project-URL: homepage",
+     "type": "website",
+     "url": "https://tqdm.github.io"
+    }
+   ],
+   "licenses": [
+    {
+     "acknowledgement": "declared",
+     "expression": "MPL-2.0 AND MIT"
+    }
+   ],
+   "name": "tqdm",
+   "purl": "pkg:pypi/tqdm@4.70.1",
+   "type": "library",
+   "version": "4.70.1"
+  },
+  {
+   "bom-ref": "truststore==0.10.5",
+   "description": "Verify certificates using native system trust stores",
+   "externalReferences": [
+    {
+     "comment": "from packaging metadata Project-URL: Documentation",
+     "type": "documentation",
+     "url": "https://truststore.readthedocs.io"
+    },
+    {
+     "comment": "from packaging metadata Project-URL: Source",
+     "type": "other",
+     "url": "https://github.com/sethmlarson/truststore"
+    }
+   ],
+   "licenses": [
+    {
+     "license": {
+      "acknowledgement": "declared",
+      "id": "MIT"
+     }
+    }
+   ],
+   "name": "truststore",
+   "purl": "pkg:pypi/truststore@0.10.5",
+   "type": "library",
+   "version": "0.10.5"
+  },
+  {
+   "bom-ref": "typing-inspection==0.4.4",
+   "description": "Runtime typing introspection tools",
+   "externalReferences": [
+    {
+     "comment": "from packaging metadata Project-URL: Documentation",
+     "type": "documentation",
+     "url": "https://pydantic.github.io/typing-inspection/dev/"
+    },
+    {
+     "comment": "from packaging metadata Project-URL: Source",
+     "type": "other",
+     "url": "https://github.com/pydantic/typing-inspection"
+    },
+    {
+     "comment": "from packaging metadata Project-URL: Changelog",
+     "type": "release-notes",
+     "url": "https://github.com/pydantic/typing-inspection/blob/main/HISTORY.md"
+    },
+    {
+     "comment": "from packaging metadata Project-URL: Homepage",
+     "type": "website",
+     "url": "https://github.com/pydantic/typing-inspection"
+    }
+   ],
+   "licenses": [
+    {
+     "license": {
+      "acknowledgement": "declared",
+      "id": "MIT"
+     }
+    }
+   ],
+   "name": "typing-inspection",
+   "purl": "pkg:pypi/typing-inspection@0.4.4",
+   "type": "library",
+   "version": "0.4.4"
+  },
+  {
+   "bom-ref": "typing_extensions==4.16.0",
+   "description": "Backported and Experimental Type Hints for Python 3.9+",
+   "externalReferences": [
+    {
+     "comment": "from packaging metadata Project-URL: Documentation",
+     "type": "documentation",
+     "url": "https://typing-extensions.readthedocs.io/"
+    },
+    {
+     "comment": "from packaging metadata Project-URL: Bug Tracker",
+     "type": "issue-tracker",
+     "url": "https://github.com/python/typing_extensions/issues"
+    },
+    {
+     "comment": "from packaging metadata Project-URL: Q & A",
+     "type": "other",
+     "url": "https://github.com/python/typing/discussions"
+    },
+    {
+     "comment": "from packaging metadata Project-URL: Changes",
+     "type": "release-notes",
+     "url": "https://github.com/python/typing_extensions/blob/main/CHANGELOG.md"
+    },
+    {
+     "comment": "from packaging metadata Project-URL: Repository",
+     "type": "vcs",
+     "url": "https://github.com/python/typing_extensions"
+    },
+    {
+     "comment": "from packaging metadata Project-URL: Home",
+     "type": "website",
+     "url": "https://github.com/python/typing_extensions"
+    }
+   ],
+   "licenses": [
+    {
+     "license": {
+      "acknowledgement": "declared",
+      "id": "PSF-2.0"
+     }
+    }
+   ],
+   "name": "typing_extensions",
+   "purl": "pkg:pypi/typing-extensions@4.16.0",
+   "type": "library",
+   "version": "4.16.0"
+  },
+  {
+   "bom-ref": "tzdata==2026.5",
+   "description": "Provider of IANA time zone data",
+   "externalReferences": [
+    {
+     "comment": "from packaging metadata Project-URL: Documentation",
+     "type": "documentation",
+     "url": "https://tzdata.python.org"
+    },
+    {
+     "comment": "from packaging metadata Project-URL: Bug Reports",
+     "type": "issue-tracker",
+     "url": "https://github.com/python/tzdata/issues"
+    },
+    {
+     "comment": "from packaging metadata Project-URL: Source",
+     "type": "other",
+     "url": "https://github.com/python/tzdata"
+    },
+    {
+     "comment": "from packaging metadata: Home-page",
+     "type": "website",
+     "url": "https://github.com/python/tzdata"
+    }
+   ],
+   "licenses": [
+    {
+     "license": {
+      "acknowledgement": "declared",
+      "id": "Apache-2.0"
+     }
+    }
+   ],
+   "name": "tzdata",
+   "purl": "pkg:pypi/tzdata@2026.5",
+   "type": "library",
+   "version": "2026.5"
+  },
+  {
+   "bom-ref": "urllib3==2.8.0",
+   "description": "HTTP library with thread-safe connection pooling, file post, and more.",
+   "externalReferences": [
+    {
+     "comment": "from packaging metadata Project-URL: Documentation",
+     "type": "documentation",
+     "url": "https://urllib3.readthedocs.io"
+    },
+    {
+     "comment": "from packaging metadata Project-URL: Issue tracker",
+     "type": "issue-tracker",
+     "url": "https://github.com/urllib3/urllib3/issues"
+    },
+    {
+     "comment": "from packaging metadata Project-URL: Code",
+     "type": "other",
+     "url": "https://github.com/urllib3/urllib3"
+    },
+    {
+     "comment": "from packaging metadata Project-URL: Security policy",
+     "type": "other",
+     "url": "https://urllib3.readthedocs.io/en/latest/security.html"
+    },
+    {
+     "comment": "from packaging metadata Project-URL: Changelog",
+     "type": "release-notes",
+     "url": "https://github.com/urllib3/urllib3/blob/main/CHANGES.rst"
+    }
+   ],
+   "licenses": [
+    {
+     "license": {
+      "acknowledgement": "declared",
+      "id": "MIT"
+     }
+    }
+   ],
+   "name": "urllib3",
+   "purl": "pkg:pypi/urllib3@2.8.0",
+   "type": "library",
+   "version": "2.8.0"
+  },
+  {
+   "bom-ref": "uvicorn==0.54.0",
+   "description": "The lightning-fast ASGI server.",
+   "externalReferences": [
+    {
+     "comment": "from packaging metadata Project-URL: Source",
+     "type": "other",
+     "url": "https://github.com/Kludex/uvicorn"
+    },
+    {
+     "comment": "from packaging metadata Project-URL: Funding",
+     "type": "other",
+     "url": "https://github.com/sponsors/Kludex"
+    },
+    {
+     "comment": "from packaging metadata Project-URL: Changelog",
+     "type": "release-notes",
+     "url": "https://uvicorn.dev/release-notes"
+    },
+    {
+     "comment": "from packaging metadata Project-URL: Homepage",
+     "type": "website",
+     "url": "https://uvicorn.dev/"
+    }
+   ],
+   "licenses": [
+    {
+     "license": {
+      "acknowledgement": "declared",
+      "id": "BSD-3-Clause"
+     }
+    }
+   ],
+   "name": "uvicorn",
+   "properties": [
+    {
+     "name": "cdx:python:package:required-extra",
+     "value": "standard"
+    }
+   ],
+   "purl": "pkg:pypi/uvicorn@0.54.0",
+   "type": "library",
+   "version": "0.54.0"
+  },
+  {
+   "type": "machine-learning-model",
+   "bom-ref": "model:qwen3.5-2b",
+   "name": "Qwen3.5-2B-Q4_K_M.gguf",
+   "version": "f6d5376be1edb4d416d56da11e5397a961aca8ae",
+   "hashes": [
+    {
+     "alg": "SHA-256",
+     "content": "aaf42c8b7c3cab2bf3d69c355048d4a0ee9973d48f16c731c0520ee914699223"
+    }
+   ],
+   "licenses": [
+    {
+     "license": {
+      "id": "Apache-2.0"
+     }
+    }
+   ],
+   "externalReferences": [
+    {
+     "type": "distribution",
+     "url": "https://huggingface.co/unsloth/Qwen3.5-2B-GGUF"
+    }
+   ]
+  },
+  {
+   "type": "machine-learning-model",
+   "bom-ref": "model:qwen3.5-0.8b",
+   "name": "Qwen3.5-0.8B-Q4_K_M.gguf",
+   "version": "6ab461498e2023f6e3c1baea90a8f0fe38ab64d0",
+   "hashes": [
+    {
+     "alg": "SHA-256",
+     "content": "bd258782e35f7f458f8aced1adc053e6e92e89bc735ba3be89d38a06121dc517"
+    }
+   ],
+   "licenses": [
+    {
+     "license": {
+      "id": "Apache-2.0"
+     }
+    }
+   ],
+   "externalReferences": [
+    {
+     "type": "distribution",
+     "url": "https://huggingface.co/unsloth/Qwen3.5-0.8B-GGUF"
+    }
+   ]
+  },
+  {
+   "type": "machine-learning-model",
+   "bom-ref": "model:qwen3-4b-2507",
+   "name": "Qwen3-4B-Instruct-2507-Q4_K_M.gguf",
+   "version": "a06e946bb6b655725eafa393f4a9745d460374c9",
+   "hashes": [
+    {
+     "alg": "SHA-256",
+     "content": "3605803b982cb64aead44f6c1b2ae36e3acdb41d8e46c8a94c6533bc4c67e597"
+    }
+   ],
+   "licenses": [
+    {
+     "license": {
+      "id": "Apache-2.0"
+     }
+    }
+   ],
+   "externalReferences": [
+    {
+     "type": "distribution",
+     "url": "https://huggingface.co/unsloth/Qwen3-4B-Instruct-2507-GGUF"
+    }
+   ]
+  },
+  {
+   "type": "container",
+   "bom-ref": "image:ubuntu:26.04",
+   "name": "ubuntu:26.04",
+   "hashes": [
+    {
+     "alg": "SHA-256",
+     "content": "0e73b71479e7bc5f006bca872e25c3cd680dc052a0116f90d63ae363537db0dd"
+    }
+   ]
+  },
+  {
+   "type": "container",
+   "bom-ref": "image:ghcr.io/astral-sh/uv:0.13.4",
+   "name": "ghcr.io/astral-sh/uv:0.13.4",
+   "hashes": [
+    {
+     "alg": "SHA-256",
+     "content": "9f130421e930bfbdc563c00740466603f8723158e90297d07957c2294640262b"
+    }
+   ]
+  },
+  {
+   "type": "container",
+   "bom-ref": "image:postgres:18",
+   "name": "postgres:18",
+   "hashes": [
+    {
+     "alg": "SHA-256",
+     "content": "edb0c08dc33befd0262ab3b5cf1c4f3f8cfd8b09e88c05b45adee29d6761ddb6"
+    }
+   ]
+  },
+  {
+   "type": "container",
+   "bom-ref": "image:ghcr.io/ggml-org/llama.cpp:server",
+   "name": "ghcr.io/ggml-org/llama.cpp:server",
+   "hashes": [
+    {
+     "alg": "SHA-256",
+     "content": "5741ab30aae42af23ca57d9b98a6d4544cb09c21f372f92c5ee55312fa8b8b0c"
+    }
+   ]
+  },
+  {
+   "type": "container",
+   "bom-ref": "image:caddy:2-alpine",
+   "name": "caddy:2-alpine",
+   "hashes": [
+    {
+     "alg": "SHA-256",
+     "content": "eb4d35b7452d1ab6171fbdbe8d9275b2301dad6dad92115d91e19fb9b24d510f"
+    }
+   ]
+  }
+ ],
+ "dependencies": [
+  {
+   "dependsOn": [
+    "MarkupSafe==3.0.4"
+   ],
+   "ref": "Mako==1.4.3"
+  },
+  {
+   "ref": "MarkupSafe==3.0.4",
+   "dependsOn": []
+  },
+  {
+   "ref": "PyYAML==6.0.3",
+   "dependsOn": []
+  },
+  {
+   "dependsOn": [
+    "psycopg==3.3.6",
+    "typing_extensions==4.16.0"
+   ],
+   "ref": "SQLAlchemy==2.1.6"
+  },
+  {
+   "dependsOn": [
+    "Mako==1.4.3",
+    "SQLAlchemy==2.1.6",
+    "typing_extensions==4.16.0",
+    "tzdata==2026.5"
+   ],
+   "ref": "alembic==1.20.1"
+  },
+  {
+   "ref": "annotated-doc==0.0.5",
+   "dependsOn": []
+  },
+  {
+   "ref": "annotated-types==0.8.0",
+   "dependsOn": []
+  },
+  {
+   "dependsOn": [
+    "idna==3.20",
+    "typing_extensions==4.16.0"
+   ],
+   "ref": "anyio==4.15.1"
+  },
+  {
+   "dependsOn": [
+    "cffi==2.1.1"
+   ],
+   "ref": "argon2-cffi-bindings==26.1.0"
+  },
+  {
+   "dependsOn": [
+    "argon2-cffi-bindings==26.1.0"
+   ],
+   "ref": "argon2-cffi==25.1.0"
+  },
+  {
+   "dependsOn": [
+    "typing_extensions==4.16.0"
+   ],
+   "ref": "asgiref==3.12.1"
+  },
+  {
+   "ref": "attrs==26.1.0",
+   "dependsOn": []
+  },
+  {
+   "ref": "certifi==2026.10.19",
+   "dependsOn": []
+  },
+  {
+   "dependsOn": [
+    "pycparser==3.12"
+   ],
+   "ref": "cffi==2.1.1"
+  },
+  {
+   "ref": "charset-normalizer==3.5.2",
+   "dependsOn": []
+  },
+  {
+   "ref": "click==8.5.0",
+   "dependsOn": []
+  },
+  {
+   "ref": "colorama==0.4.6",
+   "dependsOn": []
+  },
+  {
+   "dependsOn": [
+    "colorama==0.4.6"
+   ],
+   "ref": "colorlog==6.12.0"
+  },
+  {
+   "dependsOn": [
+    "python-dateutil==3.0.0"
+   ],
+   "ref": "croniter==6.2.4"
+  },
+  {
+   "dependsOn": [
+    "PyYAML==6.0.3",
+    "annotated-doc==0.0.5",
+    "httpx2==2.16.0",
+    "opentelemetry-api==1.45.1",
+    "pydantic==2.14.1",
+    "python-multipart==0.0.32",
+    "starlette==1.9.0",
+    "typing-inspection==0.4.4",
+    "typing_extensions==4.16.0",
+    "uvicorn==0.54.0"
+   ],
+   "ref": "fastapi==0.159.1"
+  },
+  {
+   "ref": "filelock==4.2.4",
+   "dependsOn": []
+  },
+  {
+   "ref": "flatbuffers==25.12.19",
+   "dependsOn": []
+  },
+  {
+   "dependsOn": [
+    "numpy==2.5.4",
+    "requests==2.34.2",
+    "tqdm==4.70.1",
+    "urllib3==2.8.0"
+   ],
+   "ref": "fsspec==2026.9.0"
+  },
+  {
+   "ref": "h11==0.16.0",
+   "dependsOn": []
+  },
+  {
+   "dependsOn": [],
+   "ref": "hf-xet==1.8.0"
+  },
+  {
+   "dependsOn": [
+    "anyio==4.15.1",
+    "h11==0.16.0",
+    "truststore==0.10.5"
+   ],
+   "ref": "httpcore2==2.16.0"
+  },
+  {
+   "dependsOn": [
+    "anyio==4.15.1",
+    "click==8.5.0",
+    "httpcore2==2.16.0",
+    "idna==3.20",
+    "truststore==0.10.5",
+    "typing_extensions==4.16.0"
+   ],
+   "ref": "httpx2==2.16.0"
+  },
+  {
+   "dependsOn": [
+    "PyYAML==6.0.3",
+    "click==8.5.0",
+    "fastapi==0.159.1",
+    "filelock==4.2.4",
+    "fsspec==2026.9.0",
+    "hf-xet==1.8.0",
+    "httpx2==2.16.0",
+    "numpy==2.5.4",
+    "packaging==26.3",
+    "pillow==13.0.0",
+    "requests==2.34.2",
+    "tqdm==4.70.1",
+    "typing_extensions==4.16.0"
+   ],
+   "ref": "huggingface_hub==2.4.0"
+  },
+  {
+   "dependsOn": [],
+   "ref": "idna==3.20"
+  },
+  {
+   "ref": "numpy==2.5.4",
+   "dependsOn": []
+  },
+  {
+   "dependsOn": [
+    "PyYAML==6.0.3",
+    "attrs==26.1.0"
+   ],
+   "ref": "omegaconf==2.4.0"
+  },
+  {
+   "dependsOn": [
+    "flatbuffers==25.12.19",
+    "numpy==2.5.4",
+    "packaging==26.3",
+    "protobuf==7.36.2"
+   ],
+   "ref": "onnxruntime==1.31.0"
+  },
+  {
+   "dependsOn": [
+    "numpy==2.5.4"
+   ],
+   "ref": "opencv-python-headless==5.0.0.93"
+  },
+  {
+   "dependsOn": [
+    "typing_extensions==4.16.0"
+   ],
+   "ref": "opentelemetry-api==1.45.1"
+  },
+  {
+   "ref": "packaging==26.3",
+   "dependsOn": []
+  },
+  {
+   "dependsOn": [
+    "packaging==26.3"
+   ],
+   "ref": "pillow==13.0.0"
+  },
+  {
+   "dependsOn": [
+    "SQLAlchemy==2.1.6",
+    "asgiref==3.12.1",
+    "attrs==26.1.0",
+    "croniter==6.2.4",
+    "packaging==26.3",
+    "psycopg==3.3.6",
+    "python-dateutil==3.0.0",
+    "typing_extensions==4.16.0"
+   ],
+   "ref": "procrastinate==3.10.0"
+  },
+  {
+   "ref": "protobuf==7.36.2",
+   "dependsOn": []
+  },
+  {
+   "ref": "psycopg-binary==3.3.6",
+   "dependsOn": []
+  },
+  {
+   "dependsOn": [
+    "anyio==4.15.1",
+    "typing_extensions==4.16.0"
+   ],
+   "ref": "psycopg-pool==3.3.3"
+  },
+  {
+   "dependsOn": [
+    "anyio==4.15.1",
+    "psycopg-binary==3.3.6",
+    "psycopg-pool==3.3.3",
+    "typing_extensions==4.16.0",
+    "tzdata==2026.5"
+   ],
+   "ref": "psycopg==3.3.6"
+  },
+  {
+   "ref": "pyclipper==1.4.0",
+   "dependsOn": []
+  },
+  {
+   "ref": "pycparser==3.12",
+   "dependsOn": []
+  },
+  {
+   "dependsOn": [
+    "annotated-types==0.8.0",
+    "pydantic_core==2.50.1",
+    "typing-inspection==0.4.4",
+    "typing_extensions==4.16.0",
+    "tzdata==2026.5"
+   ],
+   "ref": "pydantic==2.14.1"
+  },
+  {
+   "dependsOn": [
+    "typing_extensions==4.16.0"
+   ],
+   "ref": "pydantic_core==2.50.1"
+  },
+  {
+   "ref": "pypdfium2==5.14.0",
+   "dependsOn": []
+  },
+  {
+   "dependsOn": [
+    "six==1.17.0",
+    "tzdata==2026.5"
+   ],
+   "ref": "python-dateutil==3.0.0"
+  },
+  {
+   "ref": "python-multipart==0.0.32",
+   "dependsOn": []
+  },
+  {
+   "dependsOn": [
+    "PyYAML==6.0.3",
+    "colorlog==6.12.0",
+    "numpy==2.5.4",
+    "omegaconf==2.4.0",
+    "opencv-python-headless==5.0.0.93",
+    "pillow==13.0.0",
+    "pyclipper==1.4.0",
+    "requests==2.34.2",
+    "shapely==2.2.0",
+    "six==1.17.0",
+    "tqdm==4.70.1"
+   ],
+   "ref": "rapidocr==3.10.0"
+  },
+  {
+   "dependsOn": [
+    "certifi==2026.10.19",
+    "charset-normalizer==3.5.2",
+    "idna==3.20",
+    "urllib3==2.8.0"
+   ],
+   "ref": "requests==2.34.2"
+  },
+  {
+   "dependsOn": [
+    "numpy==2.5.4"
+   ],
+   "ref": "shapely==2.2.0"
+  },
+  {
+   "ref": "six==1.17.0",
+   "dependsOn": []
+  },
+  {
+   "dependsOn": [
+    "PyYAML==6.0.3",
+    "anyio==4.15.1",
+    "httpx2==2.16.0",
+    "opentelemetry-api==1.45.1",
+    "python-multipart==0.0.32",
+    "typing_extensions==4.16.0"
+   ],
+   "ref": "starlette==1.9.0"
+  },
+  {
+   "dependsOn": [
+    "huggingface_hub==2.4.0",
+    "numpy==2.5.4",
+    "requests==2.34.2"
+   ],
+   "ref": "tokenizers==0.23.3"
+  },
+  {
+   "dependsOn": [
+    "colorama==0.4.6",
+    "requests==2.34.2"
+   ],
+   "ref": "tqdm==4.70.1"
+  },
+  {
+   "ref": "truststore==0.10.5",
+   "dependsOn": []
+  },
+  {
+   "dependsOn": [
+    "typing_extensions==4.16.0"
+   ],
+   "ref": "typing-inspection==0.4.4"
+  },
+  {
+   "ref": "typing_extensions==4.16.0",
+   "dependsOn": []
+  },
+  {
+   "ref": "tzdata==2026.5",
+   "dependsOn": []
+  },
+  {
+   "ref": "urllib3==2.8.0",
+   "dependsOn": []
+  },
+  {
+   "dependsOn": [
+    "PyYAML==6.0.3",
+    "click==8.5.0",
+    "h11==0.16.0",
+    "typing_extensions==4.16.0"
+   ],
+   "ref": "uvicorn==0.54.0"
+  }
+ ],
+ "metadata": {
+  "component": {
+   "bom-ref": "root-component",
+   "description": "Local-first document intelligence for invoices, receipts and purchase orders, with evidence for every extracted field.",
+   "licenses": [
+    {
+     "license": {
+      "acknowledgement": "declared",
+      "id": "Apache-2.0"
+     }
+    }
+   ],
+   "name": "documind",
+   "type": "application",
+   "version": "0.1.0"
+  },
+  "timestamp": "2026-11-11T04:51:54.447941+00:00",
+  "tools": {
+   "components": [
+    {
+     "description": "CycloneDX Software Bill of Materials (SBOM) generator for Python projects and environments",
+     "externalReferences": [
+      {
+       "type": "build-system",
+       "url": "https://github.com/CycloneDX/cyclonedx-python/actions"
+      },
+      {
+       "type": "distribution",
+       "url": "https://pypi.org/project/cyclonedx-bom/"
+      },
+      {
+       "type": "documentation",
+       "url": "https://cyclonedx-bom-tool.readthedocs.io/"
+      },
+      {
+       "type": "issue-tracker",
+       "url": "https://github.com/CycloneDX/cyclonedx-python/issues"
+      },
+      {
+       "type": "license",
+       "url": "https://github.com/CycloneDX/cyclonedx-python/blob/main/LICENSE"
+      },
+      {
+       "type": "release-notes",
+       "url": "https://github.com/CycloneDX/cyclonedx-python/blob/main/CHANGELOG.md"
+      },
+      {
+       "type": "vcs",
+       "url": "https://github.com/CycloneDX/cyclonedx-python/"
+      },
+      {
+       "type": "website",
+       "url": "https://github.com/CycloneDX/cyclonedx-python/#readme"
+      }
+     ],
+     "group": "CycloneDX",
+     "licenses": [
+      {
+       "license": {
+        "acknowledgement": "declared",
+        "id": "Apache-2.0"
+       }
+      }
+     ],
+     "name": "cyclonedx-py",
+     "type": "application",
+     "version": "7.6.0"
+    },
+    {
+     "description": "Python library for CycloneDX",
+     "externalReferences": [
+      {
+       "type": "build-system",
+       "url": "https://github.com/CycloneDX/cyclonedx-python-lib/actions"
+      },
+      {
+       "type": "distribution",
+       "url": "https://pypi.org/project/cyclonedx-python-lib/"
+      },
+      {
+       "type": "documentation",
+       "url": "https://cyclonedx-python-library.readthedocs.io/"
+      },
+      {
+       "type": "issue-tracker",
+       "url": "https://github.com/CycloneDX/cyclonedx-python-lib/issues"
+      },
+      {
+       "type": "license",
+       "url": "https://github.com/CycloneDX/cyclonedx-python-lib/blob/main/LICENSE"
+      },
+      {
+       "type": "release-notes",
+       "url": "https://github.com/CycloneDX/cyclonedx-python-lib/blob/main/CHANGELOG.md"
+      },
+      {
+       "type": "vcs",
+       "url": "https://github.com/CycloneDX/cyclonedx-python-lib"
+      },
+      {
+       "type": "website",
+       "url": "https://github.com/CycloneDX/cyclonedx-python-lib/#readme"
+      }
+     ],
+     "group": "CycloneDX",
+     "licenses": [
+      {
+       "license": {
+        "acknowledgement": "declared",
+        "id": "Apache-2.0"
+       }
+      }
+     ],
+     "name": "cyclonedx-python-lib",
+     "type": "library",
+     "version": "11.12.0"
+    }
+   ]
+  }
+ },
+ "serialNumber": "urn:uuid:41fdc60c-11b9-4d12-bc76-c1f4e837c56b",
+ "version": 1,
+ "$schema": "http://cyclonedx.org/schema/bom-1.6.schema.json",
+ "bomFormat": "CycloneDX",
+ "specVersion": "1.6"
+}

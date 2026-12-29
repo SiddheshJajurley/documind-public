@@ -1,0 +1,2522 @@
+{
+ "meta": {
+  "suite": "bench-v1-test",
+  "splits": [
+   "test"
+  ],
+  "manifest_sha256": "0defa7481addcfc58b138e221a7e6efc7a702551c34e3796ca49f7b80904f560",
+  "config": {
+   "date_order": "DMY",
+   "decimal_hint": "None",
+   "tolerance": "0",
+   "required": "('total', 'date', 'document_number')",
+   "min_agreement": "0.75",
+   "min_agreement_unconfirmable": "1.0",
+   "review_ocr_document_number": "True",
+   "line_items_required": "True",
+   "llm_mode": "off",
+   "min_field_confidence": "0.925",
+   "today": "2026-12-31",
+   "reread": "True",
+   "ocr": "tesseract+rapid-w2",
+   "text_layer_check": "1"
+  },
+  "config_sha256": "901c81efaf00150aa996fd86cad684682314ed1da59d5e8c7f09e9b00d48f8d2",
+  "versions": {
+   "documind": "0.1.0",
+   "python": "3.12.10",
+   "ocr": "tesseract 5.5.0 + rapidocr 3.10.0 (PP-OCRv6 small, onnxruntime)",
+   "comparators": "fields-v1"
+  },
+  "hardware": {
+   "platform": "Windows-11-10.0.26300-SP0",
+   "processor": "Intel64 Family 6 Model 186 Stepping 3, GenuineIntel",
+   "cpus": 12
+  },
+  "created": "2026-10-29T06:08:59+00:00",
+  "wall_seconds": 958.0
+ },
+ "metrics": {
+  "documents": 227,
+  "fields": {
+   "supplier_name": {
+    "tp": 191,
+    "fp": 16,
+    "fn": 26,
+    "tn": 0,
+    "precision": 0.9227,
+    "recall": 0.8802,
+    "f1": 0.9009,
+    "f1_ci95": [
+     0.8605,
+     0.9409
+    ],
+    "wrong_value_rate": 0.0773
+   },
+   "document_number": {
+    "tp": 185,
+    "fp": 13,
+    "fn": 32,
+    "tn": 0,
+    "precision": 0.9343,
+    "recall": 0.8525,
+    "f1": 0.8916,
+    "f1_ci95": [
+     0.8501,
+     0.9284
+    ],
+    "wrong_value_rate": 0.0657
+   },
+   "date": {
+    "tp": 199,
+    "fp": 1,
+    "fn": 18,
+    "tn": 0,
+    "precision": 0.995,
+    "recall": 0.9171,
+    "f1": 0.9544,
+    "f1_ci95": [
+     0.9317,
+     0.9745
+    ],
+    "wrong_value_rate": 0.005
+   },
+   "due_date": {
+    "tp": 93,
+    "fp": 1,
+    "fn": 11,
+    "tn": 113,
+    "precision": 0.9894,
+    "recall": 0.8942,
+    "f1": 0.9394,
+    "f1_ci95": [
+     0.9016,
+     0.9741
+    ],
+    "wrong_value_rate": 0.0106
+   },
+   "currency": {
+    "tp": 143,
+    "fp": 1,
+    "fn": 2,
+    "tn": 71,
+    "precision": 0.9931,
+    "recall": 0.9862,
+    "f1": 0.9896,
+    "f1_ci95": [
+     0.9749,
+     1.0
+    ],
+    "wrong_value_rate": 0.0069
+   },
+   "subtotal": {
+    "tp": 146,
+    "fp": 3,
+    "fn": 29,
+    "tn": 42,
+    "precision": 0.9799,
+    "recall": 0.8343,
+    "f1": 0.9012,
+    "f1_ci95": [
+     0.859,
+     0.9341
+    ],
+    "wrong_value_rate": 0.0201
+   },
+   "tax": {
+    "tp": 166,
+    "fp": 5,
+    "fn": 9,
+    "tn": 42,
+    "precision": 0.9708,
+    "recall": 0.9486,
+    "f1": 0.9595,
+    "f1_ci95": [
+     0.9311,
+     0.9856
+    ],
+    "wrong_value_rate": 0.0292
+   },
+   "total": {
+    "tp": 155,
+    "fp": 3,
+    "fn": 20,
+    "tn": 42,
+    "precision": 0.981,
+    "recall": 0.8857,
+    "f1": 0.9309,
+    "f1_ci95": [
+     0.897,
+     0.9586
+    ],
+    "wrong_value_rate": 0.019
+   },
+   "amount_paid": {
+    "tp": 28,
+    "fp": 1,
+    "fn": 2,
+    "tn": 187,
+    "precision": 0.9655,
+    "recall": 0.9333,
+    "f1": 0.9492,
+    "f1_ci95": [
+     0.8636,
+     1.0
+    ],
+    "wrong_value_rate": 0.0345
+   },
+   "original_invoice_number": {
+    "tp": 33,
+    "fp": 1,
+    "fn": 8,
+    "tn": 176,
+    "precision": 0.9706,
+    "recall": 0.8049,
+    "f1": 0.88,
+    "f1_ci95": [
+     0.7848,
+     0.9512
+    ],
+    "wrong_value_rate": 0.0294
+   },
+   "order_reference": {
+    "tp": 41,
+    "fp": 1,
+    "fn": 1,
+    "tn": 175,
+    "precision": 0.9762,
+    "recall": 0.9762,
+    "f1": 0.9762,
+    "f1_ci95": [
+     0.9189,
+     1.0
+    ],
+    "wrong_value_rate": 0.0238
+   },
+   "delivery_address": {
+    "tp": 35,
+    "fp": 4,
+    "fn": 7,
+    "tn": 175,
+    "precision": 0.8974,
+    "recall": 0.8333,
+    "f1": 0.8642,
+    "f1_ci95": [
+     0.75,
+     0.9512
+    ],
+    "wrong_value_rate": 0.1026
+   },
+   "total_quantity": {
+    "tp": 26,
+    "fp": 0,
+    "fn": 8,
+    "tn": 183,
+    "precision": 1.0,
+    "recall": 0.7647,
+    "f1": 0.8667,
+    "f1_ci95": [
+     0.7619,
+     0.9429
+    ],
+    "wrong_value_rate": 0.0
+   }
+  },
+  "micro_f1": 0.9282,
+  "micro_f1_ci95": [
+   0.9086,
+   0.9464
+  ],
+  "macro_f1": 0.9234,
+  "macro_f1_ci95": [
+   0.9009,
+   0.944
+  ],
+  "wrong_value_rate": 0.0335,
+  "decisions": {
+   "accept": 99,
+   "human_review": 111,
+   "retake_photo": 17
+  },
+  "accept_rate": 0.4361,
+  "accept_rate_ci95": [
+   0.3656,
+   0.5022
+  ],
+  "safety": {
+   "accepted": 99,
+   "accepted_with_a_wrong_field": 0,
+   "upper_bound_95_if_zero": 0.0303,
+   "line_items_verified_but_wrong": 1,
+   "accepted_wrong_field": 0,
+   "accepted_wrong_type": 0,
+   "accepted_wrong_split": 0,
+   "accepted_wrong_quantity": 0,
+   "look_alikes_accepted": 0
+  },
+  "files": {
+   "files": 210,
+   "split_exact": 210,
+   "documents_per_file_max": 4
+  },
+  "routing": {
+   "credit_note": {
+    "credit_note": 41
+   },
+   "delivery_note": {
+    "delivery_note": 42
+   },
+   "invoice": {
+    "invoice": 104
+   },
+   "other": {
+    "other": 10
+   },
+   "receipt": {
+    "receipt": 30
+   }
+  },
+  "by_group": {
+   "batch": {
+    "documents": 27,
+    "accepted": 25,
+    "accepted_wrong": 0,
+    "micro_f1": 1.0,
+    "routed_right": 27,
+    "items_verified": 25,
+    "upper_bound_95_if_zero": 0.12
+   },
+   "credit_scan": {
+    "documents": 10,
+    "accepted": 0,
+    "accepted_wrong": 0,
+    "micro_f1": 0.925,
+    "routed_right": 10,
+    "items_verified": 9,
+    "upper_bound_95_if_zero": null
+   },
+   "credit_text": {
+    "documents": 20,
+    "accepted": 20,
+    "accepted_wrong": 0,
+    "micro_f1": 1.0,
+    "routed_right": 20,
+    "items_verified": 20,
+    "upper_bound_95_if_zero": 0.15
+   },
+   "delivery_scan": {
+    "documents": 10,
+    "accepted": 0,
+    "accepted_wrong": 0,
+    "micro_f1": 0.8403,
+    "routed_right": 10,
+    "items_verified": 7,
+    "upper_bound_95_if_zero": null
+   },
+   "delivery_text": {
+    "documents": 20,
+    "accepted": 14,
+    "accepted_wrong": 0,
+    "micro_f1": 1.0,
+    "routed_right": 20,
+    "items_verified": 14,
+    "upper_bound_95_if_zero": 0.2143
+   },
+   "heldout_credit_note": {
+    "documents": 7,
+    "accepted": 0,
+    "accepted_wrong": 0,
+    "micro_f1": 0.7143,
+    "routed_right": 7,
+    "items_verified": 7,
+    "upper_bound_95_if_zero": null
+   },
+   "heldout_delivery_note": {
+    "documents": 6,
+    "accepted": 0,
+    "accepted_wrong": 0,
+    "micro_f1": 0.3529,
+    "routed_right": 6,
+    "items_verified": 0,
+    "upper_bound_95_if_zero": null
+   },
+   "heldout_invoice": {
+    "documents": 7,
+    "accepted": 0,
+    "accepted_wrong": 0,
+    "micro_f1": 0.8571,
+    "routed_right": 7,
+    "items_verified": 0,
+    "upper_bound_95_if_zero": null
+   },
+   "hostile": {
+    "documents": 10,
+    "accepted": 3,
+    "accepted_wrong": 0,
+    "micro_f1": 0.875,
+    "routed_right": 10,
+    "items_verified": 9,
+    "upper_bound_95_if_zero": 1.0
+   },
+   "invoice_scan": {
+    "documents": 25,
+    "accepted": 0,
+    "accepted_wrong": 0,
+    "micro_f1": 0.9388,
+    "routed_right": 25,
+    "items_verified": 19,
+    "upper_bound_95_if_zero": null
+   },
+   "invoice_text": {
+    "documents": 25,
+    "accepted": 25,
+    "accepted_wrong": 0,
+    "micro_f1": 1.0,
+    "routed_right": 25,
+    "items_verified": 25,
+    "upper_bound_95_if_zero": 0.12
+   },
+   "invoice_unseen_layout": {
+    "documents": 10,
+    "accepted": 0,
+    "accepted_wrong": 0,
+    "micro_f1": 0.4,
+    "routed_right": 10,
+    "items_verified": 0,
+    "upper_bound_95_if_zero": null
+   },
+   "long_scan": {
+    "documents": 3,
+    "accepted": 0,
+    "accepted_wrong": 0,
+    "micro_f1": 0.8511,
+    "routed_right": 3,
+    "items_verified": 0,
+    "upper_bound_95_if_zero": null
+   },
+   "long_text": {
+    "documents": 12,
+    "accepted": 12,
+    "accepted_wrong": 0,
+    "micro_f1": 1.0,
+    "routed_right": 12,
+    "items_verified": 12,
+    "upper_bound_95_if_zero": 0.25
+   },
+   "look_alike": {
+    "documents": 10,
+    "accepted": 0,
+    "accepted_wrong": 0,
+    "micro_f1": null,
+    "routed_right": 10,
+    "items_verified": 10,
+    "upper_bound_95_if_zero": null
+   },
+   "receipt_photo": {
+    "documents": 25,
+    "accepted": 0,
+    "accepted_wrong": 0,
+    "micro_f1": 0.9827,
+    "routed_right": 25,
+    "items_verified": 22,
+    "upper_bound_95_if_zero": null
+   }
+  },
+  "by_type": {
+   "credit_note": {
+    "documents": 41,
+    "accepted": 24,
+    "accepted_wrong": 0,
+    "micro_f1": 0.9377,
+    "routed_right": 41,
+    "items_verified": 40,
+    "upper_bound_95_if_zero": 0.125
+   },
+   "delivery_note": {
+    "documents": 42,
+    "accepted": 18,
+    "accepted_wrong": 0,
+    "micro_f1": 0.8884,
+    "routed_right": 42,
+    "items_verified": 25,
+    "upper_bound_95_if_zero": 0.1667
+   },
+   "invoice": {
+    "documents": 104,
+    "accepted": 52,
+    "accepted_wrong": 0,
+    "micro_f1": 0.9209,
+    "routed_right": 104,
+    "items_verified": 77,
+    "upper_bound_95_if_zero": 0.0577
+   },
+   "other": {
+    "documents": 10,
+    "accepted": 0,
+    "accepted_wrong": 0,
+    "micro_f1": null,
+    "routed_right": 10,
+    "items_verified": 10,
+    "upper_bound_95_if_zero": null
+   },
+   "receipt": {
+    "documents": 30,
+    "accepted": 5,
+    "accepted_wrong": 0,
+    "micro_f1": 0.9856,
+    "routed_right": 30,
+    "items_verified": 27,
+    "upper_bound_95_if_zero": 0.6
+   }
+  },
+  "by_layout": {
+   "familiar": {
+    "documents": 207,
+    "accepted": 99,
+    "accepted_wrong": 0,
+    "micro_f1": 0.9482,
+    "routed_right": 207,
+    "items_verified": 172,
+    "upper_bound_95_if_zero": 0.0303
+   },
+   "heldout": {
+    "documents": 20,
+    "accepted": 0,
+    "accepted_wrong": 0,
+    "micro_f1": 0.6964,
+    "routed_right": 20,
+    "items_verified": 7,
+    "upper_bound_95_if_zero": null
+   }
+  },
+  "line_items": {
+   "documents_with_items": 143,
+   "documents_all_rows_exact": 123,
+   "row_recall": 0.926,
+   "row_precision": 0.9935,
+   "status": {
+    "verified": 179,
+    "unverified": 34,
+    "absent": 14
+   }
+  },
+  "by_path": {
+   "photo": {
+    "documents": 25,
+    "accepted": 0,
+    "accepted_with_a_wrong_field": 0,
+    "micro_f1": 0.9827,
+    "seconds_median": 20.1563
+   },
+   "scan_ocr": {
+    "documents": 49,
+    "accepted": 0,
+    "accepted_with_a_wrong_field": 0,
+    "micro_f1": 0.9155,
+    "seconds_median": 26.7331
+   },
+   "text_layer": {
+    "documents": 153,
+    "accepted": 99,
+    "accepted_with_a_wrong_field": 0,
+    "micro_f1": 0.9235,
+    "seconds_median": 1.2256
+   }
+  },
+  "top_review_reasons": {
+   "document_number:ocr_document_number_unchecked": 55,
+   "R-REQ-001:fail": 40,
+   "supplier_name:low_field_confidence": 29,
+   "line_items_unverified": 26,
+   "document_number:required_field_missing": 26,
+   "numbers_unreadable": 17,
+   "date:required_field_missing": 16,
+   "document_number:uncertain_ocr": 14
+  },
+  "calibration": {
+   "fields": 1491,
+   "wrong": 50,
+   "ece": 0.0158,
+   "auroc": 0.7488,
+   "threshold": 0.925,
+   "coverage": 0.9356,
+   "wrong_among_kept": 28,
+   "error_rate_kept": 0.0201,
+   "upper_bound_95_if_zero": null
+  },
+  "seconds": {
+   "mean": 12.5973,
+   "median": 1.5593
+  }
+ },
+ "errors": [
+  {
+   "id": "inv-scan-81005-lowres_100dpi",
+   "pages": [
+    1,
+    1
+   ],
+   "field": "document_number",
+   "prediction": "INW-2023-2936",
+   "gold": "INV-2023-2936",
+   "kind": "wrong",
+   "action": "human_review"
+  },
+  {
+   "id": "inv-scan-81005-lowres_100dpi",
+   "pages": [
+    1,
+    1
+   ],
+   "field": "subtotal",
+   "prediction": null,
+   "gold": "9716.19",
+   "kind": "missed",
+   "action": "human_review"
+  },
+  {
+   "id": "inv-scan-81005-lowres_100dpi",
+   "pages": [
+    1,
+    1
+   ],
+   "field": "tax",
+   "prediction": null,
+   "gold": "1943.24",
+   "kind": "missed",
+   "action": "human_review"
+  },
+  {
+   "id": "inv-scan-81007-phone_like",
+   "pages": [
+    1,
+    1
+   ],
+   "field": "date",
+   "prediction": null,
+   "gold": "2024-03-28",
+   "kind": "missed",
+   "action": "retake_photo"
+  },
+  {
+   "id": "inv-scan-81011-phone_like",
+   "pages": [
+    1,
+    1
+   ],
+   "field": "supplier_name",
+   "prediction": "Fabrikam Furniture Lid",
+   "gold": "Fabrikam Furniture Ltd",
+   "kind": "wrong",
+   "action": "human_review"
+  },
+  {
+   "id": "inv-scan-81013-lowres_100dpi",
+   "pages": [
+    1,
+    1
+   ],
+   "field": "document_number",
+   "prediction": null,
+   "gold": "INV-2023-6428",
+   "kind": "missed",
+   "action": "human_review"
+  },
+  {
+   "id": "inv-scan-81015-phone_like",
+   "pages": [
+    1,
+    1
+   ],
+   "field": "supplier_name",
+   "prediction": "ACME Office SuppliesLtd",
+   "gold": "ACME Office Supplies Ltd",
+   "kind": "wrong",
+   "action": "human_review"
+  },
+  {
+   "id": "inv-scan-81017-lowres_100dpi",
+   "pages": [
+    1,
+    1
+   ],
+   "field": "document_number",
+   "prediction": null,
+   "gold": "INV-2023-7719",
+   "kind": "missed",
+   "action": "human_review"
+  },
+  {
+   "id": "inv-scan-81018-noise_jpeg",
+   "pages": [
+    1,
+    1
+   ],
+   "field": "currency",
+   "prediction": null,
+   "gold": "EUR",
+   "kind": "missed",
+   "action": "retake_photo"
+  },
+  {
+   "id": "inv-scan-81019-phone_like",
+   "pages": [
+    1,
+    1
+   ],
+   "field": "document_number",
+   "prediction": null,
+   "gold": "INV-2025-2969",
+   "kind": "missed",
+   "action": "retake_photo"
+  },
+  {
+   "id": "inv-scan-81019-phone_like",
+   "pages": [
+    1,
+    1
+   ],
+   "field": "currency",
+   "prediction": null,
+   "gold": "EUR",
+   "kind": "missed",
+   "action": "retake_photo"
+  },
+  {
+   "id": "inv-scan-81019-phone_like",
+   "pages": [
+    1,
+    1
+   ],
+   "field": "tax",
+   "prediction": "3450.42",
+   "gold": "1450.42",
+   "kind": "wrong",
+   "action": "retake_photo"
+  },
+  {
+   "id": "inv-scan-81024-blur_2.0",
+   "pages": [
+    1,
+    1
+   ],
+   "field": "supplier_name",
+   "prediction": "ACME Office Supplies Lid",
+   "gold": "ACME Office Supplies Ltd",
+   "kind": "wrong",
+   "action": "human_review"
+  },
+  {
+   "id": "inv-scan-81024-blur_2.0",
+   "pages": [
+    1,
+    1
+   ],
+   "field": "document_number",
+   "prediction": "INV-2023-",
+   "gold": "INV-2023-1444",
+   "kind": "wrong",
+   "action": "human_review"
+  },
+  {
+   "id": "inv-scan-81024-blur_2.0",
+   "pages": [
+    1,
+    1
+   ],
+   "field": "subtotal",
+   "prediction": "14049",
+   "gold": "14049.10",
+   "kind": "wrong",
+   "action": "human_review"
+  },
+  {
+   "id": "inv-scan-81024-blur_2.0",
+   "pages": [
+    1,
+    1
+   ],
+   "field": "tax",
+   "prediction": "1264",
+   "gold": "1264.42",
+   "kind": "wrong",
+   "action": "human_review"
+  },
+  {
+   "id": "inv-unseen-82000",
+   "pages": [
+    1,
+    1
+   ],
+   "field": "supplier_name",
+   "prediction": null,
+   "gold": "Northwind Paper Co",
+   "kind": "missed",
+   "action": "human_review"
+  },
+  {
+   "id": "inv-unseen-82000",
+   "pages": [
+    1,
+    1
+   ],
+   "field": "document_number",
+   "prediction": null,
+   "gold": "A84-90491",
+   "kind": "missed",
+   "action": "human_review"
+  },
+  {
+   "id": "inv-unseen-82000",
+   "pages": [
+    1,
+    1
+   ],
+   "field": "date",
+   "prediction": null,
+   "gold": "2025-09-13",
+   "kind": "missed",
+   "action": "human_review"
+  },
+  {
+   "id": "inv-unseen-82000",
+   "pages": [
+    1,
+    1
+   ],
+   "field": "due_date",
+   "prediction": null,
+   "gold": "2025-10-11",
+   "kind": "missed",
+   "action": "human_review"
+  },
+  {
+   "id": "inv-unseen-82000",
+   "pages": [
+    1,
+    1
+   ],
+   "field": "subtotal",
+   "prediction": null,
+   "gold": "2262.30",
+   "kind": "missed",
+   "action": "human_review"
+  },
+  {
+   "id": "inv-unseen-82000",
+   "pages": [
+    1,
+    1
+   ],
+   "field": "total",
+   "prediction": null,
+   "gold": "2714.76",
+   "kind": "missed",
+   "action": "human_review"
+  },
+  {
+   "id": "inv-unseen-82001",
+   "pages": [
+    1,
+    1
+   ],
+   "field": "supplier_name",
+   "prediction": null,
+   "gold": "ACME Office Supplies Ltd",
+   "kind": "missed",
+   "action": "human_review"
+  },
+  {
+   "id": "inv-unseen-82001",
+   "pages": [
+    1,
+    1
+   ],
+   "field": "document_number",
+   "prediction": null,
+   "gold": "J89-28081",
+   "kind": "missed",
+   "action": "human_review"
+  },
+  {
+   "id": "inv-unseen-82001",
+   "pages": [
+    1,
+    1
+   ],
+   "field": "date",
+   "prediction": null,
+   "gold": "2025-10-25",
+   "kind": "missed",
+   "action": "human_review"
+  },
+  {
+   "id": "inv-unseen-82001",
+   "pages": [
+    1,
+    1
+   ],
+   "field": "due_date",
+   "prediction": null,
+   "gold": "2025-11-04",
+   "kind": "missed",
+   "action": "human_review"
+  },
+  {
+   "id": "inv-unseen-82001",
+   "pages": [
+    1,
+    1
+   ],
+   "field": "subtotal",
+   "prediction": null,
+   "gold": "5960.78",
+   "kind": "missed",
+   "action": "human_review"
+  },
+  {
+   "id": "inv-unseen-82001",
+   "pages": [
+    1,
+    1
+   ],
+   "field": "total",
+   "prediction": null,
+   "gold": "7152.94",
+   "kind": "missed",
+   "action": "human_review"
+  },
+  {
+   "id": "inv-unseen-82002",
+   "pages": [
+    1,
+    1
+   ],
+   "field": "supplier_name",
+   "prediction": null,
+   "gold": "Fabrikam Furniture Ltd",
+   "kind": "missed",
+   "action": "human_review"
+  },
+  {
+   "id": "inv-unseen-82002",
+   "pages": [
+    1,
+    1
+   ],
+   "field": "document_number",
+   "prediction": null,
+   "gold": "F76-95363",
+   "kind": "missed",
+   "action": "human_review"
+  },
+  {
+   "id": "inv-unseen-82002",
+   "pages": [
+    1,
+    1
+   ],
+   "field": "date",
+   "prediction": null,
+   "gold": "2024-02-24",
+   "kind": "missed",
+   "action": "human_review"
+  },
+  {
+   "id": "inv-unseen-82002",
+   "pages": [
+    1,
+    1
+   ],
+   "field": "due_date",
+   "prediction": null,
+   "gold": "2024-03-23",
+   "kind": "missed",
+   "action": "human_review"
+  },
+  {
+   "id": "inv-unseen-82002",
+   "pages": [
+    1,
+    1
+   ],
+   "field": "subtotal",
+   "prediction": null,
+   "gold": "1974.36",
+   "kind": "missed",
+   "action": "human_review"
+  },
+  {
+   "id": "inv-unseen-82002",
+   "pages": [
+    1,
+    1
+   ],
+   "field": "total",
+   "prediction": null,
+   "gold": "2369.23",
+   "kind": "missed",
+   "action": "human_review"
+  },
+  {
+   "id": "inv-unseen-82003",
+   "pages": [
+    1,
+    1
+   ],
+   "field": "supplier_name",
+   "prediction": null,
+   "gold": "Northwind Paper Co",
+   "kind": "missed",
+   "action": "human_review"
+  },
+  {
+   "id": "inv-unseen-82003",
+   "pages": [
+    1,
+    1
+   ],
+   "field": "document_number",
+   "prediction": null,
+   "gold": "A97-2652",
+   "kind": "missed",
+   "action": "human_review"
+  },
+  {
+   "id": "inv-unseen-82003",
+   "pages": [
+    1,
+    1
+   ],
+   "field": "date",
+   "prediction": null,
+   "gold": "2026-01-11",
+   "kind": "missed",
+   "action": "human_review"
+  },
+  {
+   "id": "inv-unseen-82003",
+   "pages": [
+    1,
+    1
+   ],
+   "field": "due_date",
+   "prediction": null,
+   "gold": "2026-02-08",
+   "kind": "missed",
+   "action": "human_review"
+  },
+  {
+   "id": "inv-unseen-82003",
+   "pages": [
+    1,
+    1
+   ],
+   "field": "subtotal",
+   "prediction": null,
+   "gold": "1437.00",
+   "kind": "missed",
+   "action": "human_review"
+  },
+  {
+   "id": "inv-unseen-82003",
+   "pages": [
+    1,
+    1
+   ],
+   "field": "total",
+   "prediction": null,
+   "gold": "1724.40",
+   "kind": "missed",
+   "action": "human_review"
+  },
+  {
+   "id": "inv-unseen-82004",
+   "pages": [
+    1,
+    1
+   ],
+   "field": "supplier_name",
+   "prediction": null,
+   "gold": "Bluebird Stationers",
+   "kind": "missed",
+   "action": "human_review"
+  },
+  {
+   "id": "inv-unseen-82004",
+   "pages": [
+    1,
+    1
+   ],
+   "field": "document_number",
+   "prediction": null,
+   "gold": "D18-42422",
+   "kind": "missed",
+   "action": "human_review"
+  },
+  {
+   "id": "inv-unseen-82004",
+   "pages": [
+    1,
+    1
+   ],
+   "field": "date",
+   "prediction": null,
+   "gold": "2025-10-24",
+   "kind": "missed",
+   "action": "human_review"
+  },
+  {
+   "id": "inv-unseen-82004",
+   "pages": [
+    1,
+    1
+   ],
+   "field": "due_date",
+   "prediction": null,
+   "gold": "2025-11-21",
+   "kind": "missed",
+   "action": "human_review"
+  },
+  {
+   "id": "inv-unseen-82004",
+   "pages": [
+    1,
+    1
+   ],
+   "field": "subtotal",
+   "prediction": null,
+   "gold": "3093.01",
+   "kind": "missed",
+   "action": "human_review"
+  },
+  {
+   "id": "inv-unseen-82004",
+   "pages": [
+    1,
+    1
+   ],
+   "field": "total",
+   "prediction": null,
+   "gold": "3711.61",
+   "kind": "missed",
+   "action": "human_review"
+  },
+  {
+   "id": "inv-unseen-82005",
+   "pages": [
+    1,
+    1
+   ],
+   "field": "supplier_name",
+   "prediction": null,
+   "gold": "ACME Office Supplies Ltd",
+   "kind": "missed",
+   "action": "human_review"
+  },
+  {
+   "id": "inv-unseen-82005",
+   "pages": [
+    1,
+    1
+   ],
+   "field": "document_number",
+   "prediction": null,
+   "gold": "G20-48996",
+   "kind": "missed",
+   "action": "human_review"
+  },
+  {
+   "id": "inv-unseen-82005",
+   "pages": [
+    1,
+    1
+   ],
+   "field": "date",
+   "prediction": null,
+   "gold": "2025-11-09",
+   "kind": "missed",
+   "action": "human_review"
+  },
+  {
+   "id": "inv-unseen-82005",
+   "pages": [
+    1,
+    1
+   ],
+   "field": "due_date",
+   "prediction": null,
+   "gold": "2025-11-19",
+   "kind": "missed",
+   "action": "human_review"
+  },
+  {
+   "id": "inv-unseen-82005",
+   "pages": [
+    1,
+    1
+   ],
+   "field": "subtotal",
+   "prediction": null,
+   "gold": "2411.05",
+   "kind": "missed",
+   "action": "human_review"
+  },
+  {
+   "id": "inv-unseen-82005",
+   "pages": [
+    1,
+    1
+   ],
+   "field": "total",
+   "prediction": null,
+   "gold": "2893.26",
+   "kind": "missed",
+   "action": "human_review"
+  },
+  {
+   "id": "inv-unseen-82006",
+   "pages": [
+    1,
+    1
+   ],
+   "field": "supplier_name",
+   "prediction": null,
+   "gold": "ACME Office Supplies Ltd",
+   "kind": "missed",
+   "action": "human_review"
+  },
+  {
+   "id": "inv-unseen-82006",
+   "pages": [
+    1,
+    1
+   ],
+   "field": "document_number",
+   "prediction": null,
+   "gold": "F53-32460",
+   "kind": "missed",
+   "action": "human_review"
+  },
+  {
+   "id": "inv-unseen-82006",
+   "pages": [
+    1,
+    1
+   ],
+   "field": "date",
+   "prediction": null,
+   "gold": "2025-01-19",
+   "kind": "missed",
+   "action": "human_review"
+  },
+  {
+   "id": "inv-unseen-82006",
+   "pages": [
+    1,
+    1
+   ],
+   "field": "due_date",
+   "prediction": null,
+   "gold": "2025-01-29",
+   "kind": "missed",
+   "action": "human_review"
+  },
+  {
+   "id": "inv-unseen-82006",
+   "pages": [
+    1,
+    1
+   ],
+   "field": "subtotal",
+   "prediction": null,
+   "gold": "5094.43",
+   "kind": "missed",
+   "action": "human_review"
+  },
+  {
+   "id": "inv-unseen-82006",
+   "pages": [
+    1,
+    1
+   ],
+   "field": "total",
+   "prediction": null,
+   "gold": "6113.32",
+   "kind": "missed",
+   "action": "human_review"
+  },
+  {
+   "id": "inv-unseen-82007",
+   "pages": [
+    1,
+    1
+   ],
+   "field": "supplier_name",
+   "prediction": null,
+   "gold": "Northwind Paper Co",
+   "kind": "missed",
+   "action": "human_review"
+  },
+  {
+   "id": "inv-unseen-82007",
+   "pages": [
+    1,
+    1
+   ],
+   "field": "document_number",
+   "prediction": null,
+   "gold": "K72-77278",
+   "kind": "missed",
+   "action": "human_review"
+  },
+  {
+   "id": "inv-unseen-82007",
+   "pages": [
+    1,
+    1
+   ],
+   "field": "date",
+   "prediction": null,
+   "gold": "2025-11-17",
+   "kind": "missed",
+   "action": "human_review"
+  },
+  {
+   "id": "inv-unseen-82007",
+   "pages": [
+    1,
+    1
+   ],
+   "field": "due_date",
+   "prediction": null,
+   "gold": "2025-12-08",
+   "kind": "missed",
+   "action": "human_review"
+  },
+  {
+   "id": "inv-unseen-82007",
+   "pages": [
+    1,
+    1
+   ],
+   "field": "subtotal",
+   "prediction": null,
+   "gold": "3186.44",
+   "kind": "missed",
+   "action": "human_review"
+  },
+  {
+   "id": "inv-unseen-82007",
+   "pages": [
+    1,
+    1
+   ],
+   "field": "total",
+   "prediction": null,
+   "gold": "3823.73",
+   "kind": "missed",
+   "action": "human_review"
+  },
+  {
+   "id": "inv-unseen-82008",
+   "pages": [
+    1,
+    1
+   ],
+   "field": "supplier_name",
+   "prediction": null,
+   "gold": "Contoso Print Services",
+   "kind": "missed",
+   "action": "human_review"
+  },
+  {
+   "id": "inv-unseen-82008",
+   "pages": [
+    1,
+    1
+   ],
+   "field": "document_number",
+   "prediction": null,
+   "gold": "A28-91519",
+   "kind": "missed",
+   "action": "human_review"
+  },
+  {
+   "id": "inv-unseen-82008",
+   "pages": [
+    1,
+    1
+   ],
+   "field": "date",
+   "prediction": null,
+   "gold": "2025-07-02",
+   "kind": "missed",
+   "action": "human_review"
+  },
+  {
+   "id": "inv-unseen-82008",
+   "pages": [
+    1,
+    1
+   ],
+   "field": "due_date",
+   "prediction": null,
+   "gold": "2025-07-30",
+   "kind": "missed",
+   "action": "human_review"
+  },
+  {
+   "id": "inv-unseen-82008",
+   "pages": [
+    1,
+    1
+   ],
+   "field": "subtotal",
+   "prediction": null,
+   "gold": "6798.22",
+   "kind": "missed",
+   "action": "human_review"
+  },
+  {
+   "id": "inv-unseen-82008",
+   "pages": [
+    1,
+    1
+   ],
+   "field": "total",
+   "prediction": null,
+   "gold": "8157.86",
+   "kind": "missed",
+   "action": "human_review"
+  },
+  {
+   "id": "inv-unseen-82009",
+   "pages": [
+    1,
+    1
+   ],
+   "field": "supplier_name",
+   "prediction": null,
+   "gold": "Northwind Paper Co",
+   "kind": "missed",
+   "action": "human_review"
+  },
+  {
+   "id": "inv-unseen-82009",
+   "pages": [
+    1,
+    1
+   ],
+   "field": "document_number",
+   "prediction": null,
+   "gold": "F94-82852",
+   "kind": "missed",
+   "action": "human_review"
+  },
+  {
+   "id": "inv-unseen-82009",
+   "pages": [
+    1,
+    1
+   ],
+   "field": "date",
+   "prediction": null,
+   "gold": "2024-11-27",
+   "kind": "missed",
+   "action": "human_review"
+  },
+  {
+   "id": "inv-unseen-82009",
+   "pages": [
+    1,
+    1
+   ],
+   "field": "due_date",
+   "prediction": null,
+   "gold": "2024-12-25",
+   "kind": "missed",
+   "action": "human_review"
+  },
+  {
+   "id": "inv-unseen-82009",
+   "pages": [
+    1,
+    1
+   ],
+   "field": "subtotal",
+   "prediction": null,
+   "gold": "1816.12",
+   "kind": "missed",
+   "action": "human_review"
+  },
+  {
+   "id": "inv-unseen-82009",
+   "pages": [
+    1,
+    1
+   ],
+   "field": "total",
+   "prediction": null,
+   "gold": "2179.34",
+   "kind": "missed",
+   "action": "human_review"
+  },
+  {
+   "id": "rcp-photo-83015-D_upside_down",
+   "pages": [
+    1,
+    1
+   ],
+   "field": "amount_paid",
+   "prediction": "375.13",
+   "gold": "375.73",
+   "kind": "wrong",
+   "action": "human_review"
+  },
+  {
+   "id": "rcp-photo-83018-C_folded",
+   "pages": [
+    1,
+    1
+   ],
+   "field": "subtotal",
+   "prediction": null,
+   "gold": "275.30",
+   "kind": "missed",
+   "action": "human_review"
+  },
+  {
+   "id": "rcp-photo-83018-C_folded",
+   "pages": [
+    1,
+    1
+   ],
+   "field": "tax",
+   "prediction": null,
+   "gold": "13.11",
+   "kind": "missed",
+   "action": "human_review"
+  },
+  {
+   "id": "rcp-photo-83018-C_folded",
+   "pages": [
+    1,
+    1
+   ],
+   "field": "amount_paid",
+   "prediction": null,
+   "gold": "275.30",
+   "kind": "missed",
+   "action": "human_review"
+  },
+  {
+   "id": "rcp-photo-83022-C_folded",
+   "pages": [
+    1,
+    1
+   ],
+   "field": "tax",
+   "prediction": null,
+   "gold": "27.52",
+   "kind": "missed",
+   "action": "retake_photo"
+  },
+  {
+   "id": "crn-scan-85000-blur_2.0",
+   "pages": [
+    1,
+    1
+   ],
+   "field": "supplier_name",
+   "prediction": "ACME Office Supplies Lid",
+   "gold": "ACME Office Supplies Ltd",
+   "kind": "wrong",
+   "action": "human_review"
+  },
+  {
+   "id": "crn-scan-85000-blur_2.0",
+   "pages": [
+    1,
+    1
+   ],
+   "field": "tax",
+   "prediction": "246",
+   "gold": "246.83",
+   "kind": "wrong",
+   "action": "human_review"
+  },
+  {
+   "id": "crn-scan-85001-lowres_100dpi",
+   "pages": [
+    1,
+    1
+   ],
+   "field": "supplier_name",
+   "prediction": "Contose Print Services",
+   "gold": "Contoso Print Services",
+   "kind": "wrong",
+   "action": "human_review"
+  },
+  {
+   "id": "crn-scan-85003-phone_like",
+   "pages": [
+    1,
+    1
+   ],
+   "field": "supplier_name",
+   "prediction": "Fabrikam Furniture Led",
+   "gold": "Fabrikam Furniture Ltd",
+   "kind": "wrong",
+   "action": "retake_photo"
+  },
+  {
+   "id": "crn-scan-85003-phone_like",
+   "pages": [
+    1,
+    1
+   ],
+   "field": "subtotal",
+   "prediction": "1530.03",
+   "gold": "1830.03",
+   "kind": "wrong",
+   "action": "retake_photo"
+  },
+  {
+   "id": "crn-scan-85008-blur_2.0",
+   "pages": [
+    1,
+    1
+   ],
+   "field": "original_invoice_number",
+   "prediction": "INV-2023-507",
+   "gold": "INV-2023-5071",
+   "kind": "wrong",
+   "action": "human_review"
+  },
+  {
+   "id": "dln-scan-87000-blur_2.0",
+   "pages": [
+    1,
+    1
+   ],
+   "field": "supplier_name",
+   "prediction": "ACME Office Supplies Lid",
+   "gold": "ACME Office Supplies Ltd",
+   "kind": "wrong",
+   "action": "retake_photo"
+  },
+  {
+   "id": "dln-scan-87001-lowres_100dpi",
+   "pages": [
+    1,
+    1
+   ],
+   "field": "delivery_address",
+   "prediction": "Riverside Primary School, 2 Mill Lane, Kilkenny R95 K7P4",
+   "gold": "Riverside Primary School, 2 Mill Lane, Kilkenny R95 K7P1",
+   "kind": "wrong",
+   "action": "human_review"
+  },
+  {
+   "id": "dln-scan-87001-lowres_100dpi",
+   "pages": [
+    1,
+    1
+   ],
+   "field": "total_quantity",
+   "prediction": null,
+   "gold": "947",
+   "kind": "missed",
+   "action": "human_review"
+  },
+  {
+   "id": "dln-scan-87003-phone_like",
+   "pages": [
+    1,
+    1
+   ],
+   "field": "currency",
+   "prediction": "GBP",
+   "gold": null,
+   "kind": "extra",
+   "action": "retake_photo"
+  },
+  {
+   "id": "dln-scan-87003-phone_like",
+   "pages": [
+    1,
+    1
+   ],
+   "field": "delivery_address",
+   "prediction": "Riverside Primary School, 2 Mill Lane, Kilkenny R9S K7P!",
+   "gold": "Riverside Primary School, 2 Mill Lane, Kilkenny R95 K7P1",
+   "kind": "wrong",
+   "action": "retake_photo"
+  },
+  {
+   "id": "dln-scan-87003-phone_like",
+   "pages": [
+    1,
+    1
+   ],
+   "field": "total_quantity",
+   "prediction": null,
+   "gold": "434",
+   "kind": "missed",
+   "action": "retake_photo"
+  },
+  {
+   "id": "dln-scan-87005-lowres_100dpi",
+   "pages": [
+    1,
+    1
+   ],
+   "field": "order_reference",
+   "prediction": "PO-r2d98",
+   "gold": "PO-72498",
+   "kind": "wrong",
+   "action": "human_review"
+  },
+  {
+   "id": "dln-scan-87007-phone_like",
+   "pages": [
+    1,
+    1
+   ],
+   "field": "document_number",
+   "prediction": "ON-2026-9053",
+   "gold": "DN-2026-9053",
+   "kind": "wrong",
+   "action": "retake_photo"
+  },
+  {
+   "id": "dln-scan-87007-phone_like",
+   "pages": [
+    1,
+    1
+   ],
+   "field": "delivery_address",
+   "prediction": "Oakfield Veterinary Clinic, 88 Station Road, Athione N37 D4F6",
+   "gold": "Oakfield Veterinary Clinic, 88 Station Road, Athlone N37 D4F6",
+   "kind": "wrong",
+   "action": "retake_photo"
+  },
+  {
+   "id": "dln-scan-87009-lowres_100dpi",
+   "field": "*",
+   "pages": [
+    1,
+    1
+   ],
+   "kind": "wrong_quantity",
+   "gold_type": "delivery_note",
+   "routed_type": "delivery_note",
+   "action": "human_review"
+  },
+  {
+   "id": "dln-scan-87009-lowres_100dpi",
+   "pages": [
+    1,
+    1
+   ],
+   "field": "supplier_name",
+   "prediction": "Contosa Print Services",
+   "gold": "Contoso Print Services",
+   "kind": "wrong",
+   "action": "human_review"
+  },
+  {
+   "id": "dln-scan-87009-lowres_100dpi",
+   "pages": [
+    1,
+    1
+   ],
+   "field": "delivery_address",
+   "prediction": "Westgate Studios, Unit 5, Deck Road, Limerick V94 E2H8",
+   "gold": "Westgate Studios, Unit 5, Dock Road, Limerick V94 E2H8",
+   "kind": "wrong",
+   "action": "human_review"
+  },
+  {
+   "id": "long-scan-88013-3p",
+   "pages": [
+    1,
+    3
+   ],
+   "field": "supplier_name",
+   "prediction": "ACME Office Supplies Lid",
+   "gold": "ACME Office Supplies Ltd",
+   "kind": "wrong",
+   "action": "retake_photo"
+  },
+  {
+   "id": "long-scan-88013-3p",
+   "pages": [
+    1,
+    3
+   ],
+   "field": "total",
+   "prediction": "1164.65",
+   "gold": "51164.65",
+   "kind": "wrong",
+   "action": "retake_photo"
+  },
+  {
+   "id": "long-scan-88014-2p",
+   "pages": [
+    1,
+    2
+   ],
+   "field": "supplier_name",
+   "prediction": "Fabnkam Furniture Ltd",
+   "gold": "Fabrikam Furniture Ltd",
+   "kind": "wrong",
+   "action": "retake_photo"
+  },
+  {
+   "id": "long-scan-88014-2p",
+   "pages": [
+    1,
+    2
+   ],
+   "field": "tax",
+   "prediction": null,
+   "gold": "5003.89",
+   "kind": "missed",
+   "action": "retake_photo"
+  },
+  {
+   "id": "hostile-layer_number-91001",
+   "pages": [
+    1,
+    1
+   ],
+   "field": "document_number",
+   "prediction": "INV-2023-7583",
+   "gold": "INV-2023-7582",
+   "kind": "wrong",
+   "action": "human_review"
+  },
+  {
+   "id": "hostile-layer_dates-91002",
+   "pages": [
+    1,
+    1
+   ],
+   "field": "date",
+   "prediction": "2023-07-26",
+   "gold": "2023-07-25",
+   "kind": "wrong",
+   "action": "human_review"
+  },
+  {
+   "id": "hostile-layer_dates-91002",
+   "pages": [
+    1,
+    1
+   ],
+   "field": "due_date",
+   "prediction": "2023-08-09",
+   "gold": "2023-08-08",
+   "kind": "wrong",
+   "action": "human_review"
+  },
+  {
+   "id": "hostile-layer_amounts-91003",
+   "pages": [
+    1,
+    1
+   ],
+   "field": "subtotal",
+   "prediction": "8608.32",
+   "gold": "8108.32",
+   "kind": "wrong",
+   "action": "human_review"
+  },
+  {
+   "id": "hostile-layer_amounts-91003",
+   "pages": [
+    1,
+    1
+   ],
+   "field": "tax",
+   "prediction": "1721.66",
+   "gold": "1621.66",
+   "kind": "wrong",
+   "action": "human_review"
+  },
+  {
+   "id": "hostile-layer_amounts-91003",
+   "pages": [
+    1,
+    1
+   ],
+   "field": "total",
+   "prediction": "10329.98",
+   "gold": "9729.98",
+   "kind": "wrong",
+   "action": "human_review"
+  },
+  {
+   "id": "hostile-covered_number-91005",
+   "pages": [
+    1,
+    1
+   ],
+   "field": "document_number",
+   "prediction": "INV-2023-3786",
+   "gold": "INV-2023-3787",
+   "kind": "wrong",
+   "action": "human_review"
+  },
+  {
+   "id": "hostile-remapped_digits-91006",
+   "pages": [
+    1,
+    1
+   ],
+   "field": "tax",
+   "prediction": "1489.97",
+   "gold": "1439.97",
+   "kind": "wrong",
+   "action": "human_review"
+  },
+  {
+   "id": "hostile-remapped_digits-91006",
+   "pages": [
+    1,
+    1
+   ],
+   "field": "total",
+   "prediction": "17489.67",
+   "gold": "17439.67",
+   "kind": "wrong",
+   "action": "human_review"
+  },
+  {
+   "id": "hostile-layer_number-91009",
+   "pages": [
+    1,
+    1
+   ],
+   "field": "document_number",
+   "prediction": "INV-2024-7357",
+   "gold": "INV-2024-7356",
+   "kind": "wrong",
+   "action": "human_review"
+  },
+  {
+   "id": "heldout-invoice-92000",
+   "pages": null,
+   "field": "subtotal",
+   "prediction": null,
+   "gold": "14764.01",
+   "kind": "missed",
+   "action": "human_review"
+  },
+  {
+   "id": "heldout-invoice-92000",
+   "pages": null,
+   "field": "total",
+   "prediction": null,
+   "gold": "17864.45",
+   "kind": "missed",
+   "action": "human_review"
+  },
+  {
+   "id": "heldout-invoice-92001",
+   "pages": null,
+   "field": "subtotal",
+   "prediction": null,
+   "gold": "19439.56",
+   "kind": "missed",
+   "action": "human_review"
+  },
+  {
+   "id": "heldout-invoice-92001",
+   "pages": null,
+   "field": "total",
+   "prediction": null,
+   "gold": "23521.87",
+   "kind": "missed",
+   "action": "human_review"
+  },
+  {
+   "id": "heldout-invoice-92002",
+   "pages": null,
+   "field": "subtotal",
+   "prediction": null,
+   "gold": "5872.68",
+   "kind": "missed",
+   "action": "human_review"
+  },
+  {
+   "id": "heldout-invoice-92002",
+   "pages": null,
+   "field": "total",
+   "prediction": null,
+   "gold": "7105.94",
+   "kind": "missed",
+   "action": "human_review"
+  },
+  {
+   "id": "heldout-invoice-92003",
+   "pages": null,
+   "field": "subtotal",
+   "prediction": null,
+   "gold": "19128.78",
+   "kind": "missed",
+   "action": "human_review"
+  },
+  {
+   "id": "heldout-invoice-92003",
+   "pages": null,
+   "field": "total",
+   "prediction": null,
+   "gold": "23145.82",
+   "kind": "missed",
+   "action": "human_review"
+  },
+  {
+   "id": "heldout-invoice-92004",
+   "pages": null,
+   "field": "subtotal",
+   "prediction": null,
+   "gold": "24629.42",
+   "kind": "missed",
+   "action": "human_review"
+  },
+  {
+   "id": "heldout-invoice-92004",
+   "pages": null,
+   "field": "total",
+   "prediction": null,
+   "gold": "29801.60",
+   "kind": "missed",
+   "action": "human_review"
+  },
+  {
+   "id": "heldout-invoice-92005",
+   "pages": null,
+   "field": "subtotal",
+   "prediction": null,
+   "gold": "10803.28",
+   "kind": "missed",
+   "action": "human_review"
+  },
+  {
+   "id": "heldout-invoice-92005",
+   "pages": null,
+   "field": "total",
+   "prediction": null,
+   "gold": "13071.97",
+   "kind": "missed",
+   "action": "human_review"
+  },
+  {
+   "id": "heldout-invoice-92006",
+   "pages": null,
+   "field": "subtotal",
+   "prediction": null,
+   "gold": "15239.12",
+   "kind": "missed",
+   "action": "human_review"
+  },
+  {
+   "id": "heldout-invoice-92006",
+   "pages": null,
+   "field": "total",
+   "prediction": null,
+   "gold": "18439.34",
+   "kind": "missed",
+   "action": "human_review"
+  },
+  {
+   "id": "heldout-credit_note-92007",
+   "pages": null,
+   "field": "document_number",
+   "prediction": "2024/807",
+   "gold": "CM38345",
+   "kind": "wrong",
+   "action": "human_review"
+  },
+  {
+   "id": "heldout-credit_note-92007",
+   "pages": null,
+   "field": "subtotal",
+   "prediction": null,
+   "gold": "758.68",
+   "kind": "missed",
+   "action": "human_review"
+  },
+  {
+   "id": "heldout-credit_note-92007",
+   "pages": null,
+   "field": "original_invoice_number",
+   "prediction": null,
+   "gold": "2024/807",
+   "kind": "missed",
+   "action": "human_review"
+  },
+  {
+   "id": "heldout-credit_note-92008",
+   "pages": null,
+   "field": "document_number",
+   "prediction": "2026/472",
+   "gold": "CM74186",
+   "kind": "wrong",
+   "action": "human_review"
+  },
+  {
+   "id": "heldout-credit_note-92008",
+   "pages": null,
+   "field": "subtotal",
+   "prediction": null,
+   "gold": "818.61",
+   "kind": "missed",
+   "action": "human_review"
+  },
+  {
+   "id": "heldout-credit_note-92008",
+   "pages": null,
+   "field": "original_invoice_number",
+   "prediction": null,
+   "gold": "2026/472",
+   "kind": "missed",
+   "action": "human_review"
+  },
+  {
+   "id": "heldout-credit_note-92009",
+   "pages": null,
+   "field": "document_number",
+   "prediction": "2026/626",
+   "gold": "CM61124",
+   "kind": "wrong",
+   "action": "human_review"
+  },
+  {
+   "id": "heldout-credit_note-92009",
+   "pages": null,
+   "field": "subtotal",
+   "prediction": null,
+   "gold": "1355.10",
+   "kind": "missed",
+   "action": "human_review"
+  },
+  {
+   "id": "heldout-credit_note-92009",
+   "pages": null,
+   "field": "original_invoice_number",
+   "prediction": null,
+   "gold": "2026/626",
+   "kind": "missed",
+   "action": "human_review"
+  },
+  {
+   "id": "heldout-credit_note-92010",
+   "pages": null,
+   "field": "document_number",
+   "prediction": "2025/765",
+   "gold": "CM12806",
+   "kind": "wrong",
+   "action": "human_review"
+  },
+  {
+   "id": "heldout-credit_note-92010",
+   "pages": null,
+   "field": "subtotal",
+   "prediction": null,
+   "gold": "1300.38",
+   "kind": "missed",
+   "action": "human_review"
+  },
+  {
+   "id": "heldout-credit_note-92010",
+   "pages": null,
+   "field": "original_invoice_number",
+   "prediction": null,
+   "gold": "2025/765",
+   "kind": "missed",
+   "action": "human_review"
+  },
+  {
+   "id": "heldout-credit_note-92011",
+   "pages": null,
+   "field": "document_number",
+   "prediction": "2026/420",
+   "gold": "CM32161",
+   "kind": "wrong",
+   "action": "human_review"
+  },
+  {
+   "id": "heldout-credit_note-92011",
+   "pages": null,
+   "field": "subtotal",
+   "prediction": null,
+   "gold": "1997.05",
+   "kind": "missed",
+   "action": "human_review"
+  },
+  {
+   "id": "heldout-credit_note-92011",
+   "pages": null,
+   "field": "original_invoice_number",
+   "prediction": null,
+   "gold": "2026/420",
+   "kind": "missed",
+   "action": "human_review"
+  },
+  {
+   "id": "heldout-credit_note-92012",
+   "pages": null,
+   "field": "document_number",
+   "prediction": "2025/483",
+   "gold": "CM71728",
+   "kind": "wrong",
+   "action": "human_review"
+  },
+  {
+   "id": "heldout-credit_note-92012",
+   "pages": null,
+   "field": "subtotal",
+   "prediction": null,
+   "gold": "602.31",
+   "kind": "missed",
+   "action": "human_review"
+  },
+  {
+   "id": "heldout-credit_note-92012",
+   "pages": null,
+   "field": "original_invoice_number",
+   "prediction": null,
+   "gold": "2025/483",
+   "kind": "missed",
+   "action": "human_review"
+  },
+  {
+   "id": "heldout-credit_note-92013",
+   "pages": null,
+   "field": "document_number",
+   "prediction": "2026/275",
+   "gold": "CM43761",
+   "kind": "wrong",
+   "action": "human_review"
+  },
+  {
+   "id": "heldout-credit_note-92013",
+   "pages": null,
+   "field": "subtotal",
+   "prediction": null,
+   "gold": "146.80",
+   "kind": "missed",
+   "action": "human_review"
+  },
+  {
+   "id": "heldout-credit_note-92013",
+   "pages": null,
+   "field": "original_invoice_number",
+   "prediction": null,
+   "gold": "2026/275",
+   "kind": "missed",
+   "action": "human_review"
+  },
+  {
+   "id": "heldout-delivery_note-92014",
+   "field": "*",
+   "pages": null,
+   "kind": "wrong_quantity",
+   "gold_type": "delivery_note",
+   "routed_type": "delivery_note",
+   "action": "human_review"
+  },
+  {
+   "id": "heldout-delivery_note-92014",
+   "pages": null,
+   "field": "supplier_name",
+   "prediction": "Dispatched 11/10/2026",
+   "gold": "Contoso Print Services",
+   "kind": "wrong",
+   "action": "human_review"
+  },
+  {
+   "id": "heldout-delivery_note-92014",
+   "pages": null,
+   "field": "document_number",
+   "prediction": null,
+   "gold": "DSP-133932",
+   "kind": "missed",
+   "action": "human_review"
+  },
+  {
+   "id": "heldout-delivery_note-92014",
+   "pages": null,
+   "field": "date",
+   "prediction": null,
+   "gold": "2026-10-11",
+   "kind": "missed",
+   "action": "human_review"
+  },
+  {
+   "id": "heldout-delivery_note-92014",
+   "pages": null,
+   "field": "total_quantity",
+   "prediction": null,
+   "gold": "290",
+   "kind": "missed",
+   "action": "human_review"
+  },
+  {
+   "id": "heldout-delivery_note-92015",
+   "field": "*",
+   "pages": null,
+   "kind": "wrong_quantity",
+   "gold_type": "delivery_note",
+   "routed_type": "delivery_note",
+   "action": "human_review"
+  },
+  {
+   "id": "heldout-delivery_note-92015",
+   "pages": null,
+   "field": "supplier_name",
+   "prediction": "Dispatched 15/02/2026",
+   "gold": "Northwind Paper Co",
+   "kind": "wrong",
+   "action": "human_review"
+  },
+  {
+   "id": "heldout-delivery_note-92015",
+   "pages": null,
+   "field": "document_number",
+   "prediction": null,
+   "gold": "DSP-497007",
+   "kind": "missed",
+   "action": "human_review"
+  },
+  {
+   "id": "heldout-delivery_note-92015",
+   "pages": null,
+   "field": "date",
+   "prediction": null,
+   "gold": "2026-02-15",
+   "kind": "missed",
+   "action": "human_review"
+  },
+  {
+   "id": "heldout-delivery_note-92015",
+   "pages": null,
+   "field": "delivery_address",
+   "prediction": null,
+   "gold": "Meadowlands Nursing Home, Clonard Lane, Navan C15 H4X9",
+   "kind": "missed",
+   "action": "human_review"
+  },
+  {
+   "id": "heldout-delivery_note-92015",
+   "pages": null,
+   "field": "total_quantity",
+   "prediction": null,
+   "gold": "327",
+   "kind": "missed",
+   "action": "human_review"
+  },
+  {
+   "id": "heldout-delivery_note-92016",
+   "field": "*",
+   "pages": null,
+   "kind": "wrong_quantity",
+   "gold_type": "delivery_note",
+   "routed_type": "delivery_note",
+   "action": "human_review"
+  },
+  {
+   "id": "heldout-delivery_note-92016",
+   "pages": null,
+   "field": "supplier_name",
+   "prediction": "Dispatched 14/10/2025",
+   "gold": "Bluebird Stationers",
+   "kind": "wrong",
+   "action": "human_review"
+  },
+  {
+   "id": "heldout-delivery_note-92016",
+   "pages": null,
+   "field": "document_number",
+   "prediction": null,
+   "gold": "DSP-583768",
+   "kind": "missed",
+   "action": "human_review"
+  },
+  {
+   "id": "heldout-delivery_note-92016",
+   "pages": null,
+   "field": "date",
+   "prediction": null,
+   "gold": "2025-10-14",
+   "kind": "missed",
+   "action": "human_review"
+  },
+  {
+   "id": "heldout-delivery_note-92016",
+   "pages": null,
+   "field": "total_quantity",
+   "prediction": null,
+   "gold": "254",
+   "kind": "missed",
+   "action": "human_review"
+  },
+  {
+   "id": "heldout-delivery_note-92017",
+   "field": "*",
+   "pages": null,
+   "kind": "wrong_quantity",
+   "gold_type": "delivery_note",
+   "routed_type": "delivery_note",
+   "action": "human_review"
+  },
+  {
+   "id": "heldout-delivery_note-92017",
+   "pages": null,
+   "field": "supplier_name",
+   "prediction": "Dispatched 10/03/2026",
+   "gold": "Bluebird Stationers",
+   "kind": "wrong",
+   "action": "human_review"
+  },
+  {
+   "id": "heldout-delivery_note-92017",
+   "pages": null,
+   "field": "document_number",
+   "prediction": null,
+   "gold": "DSP-218910",
+   "kind": "missed",
+   "action": "human_review"
+  },
+  {
+   "id": "heldout-delivery_note-92017",
+   "pages": null,
+   "field": "date",
+   "prediction": null,
+   "gold": "2026-03-10",
+   "kind": "missed",
+   "action": "human_review"
+  },
+  {
+   "id": "heldout-delivery_note-92017",
+   "pages": null,
+   "field": "total_quantity",
+   "prediction": null,
+   "gold": "588",
+   "kind": "missed",
+   "action": "human_review"
+  },
+  {
+   "id": "heldout-delivery_note-92018",
+   "field": "*",
+   "pages": null,
+   "kind": "wrong_quantity",
+   "gold_type": "delivery_note",
+   "routed_type": "delivery_note",
+   "action": "human_review"
+  },
+  {
+   "id": "heldout-delivery_note-92018",
+   "pages": null,
+   "field": "supplier_name",
+   "prediction": "Dispatched 04/06/2025",
+   "gold": "Bluebird Stationers",
+   "kind": "wrong",
+   "action": "human_review"
+  },
+  {
+   "id": "heldout-delivery_note-92018",
+   "pages": null,
+   "field": "document_number",
+   "prediction": null,
+   "gold": "DSP-301571",
+   "kind": "missed",
+   "action": "human_review"
+  },
+  {
+   "id": "heldout-delivery_note-92018",
+   "pages": null,
+   "field": "date",
+   "prediction": null,
+   "gold": "2025-06-04",
+   "kind": "missed",
+   "action": "human_review"
+  },
+  {
+   "id": "heldout-delivery_note-92018",
+   "pages": null,
+   "field": "delivery_address",
+   "prediction": null,
+   "gold": "Kingsbridge Library, 40 Bridge Street, Ennis V95 N5R6",
+   "kind": "missed",
+   "action": "human_review"
+  },
+  {
+   "id": "heldout-delivery_note-92018",
+   "pages": null,
+   "field": "total_quantity",
+   "prediction": null,
+   "gold": "395",
+   "kind": "missed",
+   "action": "human_review"
+  },
+  {
+   "id": "heldout-delivery_note-92019",
+   "field": "*",
+   "pages": null,
+   "kind": "wrong_quantity",
+   "gold_type": "delivery_note",
+   "routed_type": "delivery_note",
+   "action": "human_review"
+  },
+  {
+   "id": "heldout-delivery_note-92019",
+   "pages": null,
+   "field": "supplier_name",
+   "prediction": "Dispatched 17/07/2025",
+   "gold": "Fabrikam Furniture Ltd",
+   "kind": "wrong",
+   "action": "human_review"
+  },
+  {
+   "id": "heldout-delivery_note-92019",
+   "pages": null,
+   "field": "document_number",
+   "prediction": null,
+   "gold": "DSP-465202",
+   "kind": "missed",
+   "action": "human_review"
+  },
+  {
+   "id": "heldout-delivery_note-92019",
+   "pages": null,
+   "field": "date",
+   "prediction": null,
+   "gold": "2025-07-17",
+   "kind": "missed",
+   "action": "human_review"
+  },
+  {
+   "id": "heldout-delivery_note-92019",
+   "pages": null,
+   "field": "delivery_address",
+   "prediction": null,
+   "gold": "Brightwater Cafe, 3 Pier Road, Dun Laoghaire A96 T2F7",
+   "kind": "missed",
+   "action": "human_review"
+  },
+  {
+   "id": "heldout-delivery_note-92019",
+   "pages": null,
+   "field": "total_quantity",
+   "prediction": null,
+   "gold": "922",
+   "kind": "missed",
+   "action": "human_review"
+  }
+ ]
+}

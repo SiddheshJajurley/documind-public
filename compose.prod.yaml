@@ -1,0 +1,168 @@
+# DocuMind in production on this laptop (Stage 6.4, docs/DEPLOYMENT_DESIGN.md, ADR-0042).
+#
+#   python scripts/init_prod.py                                    # once: var/prod.env (secrets)
+#   docker compose -p documind-prod -f compose.prod.yaml --env-file var/prod.env up -d --build
+#   docker compose -p documind-prod -f compose.prod.yaml --env-file var/prod.env exec api \
+#       python -m documind admin user add NAME --role admin
+#   then https://documind.localhost:8443
+#
+# Always -p documind-prod (development is -p documind; never anything else). Its own volumes.
+# Nothing is published but Caddy's 127.0.0.1:8443. Runbook: docs/runbooks/production.md.
+name: documind-prod
+
+x-logging: &logging
+  driver: json-file
+  options: { max-size: "10m", max-file: "3" }
+
+x-app: &app
+  build:
+    context: .
+    dockerfile: docker/app.Dockerfile
+  image: documind/app:0.1.0
+  environment:
+    DOCUMIND_DATABASE_URL: postgresql+psycopg://documind:${POSTGRES_PASSWORD:?run scripts/init_prod.py}@db:5432/documind
+    DOCUMIND_BLOB_DIR: /data/blobs
+    DOCUMIND_AUTH: accounts
+    DOCUMIND_ENV: production  # ADR-0070: start-up refuses anything less safe
+    DOCUMIND_PUBLIC_ORIGIN: https://documind.localhost:8443
+    DOCUMIND_API_KEY: ${DOCUMIND_API_KEY:?run scripts/init_prod.py}
+    DOCUMIND_DATE_ORDER: DMY
+    DOCUMIND_OCR: tesseract+rapid
+    DOCUMIND_OCR_VOTER_WEIGHT: "2"
+    # lite or full: `python -m documind start --lite|--full` writes both to var/prod.env
+    # (ADR-0077). Without them, full, as before.
+    DOCUMIND_LLM_MODE: ${DOCUMIND_LLM_MODE:-fill}
+    DOCUMIND_LLM_URL: http://llm:8080
+    DOCUMIND_RETENTION_DAYS: ${DOCUMIND_RETENTION_DAYS:-}
+  volumes:
+    - blobs:/data/blobs
+  read_only: true
+  tmpfs: ["/tmp"]
+  security_opt: ["no-new-privileges:true"]
+  logging: *logging
+  restart: unless-stopped
+  depends_on:
+    db:
+      condition: service_healthy
+
+services:
+  db:
+    image: postgres:18@sha256:edb0c08dc33befd0262ab3b5cf1c4f3f8cfd8b09e88c05b45adee29d6761ddb6
+    environment:
+      POSTGRES_USER: documind
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?run scripts/init_prod.py}
+      POSTGRES_DB: documind
+    volumes:
+      - pgdata:/var/lib/postgresql
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U documind -d documind"]
+      interval: 5s
+      timeout: 3s
+      retries: 30
+    mem_limit: 1g
+    logging: *logging
+    restart: unless-stopped
+
+  migrate:
+    <<: *app
+    command: ["python", "-m", "documind", "admin", "migrate"]
+    restart: "no"
+
+  api:
+    <<: *app
+    command: ["python", "-m", "documind", "api", "--host", "0.0.0.0", "--port", "8077"]
+    mem_limit: 1g
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://127.0.0.1:8077/healthz', timeout=3)"]
+      interval: 15s
+      timeout: 5s
+      retries: 5
+    depends_on:
+      migrate:
+        condition: service_completed_successfully
+
+  worker:
+    <<: *app
+    command: ["python", "-m", "documind", "worker"]
+    mem_limit: 4g
+    init: true
+    depends_on:
+      migrate:
+        condition: service_completed_successfully
+
+  llm:
+    image: ghcr.io/ggml-org/llama.cpp:server@sha256:5741ab30aae42af23ca57d9b98a6d4544cb09c21f372f92c5ee55312fa8b8b0c
+    command: ["-m", "/models/Qwen3.5-2B-Q4_K_M.gguf", "-c", "4096", "-t", "8", "--parallel", "1"]
+    volumes:
+      - ./var/models:/models:ro
+    scale: ${DOCUMIND_LLM_SCALE:-1}  # 0 in lite mode
+    mem_limit: 3g
+    read_only: true
+    security_opt: ["no-new-privileges:true"]
+    logging: *logging
+    restart: unless-stopped
+
+  # Caddy's volumes belong to its unprivileged user (Stage 6.5): set once, before it starts.
+  caddy-init:
+    image: caddy:2-alpine@sha256:eb4d35b7452d1ab6171fbdbe8d9275b2301dad6dad92115d91e19fb9b24d510f
+    user: root
+    entrypoint: ["chown", "-R", "1000:1000", "/data", "/config"]
+    volumes:
+      - caddy_data:/data
+      - caddy_config:/config
+    restart: "no"
+    logging: *logging
+
+  caddy:
+    image: caddy:2-alpine@sha256:eb4d35b7452d1ab6171fbdbe8d9275b2301dad6dad92115d91e19fb9b24d510f
+    # Not root (Stage 6.5), and every capability dropped but NET_BIND_SERVICE: the image marks the
+    # caddy binary with it, and the kernel refuses to start a binary whose marked capability is
+    # outside the container's set (it is not needed for port 8443).
+    user: "1000:1000"
+    cap_drop: ["ALL"]
+    cap_add: ["NET_BIND_SERVICE"]
+    read_only: true
+    tmpfs: ["/tmp"]
+    ports:
+      - "127.0.0.1:8443:8443"
+    volumes:
+      - ./docker/prod/Caddyfile:/etc/caddy/Caddyfile:ro
+      - caddy_data:/data
+      - caddy_config:/config
+    mem_limit: 256m
+    security_opt: ["no-new-privileges:true"]
+    logging: *logging
+    restart: unless-stopped
+    depends_on:
+      api:
+        condition: service_healthy
+      caddy-init:
+        condition: service_completed_successfully
+
+  backup:
+    image: postgres:18@sha256:edb0c08dc33befd0262ab3b5cf1c4f3f8cfd8b09e88c05b45adee29d6761ddb6
+    entrypoint: ["sh", "/backup.sh"]
+    environment:
+      PGPASSWORD: ${POSTGRES_PASSWORD:?run scripts/init_prod.py}
+      BACKUP_AT: "02:30"  # made up within a minute of waking if the laptop slept through it
+      MAX_AGE_HOURS: "26"  # older than this and the service is unhealthy
+      TZ: ${BACKUP_TZ:-UTC}
+    volumes:
+      - ./docker/prod/backup.sh:/backup.sh:ro
+      - ./var/backups:/backups
+      - blobs:/data/blobs:ro
+    healthcheck:
+      test: ["CMD-SHELL", "sh /backup.sh health"]  # failed, or no backup for MAX_AGE_HOURS
+      interval: 1m
+    mem_limit: 512m
+    logging: *logging
+    restart: unless-stopped
+    depends_on:
+      db:
+        condition: service_healthy
+
+volumes:
+  pgdata:
+  blobs:
+  caddy_data:
+  caddy_config:

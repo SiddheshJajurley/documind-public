@@ -1,0 +1,9 @@
+{
+ "source": "CORD train, 200 photos (scripts/readability_study.py, build_readability.py)",
+ "min_mean_seen_agreement": 0.79,
+ "photos": 197,
+ "bad_photos": 46,
+ "bad_means_fewer_right_than": 0.7,
+ "bad_caught": 0.739,
+ "good_flagged": 0.358
+}
